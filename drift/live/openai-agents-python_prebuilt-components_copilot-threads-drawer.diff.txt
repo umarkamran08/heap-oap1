@@ -1,0 +1,2 @@
+- and LangGraph quickstarts use `<CopilotKitProvider agentId="...">`. The drawer
++ and LangChain quickstarts use `<CopilotKitProvider agentId="...">`. The drawer

@@ -1,0 +1,2 @@
+- the same action id and reference. In a LangGraph Python agent, the tool calls
++ the same action id and reference. In a LangChain Python agent, the tool calls

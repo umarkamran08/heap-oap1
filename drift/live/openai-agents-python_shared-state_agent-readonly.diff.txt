@@ -1,0 +1,2 @@
+-   the system prompt. Python LangGraph agents need `CopilotKitMiddleware`
++   the system prompt. Python LangChain agents need `CopilotKitMiddleware`

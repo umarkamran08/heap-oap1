@@ -40,7 +40,7 @@ Stack: `@copilotkit/react-core` 1.90.2, `@copilotkit/runtime` 1.90.2 (CI 2026-11
 - **#26** Markdown: the `.my-link` / `.my-heading` styles are never defined (harness style block added).
 - **#27** Threads Drawer: the Intelligence runtime setup is never shown (harness points `runtimeUrl` at it).
 - **#15** Open Generative UI: `VISUALIZATION_DESIGN_SKILL` is never defined. Adopt from A2UI: `Airport` / `Arrow` renderers never shown. Surfaces: `Product` / `ProductRow` never defined.
-- **#16** WebMCP: `searchOrders` is never defined. Governed actions: no page/provider shown; the only agent is LangGraph Python (interrupt path).
+- **#16** WebMCP: `searchOrders` and `deleteOrder` are never defined. Governed actions: no page/provider shown; the only agent is LangGraph Python (interrupt path).
 - **#17** HITL overview steps 4–5 point to `useInterrupt`, whose page says "Use useHumanInTheLoop on this framework"; `_answers` in `SchedulerAgent` is undefined.
 - **#18** Voice: the doc's `${AGENT_URL}/voice` collides with the quickstart's `AGENT_URL` (`…/agent`), giving `/agent/voice`.
 - **#19** Headless UI logs `[langgraph-python:headless-simple]` (wrong framework label).

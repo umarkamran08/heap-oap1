@@ -2,7 +2,7 @@
 
 > Let the agent write UI inside its markdown reply, in a2ui code blocks, with no tool call.
 
-## What is this?
+## What is this? [#what-is-this]
 
 Your agent streams text well, but tool calls are a pain: the framework does not pass client tools, or you build the prompt yourself. You still want the reply to contain real UI.
 
@@ -25,7 +25,7 @@ Each line is one [A2UI v1.0](https://a2ui.org) operation. The UI is plain text, 
   Markdown mode is not available on React Native yet. `GenerativeUIProvider` from `@copilotkit/react-native/generative-ui` uses the [tool transport](/openai-agents-python/generative-ui/components/transports#tool-transport) only: `transport: "markdown"` is a type error, and passed from JavaScript it is dropped, with a warning in development.
 </Callout>
 
-## Turn it on
+## Turn it on [#turn-it-on]
 
 Set the markdown transport on the provider:
 
@@ -76,9 +76,9 @@ On every run, the provider then sends the agent two context entries:
 - A compact schema of the components: their names, props, events, and slots.
 - A guide on how to write the code blocks. It has only the rules that your catalog needs, and it leaves out the advice that names a standard component your catalog does not have.
 
-The runtime adds no `render_ui` tool to these runs. The built-in agent puts the context entries into its system prompt. For a LangGraph Python agent, add `CopilotKitMiddleware`. Any other agent needs one thing: put the run's context entries into its system prompt.
+The runtime adds no `render_ui` tool to these runs. The built-in agent puts the context entries into its system prompt. For a LangChain Python agent, add `CopilotKitMiddleware`. Any other agent needs one thing: put the run's context entries into its system prompt.
 
-## How it streams
+## How it streams [#how-it-streams]
 
 The UI paints while the reply is still streaming:
 
@@ -87,7 +87,7 @@ The UI paints while the reply is still streaming:
 - Components fade in once, when they appear.
 - If the stream stops halfway, the surface keeps what already painted.
 
-## Where the UI renders
+## Where the UI renders [#where-the-ui-renders]
 
 - **In the reply.** A code block renders where it is in the text.
 - **In the same surface again.** A later block in the same reply with the same `surfaceId` updates that surface instead of adding a second one.
@@ -95,11 +95,11 @@ The UI paints while the reply is still streaming:
 
 If the agent leaves out `createSurface`, CopilotKit adds one.
 
-## Text inside a block
+## Text inside a block [#text-inside-a-block]
 
 The agent sometimes puts a title or a paragraph inside a block. That text is lifted out and renders as chat markdown, so only real UI ends up in a surface. The surface splits around the text into parts. The parts share their values, so a slider in one part still updates a value in another.
 
-## Build your own prompt
+## Build your own prompt [#build-your-own-prompt]
 
 Some backends build the prompt themselves. Turn the context entries off, and read the same data from the run instead:
 
@@ -174,14 +174,14 @@ Two more options for these backends:
 - `includeCatalog: false` leaves `components` out, for a backend that already has them.
 - `agentIds: ["chat"]` sends the context and this data to those agents only.
 
-## The v1 chat
+## The v1 chat [#the-v1-chat]
 
 The v1 chat components in `@copilotkit/react-ui` (`CopilotChat`, `CopilotSidebar`, `CopilotPopup`) render `a2ui` blocks too. Give the v1 `<CopilotKit>` provider the same `generativeUI` prop. Without it, a block renders as plain code.
 
-## Limits
+## Limits [#limits]
 
 - A block must start at the beginning of a line. A block that is indented inside a list item renders as code.
 - Values are literals, bindings (`{"@path": "/seats"}`) or function values (`{"@call": "calc", "args": { "expression": "seats * 29", "seats": {"@path": "/seats"} }}`); see [function values](/openai-agents-python/generative-ui/components/state-and-actions#compute-values-in-the-browser). There are no operators outside `calc`, and no function that maps over a list.
 - A `surfaceId` is never used twice, also after `deleteSurface`.
 
-To run it, start [`examples/v2/a2ui-markdown`](https://github.com/CopilotKit/CopilotKit/tree/main/examples/v2/a2ui-markdown) with the built-in agent or the LangGraph Python agent, and open `/?transport=markdown`.
+To run it, start [`examples/v2/a2ui-markdown`](https://github.com/CopilotKit/CopilotKit/tree/main/examples/v2/a2ui-markdown) with the built-in agent or the LangChain Python agent, and open `/?transport=markdown`.

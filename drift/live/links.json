@@ -276,12 +276,12 @@
    "/openai-agents-python/troubleshooting/error-debugging",
    "/openai-agents-python/vs-code-extension"
   ],
+  "/openai-agents-python/telemetry": [],
+  "/openai-agents-python/community-frameworks": [],
   "/openai-agents-python/vs-code-extension": [
    "/openai-agents-python/troubleshooting/event-inspector",
    "/openai-agents-python/troubleshooting/hook-explorer"
   ],
-  "/openai-agents-python/community-frameworks": [],
-  "/openai-agents-python/telemetry": [],
   "/openai-agents-python/build-with-agents": []
  }
 }

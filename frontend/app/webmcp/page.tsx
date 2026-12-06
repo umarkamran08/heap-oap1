@@ -1,10 +1,11 @@
 "use client";
 // HARNESS: mounts the doc's OrderSearch inside the existing CopilotKit setup (layout.tsx, quickstart
 // agent openai_agent), as the page says ("inside your existing CopilotKitProvider"), with a toggle
-// to check that unmounting unregisters the WebMCP tool.
+// to check that unmounting unregisters the WebMCP tool. DeleteOrder (webmcp: false) sits beside it.
 import { useState } from "react";
 import { CopilotSidebar } from "@copilotkit/react-core/v2";
 import { OrderSearch } from "./OrderSearch";
+import { DeleteOrder } from "./DeleteOrder";
 
 export default function WebMcpPage() {
   const [mounted, setMounted] = useState(true);
@@ -14,6 +15,7 @@ export default function WebMcpPage() {
         {mounted ? "Unmount OrderSearch" : "Mount OrderSearch"}
       </button>
       {mounted && <OrderSearch />}
+      <DeleteOrder />
       <CopilotSidebar />
     </main>
   );

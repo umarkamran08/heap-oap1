@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T11:44:58.174Z",
+  "checkedAt": "2026-12-06T19:38:58.472Z",
   "root": "openai-agents-python",
-  "state": "clean",
+  "state": "drift",
   "unknown": [],
   "pages": [
     {
@@ -79,7 +79,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "generative-ui/components/catalogs",
@@ -100,7 +106,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/markdown-mode",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 2,
+      "removed": 2
     },
     {
       "docPath": "generative-ui/components/standard-catalog",
@@ -135,7 +147,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/transports",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "generative-ui/hashbrown",
@@ -163,7 +181,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/open-generative-ui",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "generative-ui/reasoning",
@@ -212,7 +236,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/human-in-the-loop/governed-actions",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "human-in-the-loop/headless",
@@ -247,7 +277,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/multimodal-attachments",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "prebuilt-components/chat",
@@ -268,7 +304,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/prebuilt-components/copilot-threads-drawer",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "prebuilt-components/popup",
@@ -310,7 +352,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/shared-state/agent-readonly",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "shared-state/rendering-in-app",
@@ -324,7 +372,13 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/shared-state/streaming",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 2,
+      "removed": 2
     },
     {
       "docPath": "voice",
@@ -338,7 +392,14 @@
       "url": "https://docs.copilotkit.ai/openai-agents-python/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 112,
+      "removed": 29
     }
   ],
   "sidebar": {
@@ -354,11 +415,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/blockquote",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/badge",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/badge",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/blockquote",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -370,7 +431,7 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/button",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/card",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -378,7 +439,7 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/card",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/button",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -390,11 +451,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/check-box",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/choice-picker",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/choice-picker",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/check-box",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -406,6 +467,10 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/date-time-input",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/column",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
@@ -414,7 +479,7 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/date-time-input",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/entity-card",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -426,7 +491,7 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/entity-card",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/grid",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -438,11 +503,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/form",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/follow-up",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/grid",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/form",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -450,7 +515,15 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/follow-up",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/image",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/label",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/image-grid",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -459,18 +532,6 @@
     },
     {
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/link",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/image-grid",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/label",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/image",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -486,7 +547,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/markdown",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/modal",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/popover",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -494,11 +559,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/modal",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/markdown",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/popover",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/radio-group",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -514,23 +579,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/radio",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/segmented-control",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/radio-group",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/select",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/spacer",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/radio",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -538,11 +591,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/slider",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/spacer",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/strikethrough",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/slider",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -550,15 +603,11 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/tabs",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/select",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/text-area",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/text-field",
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/strikethrough",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
@@ -574,17 +623,40 @@
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/tabs",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/text-area",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/text-field",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
+      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/video",
+      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
+    },
+    {
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/tooltip",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     },
     {
       "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/underline",
       "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
-    },
-    {
-      "url": "https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/standard-catalog/video",
-      "how": "linked from /openai-agents-python/generative-ui/components/standard-catalog"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+112 / -29)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }
