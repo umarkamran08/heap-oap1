@@ -792,7 +792,7 @@
     "note": [
      "doc says the agent renders product cards with an add to cart button that fills the cart",
      "asked for 2 product cards, assistant message just stays empty",
-     "no productcard renders and the cart never fills,render_ui gets called and nothing shows,both runs same",
+     "no productcard renders and the cart never fills,render_ui gets called and nothing shows",
      "shopui is split over a few blocks on the page,merged it into one catalog"
     ]
    }
@@ -946,7 +946,7 @@
      "a2ui page says the agent emits a2ui operations and the middleware renders them as surfaces in the chat",
      "got a red box instead,a2ui render error cannot read properties of undefined reading map",
      "agent is the openai agents one from the dynamic schema code tab,a2ui_dynamic.py with ag_ui_a2ui_toolkit,used as is",
-     "the agent run finishes but the surface never renders,same in both runs"
+     "the agent run finishes but the surface never renders"
     ]
    }
   },
@@ -991,7 +991,7 @@
      "dynamic schema page says the middleware renders cards progressively as data items arrive",
      "no dashboard,chat shows a2ui render error cannot read properties of undefined reading map",
      "used the openai agents agent from the code tab as is,a2ui_dynamic.py with ag_ui_a2ui_toolkit",
-     "generate_a2ui runs and returns the surface but it never renders,same in both runs"
+     "generate_a2ui runs and returns the surface but it never renders"
     ]
    }
   },
