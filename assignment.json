@@ -1395,7 +1395,8 @@
      "narration": null,
      "filmed": "2026-12-07"
     }
-   ]
+   ],
+   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
   },
   {
    "id": "inspector",
