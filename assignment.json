@@ -821,7 +821,13 @@
      "filmed": "2026-12-03"
     }
    ],
-   "notes": []
+   "notes": [],
+   "unpredictable": [
+    {
+     "date": "2026-12-07",
+     "result": "CI film 47693613492: card failed, 'Part of this UI couldn't be shown.', empty surface. CI retake 47780431607: themed card rendered (orange accent button). Same versions both runs (CopilotKit 1.91.0, openai-agents 0.26.2), no drift on the page. Also flipped 2026-11-17 (fail, old #22) / 2026-11-18 (pass)."
+    }
+   ]
   },
   {
    "id": "components-transports",
