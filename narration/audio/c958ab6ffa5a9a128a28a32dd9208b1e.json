@@ -1,0 +1,9 @@
+{
+ "text": "So basically, generate a2ui runs and returns the surface, but it never renders on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.43,
+ "file": "c958ab6ffa5a9a128a28a32dd9208b1e.mp3",
+ "clip": "OAP-react-29-A2UIDynamicSchema",
+ "at": "notepad"
+}

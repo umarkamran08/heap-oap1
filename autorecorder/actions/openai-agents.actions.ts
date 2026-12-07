@@ -16,6 +16,11 @@ import { loadFindings } from '../core/findings';
 import { runEnded, waitForUiOrRunEnd } from '../core/run-watch';
 
 import { humanizeNote } from '../core/overlays/note-style';
+import { beforeNotepad, isFlowV2 } from '../core/finding-flow';
+/** v2 finding flow (AUTORECORDER §2c): the outcome segment is `result`, voice-gated; v1 keeps `error`. */
+async function markOutcome(): Promise<void> {
+  if (isFlowV2()) { await voiceGate('result'); mark('result'); } else mark('error');
+}
 /** Probe: the last assistant message's text (null when there is none). Read-only. */
 const lastReply = (page: Page) => () => probeText(page.locator(SELECTORS.assistantMessage).last());
 /** Probe: the error banner's text once its details are open (null when there is no banner). */
@@ -345,6 +350,7 @@ export async function writeFinding(page: Page, id: string, config?: PageRecordCo
     return;
   }
   // The doc highlight now runs in the doc step, before the IDE (core/doc-evidence, registered below).
+  await beforeNotepad(page); // v2 finding flow only (AUTORECORDER §2c): a server's error terminal before the note
   await voiceGate('notepad');
   mark('notepad');
   await openNotepad(page, `finding-${id}.txt`);
@@ -602,6 +608,8 @@ const genuiTake: PageActionHandler = async (page, config, _root, ctx) => {
   await sleep(400);
   await page.keyboard.press('Enter');
   logAction('key', 'Enter');
+  // v2 finding flow only (AUTORECORDER §2c): the prompt went out, so the `sent` line can follow.
+  if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
   const appeared = waitForUiOrRunEnd(
     page,
     page.waitForFunction(
@@ -617,7 +625,7 @@ const genuiTake: PageActionHandler = async (page, config, _root, ctx) => {
     errorBanner(page).waitFor({ state: 'visible', timeout: 180000 }).then(() => 'error' as const).catch(() => null),
   ]);
   if (first === 'error') {
-    mark('error');
+    await markOutcome();
     await showErrorBanner(page);
     void checkpoint('error', 'run error details visible', bannerText(page));
     ctx.fail('The run failed with an error banner (see the details shown in the clip).');
@@ -658,7 +666,7 @@ const genuiTake: PageActionHandler = async (page, config, _root, ctx) => {
   }
   // Rest on the result so the viewer can see that nothing rendered. 'error' starts the segment the
   // narration's outcome line hangs on, so the voice never states the result before it shows.
-  mark('error');
+  await markOutcome();
   const last = page.locator(SELECTORS.assistantMessage).last();
   if (await last.isVisible().catch(() => false)) await glideTo(page, last, 2500);
   else await sleep(2500);
@@ -723,6 +731,8 @@ async function sendAndAwaitRun(page: Page, prompt: string, timeoutMs: number): P
   for (let i = 0; i < 8; i++) {
     await page.keyboard.press('Enter');
     logAction('key', 'Enter');
+    // v2 finding flow only (AUTORECORDER §2c): the prompt went out with the first Enter, so `sent` is marked here.
+    if (i === 0 && isFlowV2()) { await voiceGate('sent'); mark('sent'); }
     await sleep(2500);
     const left = (await input.inputValue().catch(() => '')).trim();
     if (!left) break;
@@ -772,7 +782,7 @@ const a2uiDynamicTake: PageActionHandler = async (page, config, _root, ctx) => {
     ok: (seen) => !seen,
   });
   if (quotes.length) {
-    mark('error');
+    await markOutcome();
     const first = errs.first();
     // Scroll only when the first error is off screen (the chat usually shows it already).
     const box = await first.boundingBox().catch(() => null);

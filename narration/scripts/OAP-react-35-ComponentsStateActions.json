@@ -4,39 +4,63 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the State and Actions page, under components, for OpenAI Agents on React, and something's off with it."
+   "text": "Ok so this is the State and Actions page, under components, for OpenAI Agents on React, and umm, something's off with it."
   },
   {
    "at": "evidence",
-   "text": "So the page says the add to cart button fills the cart, umm, straight from the card."
+   "text": "So the page says the agent renders product cards, and the add to cart button fills the cart, umm, straight from the card, with no message to the agent."
   },
   {
    "at": "ide",
    "text": "Here's my project, the catalog and the agent are copied over from the page."
   },
   {
+   "at": "+",
+   "text": "The shop UI is split over a few blocks on the page, so, umm, I merged it into one catalog."
+  },
+  {
    "at": "added",
    "text": "This in cart line is mine, I just added it so you can see the cart count."
   },
   {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
    "at": "demo",
-   "text": "Alright, let's start it up."
+   "text": "Alright, let's open it up."
   },
   {
    "at": "action",
-   "text": "I'm asking for a couple of product cards."
+   "text": "I'm asking for two product cards, umm, a Runner and a Trail shoe, each with an add to cart button."
   },
   {
    "at": "+",
-   "text": "Let's see what comes back."
+   "text": "Then I'd click add to cart and the count should go up."
   },
   {
-   "at": "error",
+   "at": "sent",
+   "text": "Ok, it's going."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, still waiting on it."
+  },
+  {
+   "at": "result",
    "text": "And, uh, no cards show up, the reply's just empty and the cart never changes."
   },
   {
+   "at": "+",
+   "text": "render_ui gets called, but nothing shows."
+  },
+  {
+   "at": "server-error",
+   "text": "And the terminal printed an error during the run too, umm, I'll leave that up for a second."
+  },
+  {
    "at": "notepad",
-   "text": "So basically, the tool gets called but nothing renders, so there's nothing to add to the cart."
+   "text": "So basically, the tool gets called but no product card ever renders, so there's nothing to add to the cart."
   },
   {
    "at": "+",

@@ -1,0 +1,9 @@
+{
+ "text": "So yeah, the agent run finishes, but the surface itself never renders, just that render error.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.898,
+ "file": "5c147d8ae56a8e8144e8523212f3dc9f.mp3",
+ "clip": "OAP-react-28-A2UI",
+ "at": "notepad"
+}

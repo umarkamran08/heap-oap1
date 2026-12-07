@@ -4,15 +4,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this one's the A2UI page for OpenAI Agents, React, and I've got an issue to show here."
+   "text": "Alright, this one's the A2UI page for OpenAI Agents, React, and umm, I've got an issue to show here."
   },
   {
    "at": "evidence",
-   "text": "It says the middleware takes the agent's operations and, umm, renders them as surfaces in the chat."
+   "text": "It says the agent emits A2UI operations and the middleware, umm, renders them as surfaces in the chat, so that's what should happen here."
   },
   {
    "at": "ide",
-   "text": "This is my app, and the agent is the OpenAI Agents one from the dynamic schema code tab, used as is."
+   "text": "This is my app, and the agent is the OpenAI Agents one from the dynamic schema code tab."
+  },
+  {
+   "at": "+",
+   "text": "That's a2ui dynamic dot py with the A2UI toolkit, umm, used as is."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -20,19 +28,31 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for my sales dashboard."
+   "text": "I'm asking for my sales dashboard for this quarter, umm, which should come back as a surface in the chat."
   },
   {
    "at": "+",
+   "text": "Let's see what it renders."
+  },
+  {
+   "at": "sent",
    "text": "Give it a sec."
   },
   {
-   "at": "error",
-   "text": "And instead of a dashboard, uh, I just get a render error box in the chat."
+   "at": "waiting",
+   "text": "Hmm, still working on it."
+  },
+  {
+   "at": "result",
+   "text": "And instead of a dashboard, uh, I just get a red render error box, cannot read properties of undefined, reading map."
+  },
+  {
+   "at": "server-error",
+   "text": "And the terminal printed an error during the run too, umm, I'll leave that up for a second."
   },
   {
    "at": "notepad",
-   "text": "So yeah, the agent run finishes fine, but the surface itself never renders, every time I tried."
+   "text": "So yeah, the agent run finishes, but the surface itself never renders, just that render error."
   },
   {
    "at": "+",
