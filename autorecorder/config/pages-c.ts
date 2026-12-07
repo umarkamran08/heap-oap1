@@ -41,7 +41,8 @@ export const PAGES_C = [
     docPath: 'human-in-the-loop', route: 'hitl-in-chat',
     ideFile: 'frontend/app/hitl-in-chat/page.tsx', startLine: 51, endLine: 74,
     extraTabs: [{ filePath: 'backend/c_hitl.py', startLine: 1, endLine: 19 }],
-    prompt: 'Please book an intro call with the sales team to discuss pricing.',
+    // The agent's prompt books the call under "the user's name": give one, or it asks for it first (review 2026-12-07).
+    prompt: 'Hi, I am Alex. Please book an intro call with the sales team for tomorrow to discuss pricing.',
   },
   {
     id: 'governed-actions', name: 'Human in the Loop - Governed Actions', videoName: 'GovernedActions',
