@@ -933,18 +933,22 @@ export const runHeadlessThreadsAction: PageActionHandler = headlessThreadsTake;
 export const runDocumentStreamAction: PageActionHandler = async (page, config, _root, ctx) => {
   const pane = page.locator('main').first();
   await pane.waitFor({ state: 'visible', timeout: 60000 });
-  const before = ((await pane.innerText().catch(() => '')) || '').length;
+  // Measure the streamed document itself (data-testid="document-content"), not the whole pane: the
+  // empty-state hint (~80 chars) is replaced when the stream starts, so a short poem used to look
+  // like "no growth" (2026-12-06 CI: 133-char poem streamed, take failed).
+  const content = page.locator('[data-testid="document-content"]').first();
+  const docLen = async () => ((await content.innerText({ timeout: 500 }).catch(() => '')) || '').trim().length;
   await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   mark('action');
-  let last = before, stable = 0;
+  let last = 0, stable = 0;
   for (let i = 0; i < 90 && stable < 4; i++) {
     await sleep(1000);
-    const n = ((await pane.innerText().catch(() => '')) || '').length;
-    stable = n > before + 60 && n === last ? stable + 1 : 0;
+    const n = await docLen();
+    stable = n > 40 && n === last ? stable + 1 : 0;
     last = n;
   }
   void checkpoint('document', 'Document pane filled by the streamed state', () => pane.innerText().catch(() => ''));
-  if (last <= before + 60) ctx.fail('The Document pane never filled (no streamed state).');
+  if (last <= 40) ctx.fail('The Document pane never filled (no streamed state).');
   await sleep(2500);
 };
 
