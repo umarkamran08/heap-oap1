@@ -4,12 +4,12 @@
  "repo": "OpenAIAgents-React",
  "docBase": "https://docs.copilotkit.ai/openai-agents-python/",
  "versions": {
-  "@copilotkit/react-core": "1.90.2",
-  "@copilotkit/runtime": "1.90.2",
+  "@copilotkit/react-core": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
   "@ag-ui/client": "1.0.5",
   "next": "16.4.5",
   "react": "19.3.0",
-  "openai-agents": "0.25.0",
+  "openai-agents": "0.26.2",
   "ag-ui-openai-agents": "0.2.0"
  },
  "testedContext": {
@@ -136,9 +136,9 @@
     {
      "text": null,
      "clip": "OAP-react-01-Quickstart",
-     "loom": "https://www.loom.com/share/0f7fbd9468a04353ab1b366d634e8481",
+     "loom": "https://www.loom.com/share/1826161fde0f461186beae0be7e64c1b",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -161,9 +161,9 @@
     {
      "text": null,
      "clip": "OAP-react-02-PrebuiltChat",
-     "loom": "https://www.loom.com/share/f5bcb9636e0241c293f1e2916dfe853c",
+     "loom": "https://www.loom.com/share/612711030f3f44bfb078d340d368b6ac",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -186,9 +186,9 @@
     {
      "text": null,
      "clip": "OAP-react-03-PrebuiltSidebar",
-     "loom": "https://www.loom.com/share/f6046c58f21e44f391d048a2605ac5e2",
+     "loom": "https://www.loom.com/share/f64e184867b6435eb5b999fe97e8b4a6",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -211,9 +211,9 @@
     {
      "text": null,
      "clip": "OAP-react-04-PrebuiltPopup",
-     "loom": "https://www.loom.com/share/7c94a67975604c2eb5f2e7c91249afb1",
+     "loom": "https://www.loom.com/share/dc59f17eb8754dbd9838faef9a762247",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -236,9 +236,9 @@
     {
      "text": null,
      "clip": "OAP-react-05-ChatControls",
-     "loom": "https://www.loom.com/share/cf4ab5641caa4ac6bc6634fb917e43b1",
+     "loom": "https://www.loom.com/share/5dd953f5c52d442b88d22d08c48d6fd1",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -262,9 +262,9 @@
     {
      "text": null,
      "clip": "OAP-react-06-ProgrammaticControl",
-     "loom": "https://www.loom.com/share/e54d97fae7074c8f8697d7da3e71d492",
+     "loom": "https://www.loom.com/share/7bd124fa4ff240d3926e1abf6af2142c",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -287,9 +287,9 @@
     {
      "text": null,
      "clip": "OAP-react-15-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/21fa241b8af24943b93c11b72a17b3cb",
+     "loom": "https://www.loom.com/share/3381852d21b34d01a195b44c3e9edce9",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": [
@@ -316,9 +316,9 @@
     {
      "text": null,
      "clip": "OAP-react-16-HeadlessThreads",
-     "loom": "https://www.loom.com/share/7d487b2c9a4846868984b564205c5095",
+     "loom": "https://www.loom.com/share/cfdb1c710f3e44e99df6d135b24c89ad",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -341,9 +341,9 @@
     {
      "text": null,
      "clip": "OAP-react-07-CSS",
-     "loom": "https://www.loom.com/share/60398b003cfb4493b4fed87a0de6c74f",
+     "loom": "https://www.loom.com/share/e1225f6bb84c4dada84149470a4c49a8",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -366,9 +366,9 @@
     {
      "text": null,
      "clip": "OAP-react-09-Markdown",
-     "loom": "https://www.loom.com/share/2e747d02b3eb40a1b8c4e0d0c0c92554",
+     "loom": "https://www.loom.com/share/a482c5421957432782b430d938067782",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": []
@@ -392,9 +392,9 @@
     {
      "text": null,
      "clip": "OAP-react-08-Slots",
-     "loom": "https://www.loom.com/share/bbc7659c045647b1ab4320abf4b88318",
+     "loom": "https://www.loom.com/share/077fcf1f7df4468687afeb7c0f3469d5",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": []
@@ -418,9 +418,9 @@
     {
      "text": null,
      "clip": "OAP-react-10-HeadlessUI",
-     "loom": "https://www.loom.com/share/e7a71267892b4561976616aea355fda9",
+     "loom": "https://www.loom.com/share/844578c31898495aabdb05990f0db085",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -446,9 +446,9 @@
     {
      "text": null,
      "clip": "OAP-react-12-Reasoning",
-     "loom": "https://www.loom.com/share/4d3d3d743146468aa99c0d76d02bdc8b",
+     "loom": "https://www.loom.com/share/56d4e0dc40d84bf8bbea3d9ba8988c84",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -474,9 +474,9 @@
     {
      "text": null,
      "clip": "OAP-react-11-ReasoningMessages",
-     "loom": "https://www.loom.com/share/8c42c4ef2b214a8ea8c47418accc5a38",
+     "loom": "https://www.loom.com/share/4a95478590e442f585f452340652747c",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -499,9 +499,9 @@
     {
      "text": null,
      "clip": "OAP-react-13-Multimodal",
-     "loom": "https://www.loom.com/share/a5762ef26c8645c18c437a01714bd815",
+     "loom": "https://www.loom.com/share/f169977605464e4885318a95a8b97e29",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -524,9 +524,9 @@
     {
      "text": null,
      "clip": "OAP-react-14-Voice",
-     "loom": "https://www.loom.com/share/03e6995da7f949d28de9183fc5921bb4",
+     "loom": "https://www.loom.com/share/a2eafe9cc0c64cbca011912d9e041486",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": [
@@ -552,9 +552,9 @@
     {
      "text": null,
      "clip": "OAP-react-17-FrontendTools",
-     "loom": "https://www.loom.com/share/a8b54b00fbbd4d8b9707dbff761bed05",
+     "loom": "https://www.loom.com/share/1601528b66924146a182183d6b4010cf",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -577,9 +577,9 @@
     {
      "text": null,
      "clip": "OAP-react-37-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/aa6c8ebf4a4c4a7b8f7e1d1a99c44f5b",
+     "loom": "https://www.loom.com/share/f5850d795efe4764a140ae9107391fd0",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": []
@@ -604,23 +604,23 @@
     {
      "text": "Tool Call Rendering - JS",
      "clip": "OAP-react-20-ToolRendering",
-     "loom": "https://www.loom.com/share/d17eb33dfe0e459e99cedeb8d189d1e7",
+     "loom": "https://www.loom.com/share/ad1bf991cc2a44b781e7a6b737c42602",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     },
     {
      "text": "Tool Call Rendering (default render) - JS",
      "clip": "OAP-react-21-ToolRenderingDefault",
-     "loom": "https://www.loom.com/share/59d6463e87bc4ecbb9a498d4d9e891b3",
+     "loom": "https://www.loom.com/share/af6183cbd2804808a50c472c44452d50",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     },
     {
      "text": "Tool Call Rendering (custom render) - JS",
      "clip": "OAP-react-22-ToolRenderingCustom",
-     "loom": "https://www.loom.com/share/c57e95d6d0134106a4ed8fa191e3f64c",
+     "loom": "https://www.loom.com/share/097e9ecac3e7476bb23e65649c0dce1b",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -643,9 +643,9 @@
     {
      "text": null,
      "clip": "OAP-react-38-StateRendering",
-     "loom": "https://www.loom.com/share/469f1a188ae84ac2b3efa9a751ad3ea0",
+     "loom": "https://www.loom.com/share/ee152dfaeebc46a1a180cbd1595b1c71",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -668,9 +668,9 @@
     {
      "text": null,
      "clip": "OAP-react-23-Components",
-     "loom": "https://www.loom.com/share/5e4a44f3c95346dabb8d87f440d0ba67",
+     "loom": "https://www.loom.com/share/3adff7f305294cc09e9651895235a48e",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -693,9 +693,9 @@
     {
      "text": null,
      "clip": "OAP-react-32-ComponentsSurfaces",
-     "loom": "https://www.loom.com/share/6099f488eb9d4946b0ea8b07e2c9754c",
+     "loom": "https://www.loom.com/share/4503b3cf560d466fa79d28d108d81dfd",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -718,9 +718,9 @@
     {
      "text": null,
      "clip": "OAP-react-31-ComponentsCatalogs",
-     "loom": "https://www.loom.com/share/faef1f1ccace477ba6a42d6cbed84fbd",
+     "loom": "https://www.loom.com/share/863fc2b9161d4341b01123635fdb652a",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -746,9 +746,9 @@
     {
      "text": null,
      "clip": "OAP-react-39-ComponentsStandardCatalog",
-     "loom": "https://www.loom.com/share/056ac7635d6f4b03bf487d065ea1aa96",
+     "loom": "https://www.loom.com/share/0424362dece44df580e1b74fd9cac54c",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -776,9 +776,9 @@
     {
      "text": null,
      "clip": "OAP-react-35-ComponentsStateActions",
-     "loom": "https://www.loom.com/share/9fa40e1f26b74c4299f84c9bb7290ead",
+     "loom": "https://www.loom.com/share/a67f39ecf9034afe8d5cfaf0b929355b",
      "narration": "narration/scripts/OAP-react-35-ComponentsStateActions.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -816,9 +816,9 @@
     {
      "text": null,
      "clip": "OAP-react-33-ComponentsTheming",
-     "loom": "https://www.loom.com/share/ce92ee92e66f47afbada54d51163f997",
+     "loom": "https://www.loom.com/share/aae501dd4c6b482ba3ebbed89c1ef402",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": [],
@@ -848,9 +848,9 @@
     {
      "text": null,
      "clip": "OAP-react-34-ComponentsTransports",
-     "loom": "https://www.loom.com/share/bed13a81d03b44259b257cc4aac5dd8f",
+     "loom": "https://www.loom.com/share/65b134950da04f75af188418262cf423",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -873,9 +873,9 @@
     {
      "text": null,
      "clip": "OAP-react-36-ComponentsMarkdownMode",
-     "loom": "https://www.loom.com/share/e74b18a8722c4f789df49755ec3da56d",
+     "loom": "https://www.loom.com/share/4775f5ca724e4e0b8cf1836553be867a",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -899,9 +899,9 @@
     {
      "text": null,
      "clip": "OAP-react-40-ComponentsFromA2UI",
-     "loom": "https://www.loom.com/share/edebe539a0cc43b982282f2245c8e598",
+     "loom": "https://www.loom.com/share/d01677dbfb7b45a2b102aa69f1ddf71e",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -929,9 +929,9 @@
     {
      "text": null,
      "clip": "OAP-react-28-A2UI",
-     "loom": "https://www.loom.com/share/70d3455c073e49958bb0f5bdfd7fcc71",
+     "loom": "https://www.loom.com/share/ce316938e7b04ec997c5cb3baf6525b2",
      "narration": "narration/scripts/OAP-react-28-A2UI.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -974,9 +974,9 @@
     {
      "text": null,
      "clip": "OAP-react-29-A2UIDynamicSchema",
-     "loom": "https://www.loom.com/share/ad6a0906641e45d0a8b95a44609d9241",
+     "loom": "https://www.loom.com/share/0f723b8969134c5fbcca332b9720f6ee",
      "narration": "narration/scripts/OAP-react-29-A2UIDynamicSchema.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -1015,9 +1015,9 @@
     {
      "text": null,
      "clip": "OAP-react-30-A2UIFixedSchema",
-     "loom": "https://www.loom.com/share/9ceb8dfdb42f4b49ae1c56fed7f66c44",
+     "loom": "https://www.loom.com/share/de147d9d4196400bb102b6b41845abde",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1041,9 +1041,9 @@
     {
      "text": null,
      "clip": "OAP-react-25-JsonRender",
-     "loom": "https://www.loom.com/share/160d562cbd784ded8fe4cb00677ffcb8",
+     "loom": "https://www.loom.com/share/9c58a5115cf6484893a3974770df91d3",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1067,9 +1067,9 @@
     {
      "text": null,
      "clip": "OAP-react-26-Hashbrown",
-     "loom": "https://www.loom.com/share/3869fddcbd164dfbbff73f1859f6ff4f",
+     "loom": "https://www.loom.com/share/7b171ccc51c5419abc7f47f65631198f",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1092,9 +1092,9 @@
     {
      "text": null,
      "clip": "OAP-react-24-McpApps",
-     "loom": "https://www.loom.com/share/8197be321e744e7cad7c0460b7979c6e",
+     "loom": "https://www.loom.com/share/487e5e9ed38b46eeba832dcd18e1fc1c",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1118,9 +1118,9 @@
     {
      "text": null,
      "clip": "OAP-react-27-OpenGenerativeUI",
-     "loom": "https://www.loom.com/share/94b718cec6a14f03bfa4d73956ca4134",
+     "loom": "https://www.loom.com/share/317e1842b94a4c9f9a7a6aa48e4e4990",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1144,9 +1144,9 @@
     {
      "text": null,
      "clip": "OAP-react-41-SharedState",
-     "loom": "https://www.loom.com/share/dd3a50df27b04e2dae40f63444a78cca",
+     "loom": "https://www.loom.com/share/fc06801dc8d148a4807efb96bdebc302",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1172,9 +1172,9 @@
     {
      "text": null,
      "clip": "OAP-react-42-RenderAgentState",
-     "loom": "https://www.loom.com/share/c8ffd63a7000415196e966e9a1625eb9",
+     "loom": "https://www.loom.com/share/01a6e2a4fff64267b1520383a1543989",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1198,9 +1198,9 @@
     {
      "text": null,
      "clip": "OAP-react-43-StateStreaming",
-     "loom": "https://www.loom.com/share/247601c9c96e4a05bfa6c18f15494ac3",
+     "loom": "https://www.loom.com/share/9c8d9d65d3e446ad9345591571c8b262",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1223,9 +1223,9 @@
     {
      "text": null,
      "clip": "OAP-react-44-AgentReadOnly",
-     "loom": "https://www.loom.com/share/268cd1d177534077bfece0a035eb875d",
+     "loom": "https://www.loom.com/share/9148f87c7a8145e68287c3d9e194da56",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1248,9 +1248,9 @@
     {
      "text": null,
      "clip": "OAP-react-45-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/f416180c0ac64d859cae2c4cafb5755b",
+     "loom": "https://www.loom.com/share/4a729a7c12ca4168b81247fc9f448f1e",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1313,9 +1313,9 @@
     {
      "text": null,
      "clip": "OAP-react-46-GovernedActions",
-     "loom": "https://www.loom.com/share/3e525e2c43b942dbb3ce2e475c25c340",
+     "loom": "https://www.loom.com/share/8f62a8de1121498383282e2400bf9a00",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ],
    "notes": [
@@ -1341,9 +1341,9 @@
     {
      "text": null,
      "clip": "OAP-react-47-WebMCP",
-     "loom": "https://www.loom.com/share/fb2705ad1402440a91d8ad823d4c0b80",
+     "loom": "https://www.loom.com/share/cac14094c4584b8f98016a0e8ceaa860",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1366,9 +1366,9 @@
     {
      "text": null,
      "clip": "OAP-react-48-SubAgents",
-     "loom": "https://www.loom.com/share/089ea581e5da44788bd3a9aaf298524a",
+     "loom": "https://www.loom.com/share/973f6bbeedd145aa9ce3ce8a6174c3d0",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -1391,9 +1391,9 @@
     {
      "text": null,
      "clip": "OAP-react-18-AgentConfig",
-     "loom": "https://www.loom.com/share/6e99be3d5ee74b3f8cea628bf7d2053c",
+     "loom": "https://www.loom.com/share/ceb8c427fc084f49bc65ce49aa5d1b39",
      "narration": null,
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-07"
     }
    ]
   },
