@@ -53,9 +53,9 @@ export const PAGES_C = [
   {
     id: 'webmcp', name: 'Browser Agents - WebMCP', videoName: 'WebMCP',
     docPath: 'webmcp', route: 'webmcp',
-    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 35,
+    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 31,
     extraTabs: [
-      { filePath: 'frontend/app/webmcp/DeleteOrder.tsx', startLine: 1, endLine: 17 },
+      { filePath: 'frontend/app/webmcp/DeleteOrder.tsx', startLine: 1, endLine: 13 },
       { filePath: 'frontend/app/webmcp/expose-every/layout.tsx', startLine: 6, endLine: 12 },
     ],
     prompt: 'Which of my orders are shipped?',

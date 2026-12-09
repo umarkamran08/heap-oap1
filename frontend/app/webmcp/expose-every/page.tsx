@@ -1,6 +1,6 @@
 "use client";
-// HARNESS: mounts the doc's two tools under the defaultWebMCPTools provider: OrderSearch (webmcp
-// annotations) and DeleteOrder (webmcp: false, "Keep one tool private").
+// HARNESS: mounts the doc's two tools under the defaultWebMCPTools provider: OrderSearch (webmcp: true)
+// and DeleteOrder (webmcp: false, "Keep one tool private").
 import { OrderSearch } from "../OrderSearch";
 import { DeleteOrder } from "../DeleteOrder";
 

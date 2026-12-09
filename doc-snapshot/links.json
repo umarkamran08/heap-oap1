@@ -1,6 +1,6 @@
 {
  "root": "openai-agents-python",
- "savedAt": "2026-12-06",
+ "savedAt": "2026-12-09",
  "pages": {
   "/openai-agents-python/prebuilt-components/popup": [
    "/openai-agents-python/custom-look-and-feel/slots",
@@ -322,6 +322,7 @@
    "/openai-agents-python/frontend-tools",
    "/openai-agents-python/generative-ui/components",
    "/openai-agents-python/headless-threads",
+   "/openai-agents-python/intelligence/learned-skills",
    "/openai-agents-python/intelligence/overview",
    "/openai-agents-python/intelligence/quickstart",
    "/openai-agents-python/learning",

@@ -113,6 +113,11 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-11-29 (generative-ui/mcp-apps, inspector)
 
+## 2026-12-09 (webmcp, inspector)
+
+- webmcp: HIGH code, structure (+113 / -127)
+- inspector: LOW prose (+11 / -6)
+
 ## 2026-12-06 (webmcp, generative-ui/components, generative-ui/components/markdown-mode, generative-ui/components/transports, generative-ui/open-generative-ui, human-in-the-loop/governed-actions, multimodal-attachments, prebuilt-components/copilot-threads-drawer, shared-state/agent-readonly, shared-state/streaming)
 
 - generative-ui/components/transports: LOW prose (+1 / -1)
