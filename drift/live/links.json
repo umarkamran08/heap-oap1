@@ -214,12 +214,6 @@
    "/openai-agents-python/generative-ui/a2ui/advanced",
    "/openai-agents-python/generative-ui/a2ui/dynamic-schema"
   ],
-  "/openai-agents-python/generative-ui/mcp-apps": [
-   "/openai-agents-python/intelligence/quickstart"
-  ],
-  "/openai-agents-python/generative-ui/open-generative-ui": [
-   "/openai-agents-python/frontend-tools"
-  ],
   "/openai-agents-python/shared-state": [
    "/openai-agents-python/inspector",
    "/openai-agents-python/programmatic-control",
@@ -239,6 +233,12 @@
    "/openai-agents-python/inspector",
    "/openai-agents-python/shared-state",
    "/openai-agents-python/shared-state/streaming"
+  ],
+  "/openai-agents-python/generative-ui/mcp-apps": [
+   "/openai-agents-python/intelligence/quickstart"
+  ],
+  "/openai-agents-python/generative-ui/open-generative-ui": [
+   "/openai-agents-python/frontend-tools"
   ],
   "/openai-agents-python/human-in-the-loop": [
    "/openai-agents-python/human-in-the-loop/headless",
@@ -266,6 +266,7 @@
    "/openai-agents-python/frontend-tools",
    "/openai-agents-python/generative-ui/components",
    "/openai-agents-python/headless-threads",
+   "/openai-agents-python/intelligence/learned-skills",
    "/openai-agents-python/intelligence/overview",
    "/openai-agents-python/intelligence/quickstart",
    "/openai-agents-python/learning",
@@ -277,11 +278,11 @@
    "/openai-agents-python/vs-code-extension"
   ],
   "/openai-agents-python/telemetry": [],
-  "/openai-agents-python/community-frameworks": [],
   "/openai-agents-python/vs-code-extension": [
    "/openai-agents-python/troubleshooting/event-inspector",
    "/openai-agents-python/troubleshooting/hook-explorer"
   ],
-  "/openai-agents-python/build-with-agents": []
+  "/openai-agents-python/build-with-agents": [],
+  "/openai-agents-python/community-frameworks": []
  }
 }

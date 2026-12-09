@@ -197,16 +197,6 @@
    "group": "Generative UI > Declarative"
   },
   {
-   "url": "/openai-agents-python/generative-ui/mcp-apps",
-   "name": "MCP Apps",
-   "group": "Generative UI > Open-ended"
-  },
-  {
-   "url": "/openai-agents-python/generative-ui/open-generative-ui",
-   "name": "Open Generative UI",
-   "group": "Generative UI > Open-ended"
-  },
-  {
    "url": "/openai-agents-python/shared-state",
    "name": "Shared State",
    "group": "Interactivity > Shared state"
@@ -225,6 +215,16 @@
    "url": "/openai-agents-python/shared-state/agent-readonly",
    "name": "Agent Read-Only Context",
    "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/openai-agents-python/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/openai-agents-python/generative-ui/open-generative-ui",
+   "name": "Open Generative UI",
+   "group": "Generative UI > Open-ended"
   },
   {
    "url": "/openai-agents-python/human-in-the-loop",
