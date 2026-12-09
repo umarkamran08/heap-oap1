@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + OpenAI Agents (Python) (react): https://docs.co
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-oap1` (branch `main`).
+- GitHub: `umarkamran08/heap-oap1` (branch `main`).
 - Ports (never 3000 / 8000):
   - **3090**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
   - **8091**: quickstart agent (backend/main.py)
