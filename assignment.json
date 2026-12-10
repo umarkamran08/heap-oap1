@@ -984,7 +984,7 @@
     "evidence": [
      {
       "text": "renders cards progressively as data items arrive",
-      "caption": "Code-tab agent used as is; A2UI render error (reading map)"
+      "caption": "A2UI render error instead of cards"
      }
     ],
     "note": [
@@ -1262,7 +1262,7 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "review": {
     "verdict": null,
     "approvedAt": null,
@@ -1270,7 +1270,7 @@
    },
    "findings": [],
    "notes": [
-    "Note: the page says to use useHumanInTheLoop on this framework (interrupts unavailable)."
+    "Note: page says interrupts are not available here, use useHumanInTheLoop instead."
    ],
    "links": []
   },
@@ -1282,7 +1282,7 @@
    "child": true,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "review": {
     "verdict": null,
     "approvedAt": null,
@@ -1290,7 +1290,7 @@
    },
    "findings": [],
    "notes": [
-    "Note: the page says to use useHumanInTheLoop on this framework (interrupts unavailable)."
+    "Note: page says interrupts are not available here, use useHumanInTheLoop instead."
    ],
    "links": []
   },

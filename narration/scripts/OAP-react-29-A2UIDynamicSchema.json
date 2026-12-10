@@ -1,63 +1,41 @@
 {
  "clip": "OAP-react-29-A2UIDynamicSchema",
  "finding": "5",
+ "page": "a2ui-dynamic",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the dynamic schema page under A2UI, OpenAI Agents with React, and umm, it's not working right."
+   "text": "I'm on the Dynamic Schema page under A2UI, OpenAI Agents on React, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "The page says the middleware renders the cards, umm, progressively, bit by bit as the data items arrive."
+   "text": "So this is supposed to render cards in the chat as the data comes in."
   },
   {
    "at": "ide",
-   "text": "Here's the project, I took the agent straight from the code tab, no changes."
-  },
-  {
-   "at": "+",
-   "text": "It's a2ui dynamic dot py with the A2UI toolkit, umm, and the page is the doc's too."
+   "text": "This is my project, so this file has the code from the page, and this one is the agent from the code tab,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's run it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'll ask it for my team's performance, umm, so it should build a little dashboard of cards."
-  },
-  {
-   "at": "+",
-   "text": "Let's see if the cards come in."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking its time."
+   "text": "if I ask it for my team performance, it should show a dashboard."
   },
   {
    "at": "result",
-   "text": "And no dashboard at all, just a render error, cannot read properties of undefined, reading map."
-  },
-  {
-   "at": "server-error",
-   "text": "And the terminal printed an error during the run too, umm, I'll leave that up for a second."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, generate a2ui runs and returns the surface, but it never renders on the page."
+   "text": "But, uh, as you can see there's just a render error, and no cards at all."
   },
   {
    "at": "+",
-   "text": "So, umm, worth a look when you get a chance."
+   "text": "So please look into this one. Thank you."
   }
- ],
- "page": "a2ui-dynamic"
+ ]
 }

@@ -69,7 +69,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui-dynamic', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI Dynamic Schema', videoName: 'A2UIDynamicSchema',
+    id: 'a2ui-dynamic', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI Dynamic Schema', videoName: 'A2UIDynamicSchema',
     docPath: 'generative-ui/a2ui/dynamic-schema', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [{ filePath: 'backend/demo_agents/a2ui_dynamic.py', startLine: 210, endLine: 238 }],
