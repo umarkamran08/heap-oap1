@@ -30,7 +30,7 @@ const SHOWN_IN_FRONTEND = /^(\.env\.local|\.gitignore|AGENTS\.md|package-lock\.j
 export const GREYED_FILE = /^(\.env(\..+)?|next-env\.d\.ts)$/;
 
 /** Never shown in the explorer: harness folders, secrets, build output. */
-const HIDDEN = /^(\.env.*|\.git|\.github|\.qa|autorecorder|narration|doc-snapshot|reference|report|out|tools|ci|ci-logs|logs|assignment\.json|FINDINGS\.md|CLAUDE\.md|AGENTS\.md|node_modules|\.next|__pycache__|\.venv|uv\.lock|package-lock\.json)$/;
+const HIDDEN = /^(\.env.*|\.git|\.github|\.qa|autorecorder|narration|doc-snapshot|reference|report|out|plan-out|drift|harness|tools|ci|ci-logs|logs|assignment\.json|FINDINGS\.md|CLAUDE\.md|AGENTS\.md|node_modules|\.next|__pycache__|\.venv|uv\.lock|package-lock\.json)$/;
 
 /** The frontend folder that holds the page's code (the nearest package.json above `file`), or null. */
 export function frontendDirFor(rootDir: string, file: string): string | null {
@@ -77,10 +77,18 @@ export function frontendLogLines(rootDir: string, port: string): string[] {
   } catch {
     return [];
   }
-  const out: string[] = [];
-  for (const l0 of raw.split(/\r?\n/)) {
+  // A Windows terminal moves the cursor instead of ending the line, and ptyrun.cjs strips that move from
+  // the .log, so two lines arrive glued ("> next dev -p 3350▲ Next.js"): also break on a cursor move or a
+  // lone \r, and before a banner marker that is not at the start of its line.
+  raw = raw
     // eslint-disable-next-line no-control-regex
-    const l = l0.replace(/\x1b\[[0-9;?]*[A-Za-z]/g, '').replace(/\s+$/, '');
+    .replace(/\x1b\[\d*(?:;\d*)?[Hf]/g, '\n')
+    // eslint-disable-next-line no-control-regex
+    .replace(/\x1b\][^\x07\x1b]*(?:\x07|\x1b\\)|\x1b\[[0-9;?]*[A-Za-z]/g, '')
+    .replace(/([^\s])[ \t]*(?=▲|✓|- (?:Local|Network|Environments):)/g, '$1\n');
+  const out: string[] = [];
+  for (const l0 of raw.split(/\r\n|\r|\n/)) {
+    const l = l0.replace(/\s+$/, '');
     if (!l.trim() || l.length > 120) continue;
     if (!/(Next\.js|Local:|Ready in|Starting\.\.\.|✓ Ready|ready - started|Compiled)/.test(l)) continue;
     if (l.includes('/home/') || /[A-Za-z]:\\/.test(l) || /Network:/.test(l)) continue;

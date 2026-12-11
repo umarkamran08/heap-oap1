@@ -1,63 +1,41 @@
 {
  "clip": "OAP-react-28-A2UI",
  "finding": "4",
+ "page": "a2ui",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this one's the A2UI page for OpenAI Agents, React, and umm, I've got an issue to show here."
+   "text": "So this is the A2UI page, OpenAI Agents on React, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "It says the agent emits A2UI operations and the middleware, umm, renders them as surfaces in the chat, so that's what should happen here."
+   "text": "This line is supposed to let the agent answer with cards and not only text."
   },
   {
    "at": "ide",
-   "text": "This is my app, and the agent is the OpenAI Agents one from the dynamic schema code tab."
-  },
-  {
-   "at": "+",
-   "text": "That's a2ui dynamic dot py with the A2UI toolkit, umm, used as is."
+   "text": "So this is my project, this file has the code from the page, and this one is the agent from Dynamic Schema,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and here are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's try it out."
+   "text": "Now moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking for my sales dashboard for this quarter, umm, which should come back as a surface in the chat."
-  },
-  {
-   "at": "+",
-   "text": "Let's see what it renders."
-  },
-  {
-   "at": "sent",
-   "text": "Give it a sec."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still working on it."
+   "text": "if I ask it for my sales dashboard, it should show it here in the chat."
   },
   {
    "at": "result",
-   "text": "And instead of a dashboard, uh, I just get a red render error box, cannot read properties of undefined, reading map."
-  },
-  {
-   "at": "server-error",
-   "text": "And the terminal printed an error during the run too, umm, I'll leave that up for a second."
-  },
-  {
-   "at": "notepad",
-   "text": "So yeah, the agent run finishes, but the surface itself never renders, just that render error."
+   "text": "But, uh, as you can see I just get a red error box, and there's no dashboard."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found here, please take a look."
+   "text": "So please have a look at this. Thank you."
   }
- ],
- "page": "a2ui"
+ ]
 }

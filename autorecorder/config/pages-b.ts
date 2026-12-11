@@ -61,7 +61,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI', videoName: 'A2UI',
+    id: 'a2ui', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI', videoName: 'A2UI',
     docPath: 'generative-ui/a2ui', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [{ filePath: 'backend/demo_agents/a2ui_dynamic.py', startLine: 210, endLine: 238 }],
@@ -113,10 +113,9 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-state-actions', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
+    id: 'components-state-actions', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
-    ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 16, endLine: 53,
-    ideAddedText: '<p>In cart: {inCart}</p>{/* HARNESS */}',
+    ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', ideAddedText: '<p>In cart: {inCart}</p>{/* HARNESS */}', startLine: 16, endLine: 53, extraTabs: [{ filePath: 'backend/main.py', startLine: 1, endLine: 16 }],
     prompt: "Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.",
     timeouts: { replyStartMs: 60000, replyStreamMs: 60000 },
   },

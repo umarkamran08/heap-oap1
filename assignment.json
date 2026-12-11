@@ -785,7 +785,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "\"Add to cart\" must add to the cart, with no message to the agent.",
+      "text": "component: ProductCard,",
       "caption": "No ProductCard renders, cart stays empty"
      }
     ],
@@ -938,8 +938,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "It renders them as surfaces in the chat",
-      "caption": "the surface never renders: A2UI render error (reading map)"
+      "text": "a2ui={{ catalog: myCatalog }}",
+      "caption": "The surface never renders: A2UI render error (reading map)"
      }
     ],
     "note": [

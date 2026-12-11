@@ -1,0 +1,11 @@
+{
+ "text": "if I ask it for two shoes, it should show two cards with an add to cart button.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.839,
+ "file": "c1b2d937efba193d786229de13d74b6f.mp3",
+ "clip": "OAP-react-35-ComponentsStateActions",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
