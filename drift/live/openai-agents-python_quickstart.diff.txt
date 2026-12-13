@@ -1,0 +1,2 @@
+-           npm install @copilotkit/runtime @copilotkit/react-core @ag-ui/client@1.0.2
++           npm install @copilotkit/runtime @copilotkit/react-core @ag-ui/client@1.0.5

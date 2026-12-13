@@ -1,6 +1,6 @@
 {
  "root": "openai-agents-python",
- "savedAt": "2026-11-18",
+ "savedAt": "2026-12-13",
  "pages": [
   {
    "url": "/openai-agents-python/quickstart",
@@ -78,6 +78,16 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
+   "url": "/openai-agents-python/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/openai-agents-python/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
+  },
+  {
    "url": "/openai-agents-python/custom-look-and-feel/css",
    "name": "CSS Customization",
    "group": "Basics > Custom Look and Feel"
@@ -101,16 +111,6 @@
    "url": "/openai-agents-python/custom-look-and-feel/reasoning-messages",
    "name": "Reasoning Messages",
    "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/openai-agents-python/prebuilt-components/copilot-threads-drawer",
-   "name": "Threads Drawer",
-   "group": "Basics > Threads"
-  },
-  {
-   "url": "/openai-agents-python/headless-threads",
-   "name": "Headless Threads",
-   "group": "Basics > Threads"
   },
   {
    "url": "/openai-agents-python/generative-ui/tool-based",

@@ -214,26 +214,6 @@
    "/openai-agents-python/generative-ui/a2ui/advanced",
    "/openai-agents-python/generative-ui/a2ui/dynamic-schema"
   ],
-  "/openai-agents-python/shared-state": [
-   "/openai-agents-python/inspector",
-   "/openai-agents-python/programmatic-control",
-   "/openai-agents-python/shared-state/agent-readonly",
-   "/openai-agents-python/shared-state/rendering-in-app",
-   "/openai-agents-python/shared-state/streaming"
-  ],
-  "/openai-agents-python/shared-state/rendering-in-app": [
-   "/openai-agents-python/shared-state",
-   "/openai-agents-python/shared-state/agent-readonly",
-   "/openai-agents-python/shared-state/streaming"
-  ],
-  "/openai-agents-python/shared-state/streaming": [
-   "/openai-agents-python/shared-state"
-  ],
-  "/openai-agents-python/shared-state/agent-readonly": [
-   "/openai-agents-python/inspector",
-   "/openai-agents-python/shared-state",
-   "/openai-agents-python/shared-state/streaming"
-  ],
   "/openai-agents-python/generative-ui/mcp-apps": [
    "/openai-agents-python/intelligence/quickstart"
   ],
@@ -257,6 +237,26 @@
    "/openai-agents-python/human-in-the-loop",
    "/openai-agents-python/human-in-the-loop/useInterrupt"
   ],
+  "/openai-agents-python/shared-state": [
+   "/openai-agents-python/inspector",
+   "/openai-agents-python/programmatic-control",
+   "/openai-agents-python/shared-state/agent-readonly",
+   "/openai-agents-python/shared-state/rendering-in-app",
+   "/openai-agents-python/shared-state/streaming"
+  ],
+  "/openai-agents-python/shared-state/rendering-in-app": [
+   "/openai-agents-python/shared-state",
+   "/openai-agents-python/shared-state/agent-readonly",
+   "/openai-agents-python/shared-state/streaming"
+  ],
+  "/openai-agents-python/shared-state/streaming": [
+   "/openai-agents-python/shared-state"
+  ],
+  "/openai-agents-python/shared-state/agent-readonly": [
+   "/openai-agents-python/inspector",
+   "/openai-agents-python/shared-state",
+   "/openai-agents-python/shared-state/streaming"
+  ],
   "/openai-agents-python/inspector": [
    "/openai-agents-python/AG-UI-Streams",
    "/openai-agents-python/agent-config",
@@ -277,12 +277,12 @@
    "/openai-agents-python/troubleshooting/error-debugging",
    "/openai-agents-python/vs-code-extension"
   ],
-  "/openai-agents-python/telemetry": [],
   "/openai-agents-python/vs-code-extension": [
    "/openai-agents-python/troubleshooting/event-inspector",
    "/openai-agents-python/troubleshooting/hook-explorer"
   ],
   "/openai-agents-python/build-with-agents": [],
+  "/openai-agents-python/telemetry": [],
   "/openai-agents-python/community-frameworks": []
  }
 }
