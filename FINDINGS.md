@@ -43,3 +43,10 @@ Stack: `@copilotkit/react-core` 1.92.0, `@copilotkit/runtime` 1.92.0 (npm latest
 - **#18** Voice (level 4): `AGENT_URL` is a base URL on Voice (`${AGENT_URL}/voice`) but a full endpoint on the Quickstart's existing-agent route (fallback `…/agent`).
 - **#19** Headless UI logs `[langgraph-python:headless-simple]` (wrong framework label).
 - **#20** Chat controls: `analytics` undefined.
+
+## Standard catalog (Built-in Agent): the owner's share of the team split (2026-12-14)
+
+The 10 per-component pages Code, Markdown, Math, ShimmerText, Link, Tooltip, Button, Pressable, Form and TextField (default-framework docs, `https://docs.copilotkit.ai/generative-ui/components/standard-catalog/<slug>`) run on a Built-in Agent hosted here (`frontend/app/api/copilotkit-builtin-catalog`, HARNESS), set up as the Components and surfaces page (Built-in Agent, React) shows.
+- **Setup, Components and surfaces page (not one of the 10):** the install step `npm install @copilotkit/react-core @copilotkit/runtime @tanstack/ai @tanstack/ai-openai` fails today with `ETARGET No matching version found for @tanstack/ai@^1.14.0`: `@tanstack/ai-openai` 1.3.0 pulls `@tanstack/openai-base` 1.3.0, which needs an unpublished `@tanstack/ai` 1.14.0 (latest 1.13.1). One local run so far. Harness install: `"overrides": { "@tanstack/openai-base": "1.2.1" }` in `frontend/package.json` (HARNESS; JSON has no comments).
+- **Setup, Components and surfaces page:** the runtime's `chat({...})` has no `threadId`; `@tanstack/ai` throws "chat() needs a threadId". Harness adds `threadId: input.threadId` (HARNESS, level 3).
+- Tooltip lists slots only, no props table.

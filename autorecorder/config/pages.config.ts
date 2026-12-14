@@ -14,6 +14,7 @@ import { definePages } from '../core/types';
 import { PAGES_A } from './pages-a';
 import { PAGES_B } from './pages-b';
 import { PAGES_C } from './pages-c';
+import { PAGES_D } from './pages-d';
 
 /** Registered but not recorded, with the reason printed on every run. */
 export const SKIP_RECORDING: Record<string, string> = {};
@@ -34,6 +35,7 @@ export const PAGES = definePages([
   ...PAGES_A,
   ...PAGES_B,
   ...PAGES_C,
+  ...PAGES_D, // Standard catalog component pages on the Built-in Agent (owner 2026-12-14), clips 49-58
 
   // --- Batch 2: the remaining runnable pages of the LangGraph JS track (37) ---
   // --- Rows from the team testing doc not covered above ---

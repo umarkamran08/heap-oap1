@@ -114,6 +114,13 @@
     "Section",
     "Section"
    ]
+  },
+  {
+   "label": "Standard catalog (Built-in Agent)",
+   "cells": [
+    "Section",
+    "Section"
+   ]
   }
  ],
  "pages": [
@@ -1425,6 +1432,186 @@
     }
    ],
    "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
+  },
+  {
+   "id": "stdcat-code",
+   "label": "Code",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/code",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-markdown",
+   "label": "Markdown",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/markdown",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-math",
+   "label": "Math",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/math",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-shimmer-text",
+   "label": "ShimmerText",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/shimmer-text",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-link",
+   "label": "Link",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/link",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-tooltip",
+   "label": "Tooltip",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/tooltip",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-button",
+   "label": "Button",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/button",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-pressable",
+   "label": "Pressable",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/pressable",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-form",
+   "label": "Form",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/form",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
+  },
+  {
+   "id": "stdcat-text-field",
+   "label": "TextField",
+   "kind": "guide",
+   "group": "Standard catalog (Built-in Agent)",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/text-field",
+   "reachable": "sidebar",
+   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+   "status": "–",
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "findings": [],
+   "links": []
   }
  ]
 }
