@@ -27,7 +27,7 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'backend/main.py', startLine: 1, endLine: 16 },
       { filePath: 'frontend/app/api/copilotkit/route.ts', startLine: 1, endLine: 22 },
-      { filePath: 'frontend/app/layout.tsx', startLine: 1, endLine: 18 },
+      { filePath: 'frontend/app/layout.tsx', startLine: 1, endLine: 15 },
       { filePath: 'frontend/app/page.tsx', startLine: 1, endLine: 11 },
     ],
     prompt: 'Tell me in one sentence what this app can do.',
