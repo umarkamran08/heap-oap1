@@ -18,7 +18,7 @@ export default function Page() {
       <div style={{ height: "100vh", display: "flex", flexDirection: "column" }}>
         <div style={{ padding: "6px 12px", fontSize: 12, opacity: 0.6 }}>Standard catalog · {component} · Built-in Agent</div>
         <div style={{ flex: 1, minHeight: 0 }}>
-          {/* HARNESS: agentId; this repo's root layout sets agent="openai_agent" (OpenAI Agents quickstart), which the nested provider inherits */}
+          {/* HARNESS: agentId "default" (the Built-in Agent route registers it as default) */}
           <CopilotChat agentId="default" />
         </div>
       </div>
