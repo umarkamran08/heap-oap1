@@ -698,9 +698,7 @@
      "filmed": "2026-12-14"
     }
    ],
-   "notes": [
-    "Note: `Product` and `ProductRow` are used but never defined on the page."
-   ]
+   "notes": []
   },
   {
    "id": "components-catalogs",
@@ -1349,9 +1347,7 @@
      "filmed": "2026-12-14"
     }
    ],
-   "notes": [
-    "Note: `searchOrders` is never defined on the page (any stand-in returning orders works)."
-   ]
+   "notes": []
   },
   {
    "id": "subagents",
