@@ -1442,14 +1442,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/code",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-49-StdCatalogCode",
+     "loom": "https://www.loom.com/share/2e69d63899d34fe09911561683c2bb2a",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-markdown",
@@ -1460,14 +1468,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/markdown",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-50-StdCatalogMarkdown",
+     "loom": "https://www.loom.com/share/f10eae3c85644ab8b833108cc6be5db4",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-math",
@@ -1478,14 +1494,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/math",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-51-StdCatalogMath",
+     "loom": "https://www.loom.com/share/40aa52cfd76b4280881ef7df977a9f6e",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-shimmer-text",
@@ -1496,14 +1520,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/shimmer-text",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-52-StdCatalogShimmerText",
+     "loom": "https://www.loom.com/share/dae6aea53b4942b093c66129a9827bcb",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-link",
@@ -1514,14 +1546,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/link",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-53-StdCatalogLink",
+     "loom": "https://www.loom.com/share/99e3652fbd984249b0acaee49a697520",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-tooltip",
@@ -1532,14 +1572,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/tooltip",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-54-StdCatalogTooltip",
+     "loom": "https://www.loom.com/share/66eba6f8c37c40559867e54519cfffb8",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-button",
@@ -1550,14 +1598,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/button",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-55-StdCatalogButton",
+     "loom": "https://www.loom.com/share/c7ec7ce8d7c8437999c276ccd940277e",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-pressable",
@@ -1568,14 +1624,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/pressable",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-56-StdCatalogPressable",
+     "loom": "https://www.loom.com/share/a1f72754814b4ff587cddb5fda92456b",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-form",
@@ -1586,14 +1650,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/form",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-57-StdCatalogForm",
+     "loom": "https://www.loom.com/share/8ec54c16182a401e880178eb1cb96008",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "stdcat-text-field",
@@ -1604,14 +1676,22 @@
    "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/text-field",
    "reachable": "sidebar",
    "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "–",
+   "status": "✅",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
    "findings": [],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "OAP-react-58-StdCatalogTextField",
+     "loom": "https://www.loom.com/share/7f8c50a702ad46248078246e2a154983",
+     "narration": null,
+     "filmed": "2026-12-14"
+    }
+   ]
   }
  ]
 }
