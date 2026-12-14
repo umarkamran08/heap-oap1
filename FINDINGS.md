@@ -43,4 +43,3 @@ Stack: `@copilotkit/react-core` 1.92.0, `@copilotkit/runtime` 1.92.0 (npm latest
 - **#18** Voice (level 4): `AGENT_URL` is a base URL on Voice (`${AGENT_URL}/voice`) but a full endpoint on the Quickstart's existing-agent route (fallback `…/agent`).
 - **#19** Headless UI logs `[langgraph-python:headless-simple]` (wrong framework label).
 - **#20** Chat controls: `analytics` undefined.
-- **#21** Next.js logs `require('node:crypto').randomUUID()` "unstable value in a Client Component" from `CopilotKitProvider` on every route.
