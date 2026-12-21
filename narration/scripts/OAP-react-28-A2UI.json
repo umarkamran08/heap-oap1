@@ -11,11 +11,15 @@
   },
   {
    "at": "evidence",
-   "text": "This line is supposed to let the agent answer with cards and not only text."
+   "text": "So a catalog is supposed to turn on A2UI, and the agent gets a tool to show UI in the chat."
+  },
+  {
+   "at": "evidence#2",
+   "text": "This is where I pass it, same as the page. But, uh, I only get an error in the chat, and nothing on here tells you that could happen."
   },
   {
    "at": "ide",
-   "text": "So this is my project, this file has the code from the page, and this one is the agent from Dynamic Schema,"
+   "text": "So this is my project, here's that line, and this one is the agent from Dynamic Schema,"
   },
   {
    "at": "versions",
@@ -31,11 +35,11 @@
   },
   {
    "at": "result",
-   "text": "But, uh, as you can see I just get a red error box, and there's no dashboard."
+   "text": "But, uh, I just get a red error box where the dashboard should be."
   },
   {
    "at": "+",
-   "text": "So please have a look at this. Thank you."
+   "text": "So please find out why it breaks. Thank you."
   }
  ]
 }

@@ -1,0 +1,11 @@
+{
+ "text": "This is where I pass it, same as the page. But, uh, I only get an error in the chat, and nothing on here tells you that could happen.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.761,
+ "file": "d80c726586e024017f24a6044bbe3a69.mp3",
+ "clip": "OAP-react-28-A2UI",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -793,8 +793,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "You want a product card that the agent rendered to act like the rest of your app.",
+      "select": "You want a product card that the agent rendered to act like the rest of your app.",
+      "caption": "The promise"
+     },
+     {
       "text": "component: ProductCard,",
-      "caption": "No ProductCard renders, cart stays empty"
+      "select": "component: ProductCard,",
+      "caption": "Used as shown; no card renders and the page gives no warning"
      }
     ],
     "note": [
@@ -946,8 +952,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "it enables A2UI and it injects the A2UI tool into your agent",
+      "select": "it enables A2UI and it injects the A2UI tool into your agent",
+      "caption": "The promise"
+     },
+     {
       "text": "a2ui={{ catalog: myCatalog }}",
-      "caption": "The surface never renders: A2UI render error (reading map)"
+      "select": "a2ui={{ catalog: myCatalog }}",
+      "caption": "Used as is; A2UI render error and the page gives no warning"
      }
     ],
     "note": [
@@ -991,8 +1003,14 @@
     "level": 1,
     "evidence": [
      {
-      "text": "renders cards progressively as data items arrive",
-      "caption": "A2UI render error instead of cards"
+      "text": "That is all the default path needs.",
+      "select": "That is all the default path needs.",
+      "caption": "The promise"
+     },
+     {
+      "text": "The dashboard renders in the chat with the components from your catalog.",
+      "select": "The dashboard renders in the chat with the components from your catalog.",
+      "caption": "A2UI render error instead; the page gives no warning"
      }
     ],
     "note": [

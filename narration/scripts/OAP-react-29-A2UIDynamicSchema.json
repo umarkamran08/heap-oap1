@@ -11,11 +11,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this is supposed to render cards in the chat as the data comes in."
+   "text": "So it says you don't need anything else after this, it should just work."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And you'd get a dashboard in the chat, made from your own components. But, uh, with the page's code I get an error in its place, and the page never mentions that error."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page, and this one is the agent from the code tab,"
+   "text": "This is my project, so here I pass the catalog, and this one is the agent from the code tab,"
   },
   {
    "at": "versions",
@@ -31,11 +35,11 @@
   },
   {
    "at": "result",
-   "text": "But, uh, as you can see there's just a render error, and no cards at all."
+   "text": "But, uh, there's just a render error, so none of my components show up."
   },
   {
    "at": "+",
-   "text": "So please look into this one. Thank you."
+   "text": "So please test these steps with OpenAI Agents. Thank you."
   }
  ]
 }

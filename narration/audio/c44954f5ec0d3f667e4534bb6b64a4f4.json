@@ -1,0 +1,11 @@
+{
+ "text": "And you'd get a dashboard in the chat, made from your own components. But, uh, with the page's code I get an error in its place, and the page never mentions that error.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.044,
+ "file": "c44954f5ec0d3f667e4534bb6b64a4f4.mp3",
+ "clip": "OAP-react-29-A2UIDynamicSchema",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
