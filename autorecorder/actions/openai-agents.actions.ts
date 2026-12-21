@@ -4,6 +4,8 @@ import { type PageActionHandler, type PageRecordConfig, type ActionContext } fro
 import { sendPrompt, waitForAgentResponseCompletion } from '../core/actions';
 import { getGlobalCursorPos, humanGlide, idleNudge, sleep } from '../core/overlays/cursor';
 import { glideClick, glideTo } from '../core/glide-click';
+import { attachFile } from '../core/attach-file';
+import { typedPrompt } from '../core/prompt-style';
 import { runStandardAction } from '../core/actions';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { clickTaskbarApp, ensureOverlays, waitForHydration } from '../core/overlays/taskbar';
@@ -531,21 +533,20 @@ function scripted(steps: Step[]): PageActionHandler {
         await tracked('press', s.press, () => page.keyboard.press(s.press));
         await sleep(s.holdMs ?? 1500);
       } else if ('attach' in s) {
-        // The doc's own path: the chat's + button -> "Add attachments" -> pick a file (repo-relative).
+        // The doc's own path: the chat's + button -> "Add attachments" -> pick the file in the Open window (core/attach-file.ts).
         mark('click', 'attach');
-        await glideClick(page, page.locator('[data-testid="copilot-add-menu-button"]').first());
-        await sleep(900);
-        const chooser = page.waitForEvent('filechooser', { timeout: 15000 });
-        await glideClick(page, page.getByRole('menuitem', { name: /add attachments/i }).first());
-        const fc = await chooser;
-        await tracked('attach', s.attach, () => fc.setFiles(join(root, s.attach)));
-        const chip = await page.locator('[data-testid="copilot-attachment-queue"] img').first()
-          .waitFor({ state: 'visible', timeout: 15000 }).then(() => true).catch(() => false);
+        const chip = await attachFile(page, {
+          file: s.attach,
+          rootPath: root,
+          addButton: page.locator('[data-testid="copilot-add-menu-button"]').first(),
+          menuItem: page.getByRole('menuitem', { name: /add attachments/i }).first(),
+          preview: page.locator('[data-testid="copilot-attachment-queue"] img').first(),
+        });
         void checkpoint('attach', 'attachment preview above the input', async () => (chip ? s.attach : null));
         if (!chip) ctx.fail(`The attachment ${s.attach} never showed in the input.`);
         await sleep(s.holdMs ?? 2500);
       } else if ('prompt' in s) {
-        await keyboardSend(page, { ...config, prompt: s.prompt }, root, ctx);
+        await keyboardSend(page, { ...config, prompt: typedPrompt(s.prompt, config) }, root, ctx);
       } else if ('waitText' in s) {
         const ok = await page.getByText(s.waitText, { exact: false }).first()
           .waitFor({ state: 'visible', timeout: s.timeoutMs ?? 120000 }).then(() => true).catch(() => false);
