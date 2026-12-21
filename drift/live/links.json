@@ -281,8 +281,8 @@
    "/openai-agents-python/troubleshooting/event-inspector",
    "/openai-agents-python/troubleshooting/hook-explorer"
   ],
-  "/openai-agents-python/build-with-agents": [],
   "/openai-agents-python/telemetry": [],
+  "/openai-agents-python/build-with-agents": [],
   "/openai-agents-python/community-frameworks": []
  }
 }
