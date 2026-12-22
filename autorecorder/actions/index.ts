@@ -17,7 +17,6 @@ import {
   runKeyboardSendAction,
   runOpenGenUiAction,
   runPromptOrError,
-  runRenderingInAppAction,
   runStateActionsAction,
   runThreadsDrawerAction,
   runVoiceMicAction,
@@ -34,7 +33,6 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'a2ui-dynamic': runA2uiDynamicFindingAction, // #5
   'a2ui-fixed': runA2uiFixedFindingAction, // #30
   // ✅ since 2026-11-20 (minor notes only)
-  'rendering-in-app': runRenderingInAppAction, // harness route with agent="openai_agent"
   'headless-threads': runHeadlessThreadsAction,
   hashbrown: runKeyboardSendAction,
   // ✅ pages with a page-specific take

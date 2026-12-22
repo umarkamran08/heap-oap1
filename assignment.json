@@ -1184,14 +1184,17 @@
    "child": false,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
-   "findings": [],
+   "findings": [
+    31
+   ],
    "notes": [
+    "Issue: frontend only, nothing on the page for the OpenAI Agents agent to add a task to the list.",
     "Note: useAgent() and the provider default to the \"default\" agent; add agent=\"openai_agent\" to the provider."
    ],
    "links": [
@@ -1199,10 +1202,30 @@
      "text": null,
      "clip": "OAP-react-42-RenderAgentState",
      "loom": "https://www.loom.com/share/b83a43266ccc4de98b18c68011f0b363",
-     "narration": null,
+     "narration": "narration/scripts/OAP-react-42-RenderAgentState.json",
      "filmed": "2026-12-21"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears in the canvas list.",
+      "select": "A new item appears in the canvas list."
+     },
+     {
+      "text": "Every time the agent mutates its state, whether from a tool call, node transition",
+      "select": "whether from a tool call, node transition",
+      "caption": "No agent tool or OpenAI Agents setup on the page writes the canvas items (FINDINGS.md #31)"
+     }
+    ],
+    "note": [
+     "page says ask the agent to add a task and a new item appears in the canvas list",
+     "it says a tool call can change the state",
+     "but the page only has the react side, canvas and sidebar",
+     "no tool or setup for the openai agents agent, so u dont know what ur agent needs"
+    ]
+   }
   },
   {
    "id": "state-streaming",

@@ -12,8 +12,9 @@ export const PAGES_C = [
     waitAfterPromptMs: 20000, // recorder: the text reply lands before set_notes fills the scratch pad (2026-11-24 take ended mid-run)
   },
   {
-    id: 'rendering-in-app', name: 'Shared State - Render agent state in your app', videoName: 'RenderAgentState',
-    docPath: 'shared-state/rendering-in-app', route: 'shared-state/rendering-in-app/harness', // ✅: harness copy with agent="openai_agent" (minor note)
+    id: 'rendering-in-app', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const, // ❌ #31: doc + evidence only (AUTORECORDER §2b A)
+    name: 'Shared State - Render agent state in your app', videoName: 'RenderAgentState',
+    docPath: 'shared-state/rendering-in-app', route: 'shared-state/rendering-in-app/harness', // never opened on shape doc; harness copy with agent="openai_agent" (minor note)
     ideFile: 'frontend/components/Canvas.tsx', startLine: 20, endLine: 54,
     extraTabs: [
       { filePath: 'frontend/app/shared-state/rendering-in-app/page.tsx', startLine: 1, endLine: 17 },

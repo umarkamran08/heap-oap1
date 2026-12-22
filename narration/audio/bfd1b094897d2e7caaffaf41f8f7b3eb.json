@@ -1,0 +1,11 @@
+{
+ "text": "So if you ask the agent to add a task, a new item's supposed to show up in the canvas list.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.284,
+ "file": "bfd1b094897d2e7caaffaf41f8f7b3eb.mp3",
+ "clip": "OAP-react-42-RenderAgentState",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -28,6 +28,12 @@ Stack: `@copilotkit/react-core` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm latest
 - **Result (CI runs 50749123265, 51010979494 and 51022729899):** the agent says the flight is displayed above, and the card has none of the values.
 - **Likely cause (tested only against the library offline, not in a run):** the Zod 4 / Zod 3 mismatch described in #4; with a Zod 4 props schema the binder doesn't resolve the `{ path }` bindings.
 
+### [Render agent state in your app](https://docs.copilotkit.ai/openai-agents-python/shared-state/rendering-in-app)
+
+**#31** The page is frontend only: nothing tells the OpenAI Agents agent how to add a task to the list.
+- **Doc:** "Ask the agent to add a task called "Write the launch post". A new item appears in the canvas list." / "Every time the agent mutates its state, whether from a tool call, node transition, or streamed update, ..."
+- **Result:** the page shows only `Canvas.tsx`, `page.tsx` and a `toggleItem` handler. No agent tool, state setup or OpenAI Agents code that writes `items`. The linked Shared State page's only tool, `set_notes`, writes `notes` for another demo, so the reader has to write the agent side themselves.
+
 ## Minor notes
 
 - **#1** Render agent state in your app: `useAgent()` with no id and the provider default to the `default` agent, the quickstart registers `openai_agent`; add `agent="openai_agent"` to the provider.

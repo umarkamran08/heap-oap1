@@ -854,7 +854,7 @@ const renderingInAppTake: PageActionHandler = async (page, config, root, ctx) =>
 };
 export const runRenderingInAppFindingAction = withFindingOnFailure(renderingInAppTake);
 /**
- * ✅ since 2026-11-20 (minor: add agent="openai_agent" to the provider). The route is the harness
+ * Not in ACTION_MAP: the page is ❌ (#31) on a doc-only clip, which runs no action. The route is the harness
  * copy with that one fix; the verbatim page stays in the repo.
  */
 export const runRenderingInAppAction: PageActionHandler = scripted([
