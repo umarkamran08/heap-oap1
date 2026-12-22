@@ -77,10 +77,10 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui-fixed', name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
+    id: 'a2ui-fixed', look: 'b' as const, findingFlow: 'v2' as const, name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
     docPath: 'generative-ui/a2ui/fixed-schema', route: 'a2ui-fixed-schema',
-    ideFile: 'frontend/app/a2ui-fixed-schema/page.tsx', startLine: 1, endLine: 40,
-    extraTabs: [{ filePath: 'backend/demo_agents/a2ui_fixed.py', startLine: 15, endLine: 87 }],
+    ideFile: 'frontend/app/a2ui-fixed-schema/a2ui/definitions.ts', startLine: 49, endLine: 63,
+    extraTabs: [{ filePath: 'backend/demo_agents/a2ui_fixed.py', startLine: 54, endLine: 66 }],
     prompt: "Find me a flight from SFO to JFK on United for $289.",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
@@ -113,9 +113,9 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-state-actions', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
+    id: 'components-state-actions', name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
-    ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', ideAddedText: '<p>In cart: {inCart}</p>{/* HARNESS */}', startLine: 16, endLine: 53, extraTabs: [{ filePath: 'backend/main.py', startLine: 1, endLine: 16 }],
+    ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 16, endLine: 53, extraTabs: [{ filePath: 'backend/main.py', startLine: 1, endLine: 16 }],
     prompt: "Show me a product card for productId shoe-1 named Runner.", // one card: the page's catalog has no layout component to hold two
     timeouts: { replyStartMs: 60000, replyStreamMs: 60000 },
   },

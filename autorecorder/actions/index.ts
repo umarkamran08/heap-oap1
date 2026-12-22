@@ -9,15 +9,16 @@ import { type Page } from 'playwright';
 import { waitForPageReady } from '../core/page-ready';
 import {
   runA2uiDynamicFindingAction,
+  runA2uiFixedFindingAction,
   runAgentTriggerAction,
   runDocumentStreamAction,
   runGenuiAction,
-  runGenuiFindingAction,
   runHeadlessThreadsAction,
   runKeyboardSendAction,
   runOpenGenUiAction,
   runPromptOrError,
   runRenderingInAppAction,
+  runStateActionsAction,
   runThreadsDrawerAction,
   runVoiceMicAction,
   SCRIPTED,
@@ -27,14 +28,14 @@ import {
 export const ACTION_MAP: Record<string, PageActionHandler> = {
   voice: runVoiceMicAction, // spoken through the fake mic (fakeMicWav)
   // ❌ finding pages (level 1 full clips)
-  'components-state-actions': runGenuiFindingAction, // #3
+  'components-state-actions': runStateActionsAction, // #3: clicks "Add to cart" and checks the cart
   components: runGenuiAction, // ✅: surface renders (2/2 CI takes 2026-11-20)
   a2ui: runA2uiDynamicFindingAction, // #4
   'a2ui-dynamic': runA2uiDynamicFindingAction, // #5
+  'a2ui-fixed': runA2uiFixedFindingAction, // #30
   // ✅ since 2026-11-20 (minor notes only)
   'rendering-in-app': runRenderingInAppAction, // harness route with agent="openai_agent"
   'headless-threads': runHeadlessThreadsAction,
-  'a2ui-fixed': runPromptOrError,
   hashbrown: runKeyboardSendAction,
   // ✅ pages with a page-specific take
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,

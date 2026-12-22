@@ -1,0 +1,45 @@
+{
+ "clip": "OAP-react-30-A2UIFixedSchema",
+ "finding": "30",
+ "page": "a2ui-fixed",
+ "mix": "b",
+ "speed": 0.9,
+ "segments": [
+  {
+   "at": "doc",
+   "text": "So this is the Fixed Schema page under A2UI, OpenAI Agents on React, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "It says each value gets filled in before the card is drawn. But, uh, in my project that never happens, and the page has no warning about it."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And here, the flight card should come with both airports, the airline and the price. I get the card with all of those missing."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, so these are the parts of the card that take a value, and this is the agent sending the flight,"
+  },
+  {
+   "at": "versions",
+   "text": "and these are the CopilotKit versions in my project."
+  },
+  {
+   "at": "demo",
+   "text": "So moving to the demo,"
+  },
+  {
+   "at": "action",
+   "text": "if I send the prompt from the page, it should show a card with the whole flight on it."
+  },
+  {
+   "at": "result",
+   "text": "Uh, so the card is there, but it's empty, I can't see the airports, the airline or the price."
+  },
+  {
+   "at": "+",
+   "text": "So please check why the values don't show up in the card. Thank you."
+  }
+ ]
+}

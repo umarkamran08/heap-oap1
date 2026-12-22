@@ -785,31 +785,10 @@
      "text": null,
      "clip": "OAP-react-35-ComponentsStateActions",
      "loom": "https://www.loom.com/share/7961642339954091b15500468ae1b211",
-     "narration": "narration/scripts/OAP-react-35-ComponentsStateActions.json",
+     "narration": null,
      "filmed": "2026-12-21"
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "You want a product card that the agent rendered to act like the rest of your app.",
-      "select": "You want a product card that the agent rendered to act like the rest of your app.",
-      "caption": "The promise"
-     },
-     {
-      "text": "component: ProductCard,",
-      "select": "component: ProductCard,",
-      "caption": "Used as shown; no card renders and the page gives no warning"
-     }
-    ],
-    "note": [
-     "doc says the agent renders product cards with an add to cart button that fills the cart",
-     "asked for 2 product cards, assistant message just stays empty",
-     "no productcard renders and the cart never fills,render_ui gets called and nothing shows",
-     "shopui is split over a few blocks on the page,merged it into one catalog"
-    ]
-   }
+   ]
   },
   {
    "id": "components-theming",
@@ -1029,23 +1008,48 @@
    "child": false,
    "docPath": "generative-ui/a2ui/fixed-schema",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "review": {
     "verdict": null,
     "approvedAt": null,
     "by": null
    },
-   "findings": [],
-   "notes": [],
+   "findings": [
+    30
+   ],
+   "notes": [
+    "Issue: flight card renders empty, no airports, airline or price."
+   ],
    "links": [
     {
      "text": null,
      "clip": "OAP-react-30-A2UIFixedSchema",
      "loom": "https://www.loom.com/share/275460dfc76b4d739ea5b0e984906217",
-     "narration": null,
+     "narration": "narration/scripts/OAP-react-30-A2UIFixedSchema.json",
      "filmed": "2026-12-21"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "The binder resolves each path before your renderer runs.",
+      "select": "The binder resolves each path before your renderer runs.",
+      "caption": "How the values should get in; the page gives no warning"
+     },
+     {
+      "text": "The flight card renders in the chat with the two airports, the airline, and the price.",
+      "select": "The flight card renders in the chat with the two airports, the airline, and the price.",
+      "caption": "The promise; the card renders without any of these"
+     }
+    ],
+    "note": [
+     "fixed schema page says the flight card shows the two airports,the airline and the price",
+     "sent the prompt from the page,the card shows up but its empty",
+     "no airports,no airline,no price,only the flight details title and the book flight button",
+     "agent says the flight is displayed above but the values never get into the card"
+    ]
+   }
   },
   {
    "id": "json-render",

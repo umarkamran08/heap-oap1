@@ -25,6 +25,13 @@ Stack: `@copilotkit/react-core` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm latest
 - **Error (CI run 47693613492):** `A2UI render error: Cannot read properties of undefined (reading 'map')` / `Unable to display this surface: Cannot read properties of undefined (reading 'map')`.
 - **Likely cause (tested only against the library offline, not in a run):** the Zod 4 validation problem described in #4.
 
+### [Fixed Schema A2UI](https://docs.copilotkit.ai/openai-agents-python/generative-ui/a2ui/fixed-schema)
+
+**#30** The flight card renders empty: no airports, airline or price, only "Flight Details", "1-stop · economy", a blank TOTAL and "Book flight".
+- **Doc:** "The flight card renders in the chat with the two airports, the airline, and the price." The prompt is the page's own.
+- **Result (CI runs 50749123265 and 51010979494):** the agent says the flight is displayed above, and the card has none of the values.
+- **Likely cause (tested only against the library offline, not in a run):** the Zod 4 / Zod 3 mismatch described in #4; with a Zod 4 props schema the binder doesn't resolve the `{ path }` bindings.
+
 ## Minor notes
 
 - **#1** Render agent state in your app: `useAgent()` with no id and the provider default to the `default` agent, the quickstart registers `openai_agent`; add `agent="openai_agent"` to the provider.

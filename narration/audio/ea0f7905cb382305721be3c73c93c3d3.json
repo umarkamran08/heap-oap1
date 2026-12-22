@@ -1,0 +1,11 @@
+{
+ "text": "This is my project, so these are the parts of the card that take a value, and this is the agent sending the flight,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.884,
+ "file": "ea0f7905cb382305721be3c73c93c3d3.mp3",
+ "clip": "OAP-react-30-A2UIFixedSchema",
+ "at": "ide",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,0 +1,11 @@
+{
+ "text": "if I send the prompt from the page, it should show a card with the whole flight on it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.252,
+ "file": "7fc7845d546712cf298c67f8a31bb7e8.mp3",
+ "clip": "OAP-react-30-A2UIFixedSchema",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

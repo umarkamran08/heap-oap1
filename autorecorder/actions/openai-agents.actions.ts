@@ -1023,3 +1023,74 @@ export const runVoiceMicAction: PageActionHandler = async (page, _config, _root,
   if (!reply) ctx.fail(`No reply to the transcribed prompt "${text}".`);
   await glideTo(page, page.locator(assistant).last(), 2500);
 };
+
+// ---------------------------------------------------------------------------------------------
+// Fixed Schema A2UI (#30): the card itself renders, but the values the page promises (airports,
+// airline, price) are missing. A reply-text check alone passed that take twice, so the values are
+// read from the card.
+// ---------------------------------------------------------------------------------------------
+const FLIGHT_VALUES = ['SFO', 'JFK', 'United', '$289'];
+const a2uiFixedTake: PageActionHandler = async (page, config, _root, ctx) => {
+  const done = await sendAndAwaitRun(page, config.prompt, 180000);
+  await waitForQuiet(page, 6000, 60000);
+  const card = page.locator('[data-testid="a2ui-fixed-card"]').last();
+  const cardText = await probeText(card);
+  const missing = FLIGHT_VALUES.filter((v) => !(cardText ?? '').toLowerCase().includes(v.toLowerCase()));
+  void checkpoint('run', 'agent run finished', async () => done);
+  void checkpoint('reply', 'agent reply rendered', lastReply(page));
+  void checkpoint('card', 'flight card rendered', async () => cardText);
+  void checkpoint('card-values', `flight card shows ${FLIGHT_VALUES.join(', ')}`,
+    async () => (cardText === null ? 'no card' : missing.length ? `missing: ${missing.join(', ')}` : null),
+    { ok: (seen) => !seen });
+  if (cardText !== null && missing.length === 0) {
+    await glideTo(page, card, 2500);
+    await sleep(4000);
+    return;
+  }
+  await markOutcome();
+  if (cardText !== null) await glideTo(page, card, 3000);
+  await idleNudge(page);
+  await sleep(4500);
+  ctx.fail(cardText === null
+    ? 'No flight card rendered after the run.'
+    : `The flight card is missing ${missing.join(', ')} (card text: ${JSON.stringify(cardText.slice(0, 160))}).`);
+};
+export const runA2uiFixedFindingAction = withFindingOnFailure(a2uiFixedTake);
+
+/**
+ * State and actions (#3): the agent's ProductCard must render, and its "Add to cart" button must
+ * change the app's cart (the page's promise): the card's own count and the app's cart list.
+ */
+const stateActionsTake: PageActionHandler = async (page, config, _root, ctx) => {
+  const done = await sendAndAwaitRun(page, config.prompt, 180000);
+  const card = page.locator('article').filter({ has: page.getByRole('button', { name: 'Add to cart' }) }).last();
+  const rendered = await card.waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false);
+  await waitForQuiet(page, 4000, 30000);
+  const before = rendered ? await probeText(card) : null;
+  void checkpoint('run', 'agent run finished', async () => done);
+  void checkpoint('card', 'ProductCard rendered', async () => before);
+  if (!rendered) {
+    await markOutcome();
+    await idleNudge(page);
+    await sleep(5000);
+    ctx.fail(`No ProductCard rendered (reply: ${JSON.stringify(((await lastReply(page)()) ?? '').slice(0, 120))}).`);
+    return;
+  }
+  await sleep(2000);
+  await glideClick(page, card.getByRole('button', { name: 'Add to cart' }));
+  await sleep(4000);
+  const after = await probeText(card);
+  const count = (t: string | null) => Number(/In cart:\s*(\d+)/i.exec(t ?? '')?.[1] ?? NaN);
+  const list = page.locator('div', { has: page.locator('b', { hasText: /^Cart$/ }) }).last();
+  const cart = await probeText(list);
+  const counted = count(after) > count(before);
+  const listed = /\bx\s*\d+/.test(cart ?? '');
+  void checkpoint('cart-count', 'the card count goes up after "Add to cart"',
+    async () => `before: ${before} | after: ${after}`, { ok: () => counted });
+  void checkpoint('cart-list', 'the app cart lists the product', async () => cart, { ok: () => listed });
+  await glideTo(page, list, 2500);
+  await sleep(4000);
+  if (!counted || !listed) ctx.fail(`"Add to cart" did not fill the cart (card: ${after}; cart: ${cart}).`);
+};
+export const runStateActionsAction: PageActionHandler = stateActionsTake;
+export const runStateActionsFindingAction = withFindingOnFailure(stateActionsTake);
