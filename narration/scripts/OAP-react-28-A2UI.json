@@ -11,11 +11,11 @@
   },
   {
    "at": "evidence",
-   "text": "So a catalog is supposed to turn on A2UI, and the agent gets a tool to show UI in the chat."
+   "text": "So this is where I pass my catalog, and that's what turns A2UI on."
   },
   {
    "at": "evidence#2",
-   "text": "This is where I pass it, same as the page. But, uh, I only get an error in the chat, and nothing on here tells you that could happen."
+   "text": "And then the UI my agent sends should show up in the chat. But, uh, I only get an error there, and nothing on this page tells you that could happen."
   },
   {
    "at": "ide",

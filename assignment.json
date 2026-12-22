@@ -952,21 +952,21 @@
     "level": 1,
     "evidence": [
      {
-      "text": "it enables A2UI and it injects the A2UI tool into your agent",
-      "select": "it enables A2UI and it injects the A2UI tool into your agent",
-      "caption": "The promise"
-     },
-     {
       "text": "a2ui={{ catalog: myCatalog }}",
       "select": "a2ui={{ catalog: myCatalog }}",
-      "caption": "Used as is; A2UI render error and the page gives no warning"
+      "caption": "The catalog, passed like this; the agent is the one in the Dynamic Schema Code tab"
+     },
+     {
+      "text": "renders them as surfaces in the chat",
+      "select": "renders them as surfaces in the chat",
+      "caption": "The promise; A2UI render error instead, and the page gives no warning"
      }
     ],
     "note": [
      "a2ui page says the agent emits a2ui operations and the middleware renders them as surfaces in the chat",
      "got a red box instead,a2ui render error cannot read properties of undefined reading map",
      "agent is the openai agents one from the dynamic schema code tab,a2ui_dynamic.py with ag_ui_a2ui_toolkit,used as is",
-     "the agent run finishes but the surface never renders"
+     "only tried with that agents own a2ui tool,injectA2UITool false,not the tool the page injects by default"
     ]
    }
   },
@@ -1296,7 +1296,7 @@
    },
    "findings": [],
    "notes": [
-    "Note: page says interrupts are not available here, use useHumanInTheLoop instead."
+    "Note: page says \"Use useHumanInTheLoop on this framework\"."
    ],
    "links": []
   },
@@ -1316,7 +1316,7 @@
    },
    "findings": [],
    "notes": [
-    "Note: page says interrupts are not available here, use useHumanInTheLoop instead."
+    "Note: page says \"Use useHumanInTheLoop on this framework\"."
    ],
    "links": []
   },

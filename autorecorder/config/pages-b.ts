@@ -116,7 +116,7 @@ export const PAGES_B = [
     id: 'components-state-actions', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
     ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', ideAddedText: '<p>In cart: {inCart}</p>{/* HARNESS */}', startLine: 16, endLine: 53, extraTabs: [{ filePath: 'backend/main.py', startLine: 1, endLine: 16 }],
-    prompt: "Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.",
+    prompt: "Show me a product card for productId shoe-1 named Runner.", // one card: the page's catalog has no layout component to hold two
     timeouts: { replyStartMs: 60000, replyStreamMs: 60000 },
   },
   {

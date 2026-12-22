@@ -35,11 +35,11 @@
   },
   {
    "at": "action",
-   "text": "if I ask it for two shoes, it should show two cards with an add to cart button."
+   "text": "if I ask it for a shoe, it should show one card with an add to cart button."
   },
   {
    "at": "result",
-   "text": "Uh, but there are no cards, the reply is just empty, so there's nothing I can add to the cart."
+   "text": "Uh, but there's no card, the reply is just empty, so there's nothing I can add to the cart."
   },
   {
    "at": "+",

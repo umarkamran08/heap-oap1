@@ -8,19 +8,22 @@ Stack: `@copilotkit/react-core` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm latest
 
 ### [State and actions](https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/state-and-actions)
 
-**#3** Asked for product cards, `render_ui` is called, but the assistant message stays empty, no `ProductCard` renders and the cart never fills (CI run 47693613492). `shopUI` is split across several blocks on the page (merged into one catalog in the harness).
+**#3** Asked for product cards, `render_ui` is called, but the assistant message stays empty, no `ProductCard` renders and the cart never fills (CI run 47693613492). `shopUI` is split across several blocks on the page (merged into one catalog in the harness). **Needs a re-run (2026-12-22):** that prompt asked for two cards, and the page's catalog has no layout component to hold them, which may be why nothing rendered (offline, the library rejects a `Column` root and accepts a single `ProductCard`). The prompt now asks for one card, like the page's own example.
 
 ### [A2UI](https://docs.copilotkit.ai/openai-agents-python/generative-ui/a2ui)
 
 **#4** The surface never renders with the agent from the Dynamic Schema page's Code tab (the A2UI page itself gives no agent).
 - **Doc:** "The middleware finds tool results that contain A2UI operations. It renders them as surfaces in the chat." The agent is the one in the Dynamic Schema Code tab (`a2ui_dynamic.py`, `ag_ui_a2ui_toolkit`), used as is.
+- **Not tested:** the page's recommended default path, where a catalog on the provider injects the A2UI tool. Our runtime sets `injectA2UITool: false`, because the Dynamic Schema Code tab's agent brings its own `generate_a2ui`.
 - **Error (CI run 47693613492):** `A2UI render error: Cannot read properties of undefined (reading 'map')`.
+- **Likely cause (tested only against the library offline, not in a run):** `npm install zod` gives Zod 4 today (4.6.7), while `@a2ui/web_core` 0.15.0 is built on Zod 3 (3.25.76). Its `PayloadValidator` reads `error.errors`, which Zod 4 doesn't have (only `error.issues`), so a prop that fails validation (e.g. a `{ path }` binding where the schema says string) throws "Cannot read properties of undefined (reading 'map')". The same input with Zod 3 schemas gives a normal validation message, so the component would still be rejected. The catalog's props are also missing from the component schemas built from a Zod 4 catalog.
 
 ### [Dynamic Schema A2UI](https://docs.copilotkit.ai/openai-agents-python/generative-ui/a2ui/dynamic-schema)
 
 **#5** Following the Code tab's OpenAI Agents agent (`a2ui_dynamic.py` with `ag_ui_a2ui_toolkit`), `generate_a2ui` runs and returns the surface, but it never renders.
 - **Doc:** "The A2UI middleware intercepts the stream and renders cards progressively as data items arrive."
 - **Error (CI run 47693613492):** `A2UI render error: Cannot read properties of undefined (reading 'map')` / `Unable to display this surface: Cannot read properties of undefined (reading 'map')`.
+- **Likely cause (tested only against the library offline, not in a run):** the Zod 4 validation problem described in #4.
 
 ## Minor notes
 
