@@ -11,6 +11,7 @@ import {
   runA2uiDynamicFindingAction,
   runA2uiFixedFindingAction,
   runAgentTriggerAction,
+  runChatControlsAction,
   runDocumentStreamAction,
   runGenuiAction,
   runHeadlessThreadsAction,
@@ -36,6 +37,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'headless-threads': runHeadlessThreadsAction,
   hashbrown: runKeyboardSendAction,
   // ✅ pages with a page-specific take
+  'chat-controls': runChatControlsAction, // opens and closes the sidebar, then thumbs up on a reply
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,
   'headless-ui': runKeyboardSendAction,
   // Slots: the recorder's send-button click never submitted on the slot-marked composer (CI probes

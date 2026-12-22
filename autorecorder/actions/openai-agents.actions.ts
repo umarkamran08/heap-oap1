@@ -581,6 +581,61 @@ export const SCRIPTED: Record<string, PageActionHandler> = {
   ]),
 };
 
+/**
+ * Open, close, and feedback: the page's own "Ask the assistant" button opens the sidebar, its x closes it
+ * (onOpenChange), then the feedback route: one reply and a click on thumbs up (the handler's call is listed on
+ * the page). The dev Inspector button sits on top of the sidebar's x, so it is dragged to the bottom-left
+ * corner first, on camera, the way a reader has to.
+ */
+export const runChatControlsAction: PageActionHandler = async (page, config, root, ctx) => {
+  const sidebar = page.locator('[data-testid="copilot-sidebar"]').first();
+  const becomes = (hidden: 'true' | 'false') =>
+    page.waitForFunction((h) => document.querySelector('[data-testid="copilot-sidebar"]')?.getAttribute('aria-hidden') === h, hidden, { timeout: 10000 })
+      .then(() => true).catch(() => false);
+  if ((await sidebar.getAttribute('aria-hidden').catch(() => null)) !== 'true') ctx.fail('The sidebar did not start closed.');
+  await sleep(1200);
+  mark('click', 'Ask the assistant');
+  await glideClick(page, page.getByRole('button', { name: 'Ask the assistant' }).first());
+  const opened = await becomes('false');
+  void checkpoint('open', '"Ask the assistant" opens the sidebar', async () => opened);
+  if (!opened) ctx.fail('"Ask the assistant" did not open the sidebar.');
+  await sleep(2500);
+
+  const close = page.locator('[data-testid="copilot-close-button"]').first();
+  const kite = page.locator('cpk-web-inspector button').first();
+  const [k, x] = [await kite.boundingBox().catch(() => null), await close.boundingBox().catch(() => null)];
+  if (k && x && k.x < x.x + x.width && k.x + k.width > x.x && k.y < x.y + x.height && k.y + k.height > x.y) {
+    ctx.warn('The dev Inspector button covers the sidebar close button; dragged away.');
+    const size = page.viewportSize() ?? { width: 1920, height: 1080 };
+    await humanGlide(page, k.x + k.width / 2, k.y + k.height / 2, 20);
+    await page.mouse.down();
+    await humanGlide(page, 260, size.height - 160, 30);
+    await page.mouse.up();
+    await sleep(1500);
+  }
+  mark('click', 'close the sidebar');
+  await glideClick(page, close);
+  const closed = await becomes('true');
+  void checkpoint('close', 'the x closes the sidebar', async () => closed);
+  if (!closed) ctx.fail('The close button did not close the sidebar.');
+  await sleep(2500);
+
+  await scripted([{ goto: '/prebuilt-components/chat-controls/feedback', holdMs: 3000 }, { prompt: config.prompt }])(page, config, root, ctx);
+  const up = page.locator('[data-testid="copilot-thumbs-up-button"]').last();
+  if (!(await up.waitFor({ state: 'visible', timeout: 15000 }).then(() => true).catch(() => false))) {
+    ctx.fail('No thumbs-up button under the reply.');
+    return;
+  }
+  mark('click', 'thumbs up');
+  await glideClick(page, up);
+  await sleep(1500);
+  const log = page.locator('[data-testid="feedback-log"]');
+  const text = ((await log.textContent().catch(() => '')) ?? '').trim();
+  void checkpoint('feedback', 'onThumbsUp ran (feedback call listed on the page)', async () => text || null);
+  if (!text) ctx.fail('Clicking thumbs up did not call onThumbsUp.');
+  await sleep(3500);
+};
+
 const SURFACE_SEL = '[data-generative-ui-surface], .a2ui-surface';
 const surfaceCount = (page: Page) =>
   page.evaluate((sel) => document.querySelectorAll(sel).length, SURFACE_SEL).catch(() => 0);
