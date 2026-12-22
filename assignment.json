@@ -238,7 +238,12 @@
     "approvedAt": null,
     "by": null
    },
-   "findings": [],
+   "findings": [
+    32
+   ],
+   "notes": [
+    "Note: with the sidebar open, the dev Inspector button covers its close (x) button until you drag it away."
+   ],
    "links": [
     {
      "text": null,

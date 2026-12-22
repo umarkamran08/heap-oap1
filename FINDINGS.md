@@ -55,6 +55,7 @@ Stack: `@copilotkit/react-core` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm latest
 - **#18** Voice (level 4): `AGENT_URL` is a base URL on Voice (`${AGENT_URL}/voice`) but a full endpoint on the Quickstart's existing-agent route (fallback `…/agent`).
 - **#19** Headless UI logs `[langgraph-python:headless-simple]` (wrong framework label).
 - **#20** Chat controls: `analytics` undefined.
+- **#32** Chat controls: with the `CopilotSidebar` open, the dev Inspector button covers its close (x) button until you drag it away.
 
 ## Standard catalog (Built-in Agent): the owner's share of the team split (2026-12-14)
 
