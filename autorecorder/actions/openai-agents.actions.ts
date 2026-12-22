@@ -702,7 +702,6 @@ function withFindingOnFailure(handler: PageActionHandler): PageActionHandler {
     }
   };
 }
-export const runGenuiFindingAction = withFindingOnFailure(genuiTake);
 /** Same take without the finding tail (✅ pages that render a surface). */
 export const runGenuiAction: PageActionHandler = genuiTake;
 /** True for the POST that carries an agent run (REST `/agent/<id>/run` or the single endpoint). */
@@ -1058,7 +1057,7 @@ const a2uiFixedTake: PageActionHandler = async (page, config, _root, ctx) => {
 export const runA2uiFixedFindingAction = withFindingOnFailure(a2uiFixedTake);
 
 /**
- * State and actions (#3): the agent's ProductCard must render, and its "Add to cart" button must
+ * State and actions: the agent's ProductCard must render, and its "Add to cart" button must
  * change the app's cart (the page's promise): the card's own count and the app's cart list.
  */
 const stateActionsTake: PageActionHandler = async (page, config, _root, ctx) => {
@@ -1093,4 +1092,3 @@ const stateActionsTake: PageActionHandler = async (page, config, _root, ctx) => 
   if (!counted || !listed) ctx.fail(`"Add to cart" did not fill the cart (card: ${after}; cart: ${cart}).`);
 };
 export const runStateActionsAction: PageActionHandler = stateActionsTake;
-export const runStateActionsFindingAction = withFindingOnFailure(stateActionsTake);

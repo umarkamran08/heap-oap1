@@ -27,8 +27,8 @@ import {
 /** Keys are page ids from `config/pages.config.ts`. Doctor flags any orphans. */
 export const ACTION_MAP: Record<string, PageActionHandler> = {
   voice: runVoiceMicAction, // spoken through the fake mic (fakeMicWav)
+  'components-state-actions': runStateActionsAction, // ✅ since 2026-12-22: clicks "Add to cart" and checks the cart
   // ❌ finding pages (level 1 full clips)
-  'components-state-actions': runStateActionsAction, // #3: clicks "Add to cart" and checks the cart
   components: runGenuiAction, // ✅: surface renders (2/2 CI takes 2026-11-20)
   a2ui: runA2uiDynamicFindingAction, // #4
   'a2ui-dynamic': runA2uiDynamicFindingAction, // #5

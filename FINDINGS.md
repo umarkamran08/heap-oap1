@@ -6,10 +6,6 @@ Stack: `@copilotkit/react-core` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm latest
 
 ## Dev blockers
 
-### [State and actions](https://docs.copilotkit.ai/openai-agents-python/generative-ui/components/state-and-actions)
-
-**#3** Asked for product cards, `render_ui` is called, but the assistant message stays empty, no `ProductCard` renders and the cart never fills (CI run 47693613492). `shopUI` is split across several blocks on the page (merged into one catalog in the harness). **Needs a re-run (2026-12-22):** that prompt asked for two cards, and the page's catalog has no layout component to hold them, which may be why nothing rendered (offline, the library rejects a `Column` root and accepts a single `ProductCard`). The prompt now asks for one card, like the page's own example.
-
 ### [A2UI](https://docs.copilotkit.ai/openai-agents-python/generative-ui/a2ui)
 
 **#4** The surface never renders with the agent from the Dynamic Schema page's Code tab (the A2UI page itself gives no agent).
@@ -29,7 +25,7 @@ Stack: `@copilotkit/react-core` 1.93.1, `@copilotkit/runtime` 1.93.1 (npm latest
 
 **#30** The flight card renders empty: no airports, airline or price, only "Flight Details", "1-stop · economy", a blank TOTAL and "Book flight".
 - **Doc:** "The flight card renders in the chat with the two airports, the airline, and the price." The prompt is the page's own.
-- **Result (CI runs 50749123265 and 51010979494):** the agent says the flight is displayed above, and the card has none of the values.
+- **Result (CI runs 50749123265, 51010979494 and 51022729899):** the agent says the flight is displayed above, and the card has none of the values.
 - **Likely cause (tested only against the library offline, not in a run):** the Zod 4 / Zod 3 mismatch described in #4; with a Zod 4 props schema the binder doesn't resolve the `{ path }` bindings.
 
 ## Minor notes
