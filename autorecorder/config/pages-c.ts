@@ -49,6 +49,8 @@ export const PAGES_C = [
     docPath: 'human-in-the-loop/governed-actions', route: 'human-in-the-loop/governed-actions',
     ideFile: 'frontend/app/human-in-the-loop/governed-actions/governed.tsx', startLine: 20, endLine: 60,
     prompt: 'Send an email to bob@example.com saying the invoice is paid. Ask for approval first with approve_governed_action (verdict require_approval).',
+    // Owner 2026-12-22: the clip must show the approval being given, not only the card.
+    demo: { render: { selector: 'button:has-text("Approve and run")', timeoutMs: 90000, required: 'no approval card rendered' }, click: { selector: 'button:has-text("Approve and run")', missing: 'approve button never showed' } },
   },
   {
     id: 'webmcp', name: 'Browser Agents - WebMCP', videoName: 'WebMCP',
