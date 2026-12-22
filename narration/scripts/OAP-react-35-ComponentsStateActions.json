@@ -35,11 +35,11 @@
   },
   {
    "at": "action",
-   "text": "if I ask it for a shoe, it should show one card with an add to cart button."
+   "text": "if I ask it for some running shoes, it should show a product card, with a button that adds it to my shopping cart."
   },
   {
    "at": "result",
-   "text": "Uh, but there's no card, the reply is just empty, so there's nothing I can add to the cart."
+   "text": "Uh, but no card shows up, the reply is just empty, so I can't put anything in the shopping cart."
   },
   {
    "at": "+",

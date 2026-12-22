@@ -1003,9 +1003,9 @@
     "level": 1,
     "evidence": [
      {
-      "text": "That is all the default path needs.",
-      "select": "That is all the default path needs.",
-      "caption": "The promise"
+      "text": "unless your agent brings its own A2UI tool",
+      "select": "unless your agent brings its own A2UI tool",
+      "caption": "What we run: the Code tab's agent has its own generate_a2ui tool"
      },
      {
       "text": "The dashboard renders in the chat with the components from your catalog.",
