@@ -9,7 +9,7 @@ import { typedPrompt } from '../core/prompt-style';
 import { runStandardAction } from '../core/actions';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { clickTaskbarApp, ensureOverlays, waitForHydration } from '../core/overlays/taskbar';
-import { checkpoint, describe, logAction, mark, probeText, surfaceContent, tracked } from '../core/timeline';
+import { checkpoint, describe, logAction, logEvent, mark, probeText, surfaceContent, tracked } from '../core/timeline';
 import { voiceGate } from '../core/voice';
 import { isFast } from '../core/fast';
 import { SELECTORS } from '../config/selectors.config';
@@ -620,7 +620,20 @@ export const runChatControlsAction: PageActionHandler = async (page, config, roo
   if (!closed) ctx.fail('The close button did not close the sidebar.');
   await sleep(2500);
 
-  await scripted([{ goto: '/prebuilt-components/chat-controls/feedback', holdMs: 3000 }, { prompt: config.prompt }])(page, config, root, ctx);
+  // The engine closes the Next.js issues pill only on the first route (QA-RULES §1): same here for the second
+  // one, with every browser error it lists logged first.
+  const errors = new Set<string>();
+  page.on('console', (m) => { if (m.type() === 'error' && !m.text().startsWith('Failed to load resource')) errors.add(m.text()); });
+  page.on('pageerror', (e) => errors.add(e.message));
+  await scripted([{ goto: '/prebuilt-components/chat-controls/feedback', holdMs: 3000 }])(page, config, root, ctx);
+  const pillClose = page.locator('nextjs-portal [data-issues-collapse]').first();
+  if (await pillClose.isVisible().catch(() => false)) {
+    const pill = ((await page.locator('nextjs-portal [data-issues-open]').first().textContent({ timeout: 1000 }).catch(() => '')) ?? '').replace(/\s+/g, ' ').trim();
+    for (const text of errors.size ? errors : ['(no browser error captured before the pill was closed)']) logEvent('next-issue', { pill, text });
+    await glideClick(page, pillClose);
+    await sleep(500);
+  }
+  await scripted([{ prompt: config.prompt }])(page, config, root, ctx);
   const up = page.locator('[data-testid="copilot-thumbs-up-button"]').last();
   if (!(await up.waitFor({ state: 'visible', timeout: 15000 }).then(() => true).catch(() => false))) {
     ctx.fail('No thumbs-up button under the reply.');
