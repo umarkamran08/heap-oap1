@@ -63,10 +63,11 @@ export const PAGES_A = [
   },
   {
     id: 'headless-ui', name: 'Custom Look and Feel - Headless UI', videoName: 'HeadlessUI',
-    docPath: 'custom-look-and-feel/headless-ui', route: 'headless-simple',
+    docPath: 'custom-look-and-feel/headless-ui', route: 'headless-complete', // the page's complete example: only this one renders tool cards
     ideFile: 'frontend/app/headless-simple/chat.tsx', startLine: 1, endLine: 117,
     extraTabs: [{ filePath: 'frontend/app/headless-complete/page.tsx', startLine: 1, endLine: 49 }],
-    prompt: 'What is the capital of France? One sentence.',
+    // Not the page's "weather in Tokyo": it gives no agent, and the quickstart's has no weather tool. highlight_note is the page's own tool.
+    prompt: 'Highlight this note in green: ship the demo on Friday.',
   },
   {
     id: 'reasoning-messages', name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
@@ -119,7 +120,7 @@ export const PAGES_A = [
       { filePath: 'frontend/app/headless-threads/ThreadSidebar.tsx', startLine: 1, endLine: 32 },
       { filePath: 'frontend/app/headless-threads/App.tsx', startLine: 1, endLine: 17 },
     ],
-    prompt: 'Say hi in five words.',
+    prompt: 'Name one color of the rainbow.', // not "say hi": the older threads all say hi, and the clip opens one of them
   },
   {
     id: 'frontend-tools', name: 'App Control - Frontend Tools', videoName: 'FrontendTools',

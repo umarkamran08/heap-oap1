@@ -26,8 +26,8 @@ export const PAGES_D = [
   page('shimmer-text', 'ShimmerText', "Show a ShimmerText component with the text 'Loading your report...' and size lg."),
   page('link', 'Link', "Show a Link component with text 'CopilotKit docs' and href https://docs.copilotkit.ai."),
   page('tooltip', 'Tooltip', "Show a Tooltip whose trigger is a Badge reading 'Beta' and whose content is a Text 'This feature is experimental'."),
-  page('button', 'Button', "Show a Button component with label 'Buy now', variant primary and color primary."),
+  page('button', 'Button', 'Show a primary Button component that copies the text save10, its label is Get code.'),
   page('pressable', 'Pressable', "Show a Pressable with href https://copilotkit.ai, border true and padding 12, containing a Text 'Open CopilotKit'."),
-  page('form', 'Form', "Show a Form with a TextField labeled 'Email' and a Button 'Subscribe' with submit true."),
+  page('form', 'Form', 'Show a Form with a TextField labeled Email and a Button Subscribe with submit true. When I submit it, send a subscribe event with the email.'),
   page('text-field', 'TextField', "Show a TextField component with label 'Your name', placeholder 'Jane Doe' and variant shortText."),
 ];

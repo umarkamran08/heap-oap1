@@ -8,8 +8,7 @@ export const PAGES_C = [
     docPath: 'shared-state', route: 'shared-state-read-write',
     ideFile: 'backend/c_shared_state.py', startLine: 1, endLine: 60,
     extraTabs: [{ filePath: 'frontend/app/shared-state-read-write/page.tsx', startLine: 40, endLine: 70 }],
-    prompt: 'Remember that I love hiking. Also, what is my name?',
-    waitAfterPromptMs: 20000, // recorder: the text reply lands before set_notes fills the scratch pad (2026-11-24 take ended mid-run)
+    prompt: 'Remember that I love hiking.', // the action then clicks an interest and asks for it
   },
   {
     id: 'rendering-in-app', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const, // ❌ #31: doc + evidence only (AUTORECORDER §2b A)
@@ -35,7 +34,7 @@ export const PAGES_C = [
     docPath: 'shared-state/agent-readonly', route: 'readonly-state-agent-context',
     ideFile: 'backend/c_app_context.py', startLine: 1, endLine: 22,
     extraTabs: [{ filePath: 'frontend/app/readonly-state-agent-context/page.tsx', startLine: 1, endLine: 74 }],
-    prompt: 'What do you know about me from my context?',
+    prompt: 'What is my name?', // the page's own "Try it"; asked again after the name changes
   },
   {
     id: 'human-in-the-loop', name: 'Human in the Loop - useHumanInTheLoop', videoName: 'HumanInTheLoop',
@@ -50,8 +49,7 @@ export const PAGES_C = [
     docPath: 'human-in-the-loop/governed-actions', route: 'human-in-the-loop/governed-actions',
     ideFile: 'frontend/app/human-in-the-loop/governed-actions/governed.tsx', startLine: 20, endLine: 60,
     prompt: 'Send an email to bob@example.com saying the invoice is paid. Ask for approval first with approve_governed_action (verdict require_approval).',
-    // Owner 2026-12-22: the clip must show the approval being given, not only the card.
-    demo: { render: { selector: 'button:has-text("Approve and run")', timeoutMs: 90000, required: 'no approval card rendered' }, click: { selector: 'button:has-text("Approve and run")', missing: 'approve button never showed' } },
+    // The action clicks Reject, the page's own check (owner 2026-12-23; was "Approve and run", 2026-12-22).
   },
   {
     id: 'webmcp', name: 'Browser Agents - WebMCP', videoName: 'WebMCP',

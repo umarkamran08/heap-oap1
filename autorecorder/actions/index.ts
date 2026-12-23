@@ -14,7 +14,6 @@ import {
   runChatControlsAction,
   runDocumentStreamAction,
   runGenuiAction,
-  runHeadlessThreadsAction,
   runKeyboardSendAction,
   runOpenGenUiAction,
   runPromptOrError,
@@ -23,6 +22,7 @@ import {
   runVoiceMicAction,
   SCRIPTED,
 } from './openai-agents.actions';
+import { ACTIONS_INTERACT } from './interact.actions';
 
 /** Keys are page ids from `config/pages.config.ts`. Doctor flags any orphans. */
 export const ACTION_MAP: Record<string, PageActionHandler> = {
@@ -34,18 +34,15 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'a2ui-dynamic': runA2uiDynamicFindingAction, // #5
   'a2ui-fixed': runA2uiFixedFindingAction, // #30
   // ✅ since 2026-11-20 (minor notes only)
-  'headless-threads': runHeadlessThreadsAction,
   hashbrown: runKeyboardSendAction,
   // ✅ pages with a page-specific take
   'chat-controls': runChatControlsAction, // opens and closes the sidebar, then thumbs up on a reply
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,
-  'headless-ui': runKeyboardSendAction,
   // Slots: the recorder's send-button click never submitted on the slot-marked composer (CI probes
   // 2026-11-29, 3 runs incl. committed lockfiles, "composer still holds the text"); type + Enter.
   slots: runKeyboardSendAction,
   'json-render': runKeyboardSendAction,
   'components-catalogs': runKeyboardSendAction,
-  'components-surfaces': runKeyboardSendAction,
   'components-theming': runKeyboardSendAction,
   'components-standard-catalog': runKeyboardSendAction,
   'components-from-a2ui': runKeyboardSendAction,
@@ -59,6 +56,8 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'tool-based': runPromptOrError,
   // Scripted takes (agent-config selects, multimodal attach) override the entries above.
   ...SCRIPTED,
+  // Pages used after the first reply: close/reopen, older thread, change and ask again, click the card or component.
+  ...ACTIONS_INTERACT,
 };
 
 export async function executePageAction(

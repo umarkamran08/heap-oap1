@@ -582,6 +582,29 @@ export const SCRIPTED: Record<string, PageActionHandler> = {
 };
 
 /**
+ * The dev Inspector button sits on top of the sidebar's x: drag it to the bottom-left corner, on camera. A page
+ * under two CopilotKit providers (root layout + its own) can stack two of them, so repeat while one covers the x.
+ */
+export async function moveInspectorOff(page: Page, target: Locator, ctx: ActionContext): Promise<void> {
+  const size = page.viewportSize() ?? { width: 1920, height: 1080 };
+  for (let i = 0; i < 3; i++) {
+    const x = await target.boundingBox().catch(() => null);
+    if (!x) return;
+    const at = { x: x.x + x.width / 2, y: x.y + x.height / 2 };
+    const covered = await page
+      .evaluate((p) => document.elementFromPoint(p.x, p.y)?.tagName.toLowerCase() === 'cpk-web-inspector', at)
+      .catch(() => false);
+    if (!covered) return;
+    if (i === 0) ctx.warn('The dev Inspector button covers the sidebar close button; dragged away.');
+    await humanGlide(page, at.x, at.y, 20);
+    await page.mouse.down();
+    await humanGlide(page, 260, size.height - 160, 30);
+    await page.mouse.up();
+    await sleep(1500);
+  }
+}
+
+/**
  * Open, close, and feedback: the page's own "Ask the assistant" button opens the sidebar, its x closes it
  * (onOpenChange), then the feedback route: one reply and a click on thumbs up (the handler's call is listed on
  * the page). The dev Inspector button sits on top of the sidebar's x, so it is dragged to the bottom-left
@@ -602,17 +625,7 @@ export const runChatControlsAction: PageActionHandler = async (page, config, roo
   await sleep(2500);
 
   const close = page.locator('[data-testid="copilot-close-button"]').first();
-  const kite = page.locator('cpk-web-inspector button').first();
-  const [k, x] = [await kite.boundingBox().catch(() => null), await close.boundingBox().catch(() => null)];
-  if (k && x && k.x < x.x + x.width && k.x + k.width > x.x && k.y < x.y + x.height && k.y + k.height > x.y) {
-    ctx.warn('The dev Inspector button covers the sidebar close button; dragged away.');
-    const size = page.viewportSize() ?? { width: 1920, height: 1080 };
-    await humanGlide(page, k.x + k.width / 2, k.y + k.height / 2, 20);
-    await page.mouse.down();
-    await humanGlide(page, 260, size.height - 160, 30);
-    await page.mouse.up();
-    await sleep(1500);
-  }
+  await moveInspectorOff(page, close, ctx);
   mark('click', 'close the sidebar');
   await glideClick(page, close);
   const closed = await becomes('true');
@@ -784,7 +797,7 @@ function isRunRequest(r: import('playwright').Request): boolean {
  * Enter is ignored while the chat is still connecting to its runtime (the prompt stays in the
  * box), so it is pressed again, the way a person would, until the box clears.
  */
-async function sendAndAwaitRun(page: Page, prompt: string, timeoutMs: number): Promise<boolean> {
+export async function sendAndAwaitRun(page: Page, prompt: string, timeoutMs: number): Promise<boolean> {
   const input = page.locator('textarea:visible, [contenteditable="true"]:visible').first();
   await input.waitFor({ state: 'visible', timeout: 60000 });
   await sleep(2000);
@@ -978,35 +991,6 @@ const threadsDrawerTake: PageActionHandler = async (page, config, root, ctx) => 
 };
 export const runThreadsDrawerAction: PageActionHandler = threadsDrawerTake;
 
-/** Headless Threads: chat once, the sidebar built with useThreads must list the thread. */
-const headlessThreadsTake: PageActionHandler = async (page, config, root, ctx) => {
-  await keyboardSend(page, config, root, ctx);
-  // Threads appear in the sidebar as "<name>" + Rename / Archive buttons (the doc's ThreadSidebar).
-  const rename = page.getByRole('button', { name: 'Rename' });
-  const listed = await rename.first().waitFor({ state: 'visible', timeout: 30000 }).then(() => true).catch(() => false);
-  void checkpoint('thread', 'the sidebar lists the thread (Rename / Archive row)', async () => `${await rename.count()} row(s)`, {
-    ok: () => listed,
-  });
-  if (listed) {
-    await glideTo(page, rename.first(), 3000);
-    await sleep(3000);
-    return;
-  }
-  // Reload, as a person would, to check the list is not just late.
-  await voiceGate('demo');
-  mark('demo', 'reload');
-  await page.reload({ waitUntil: 'load' }).catch(() => {});
-  await ensureOverlays(page, 'chrome').catch(() => {});
-  await sleep(8000);
-  const after = await rename.count();
-  void checkpoint('thread-reload', 'after a reload the sidebar lists the thread', async () => `${after} row(s)`, { ok: () => after > 0 });
-  if (after === 0) {
-    ctx.fail('The chat replied, but the useThreads sidebar lists no threads .');
-  }
-  await sleep(3000);
-};
-// ✅ since 2026-11-20 (provider agent renamed to "default", HARNESS): a plain working take, no Notepad.
-export const runHeadlessThreadsAction: PageActionHandler = headlessThreadsTake;
 /** Shared state streaming (Python): the agent writes into the Document pane, not the chat. Wait for the pane text. */
 export const runDocumentStreamAction: PageActionHandler = async (page, config, _root, ctx) => {
   const pane = page.locator('main').first();

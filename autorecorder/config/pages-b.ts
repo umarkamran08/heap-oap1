@@ -20,7 +20,11 @@ export const PAGES_B = [
     id: 'tool-rendering-custom', name: 'Generative UI - Tool Rendering (custom catch-all)', videoName: 'ToolRenderingCustom',
     docPath: 'generative-ui/tool-rendering', route: 'tool-rendering-custom-catchall',
     ideFile: 'frontend/app/tool-rendering-custom-catchall/page.tsx', startLine: 38, endLine: 66,
-    prompt: 'Roll a d20',
+    prompt: "What's the weather in San Francisco? Also roll a d20.",
+    demo: {
+      render: { selector: '[data-testid="custom-wildcard-card"][data-tool-name="get_weather"][data-status="complete"]', timeoutMs: 60000, required: 'no weather card rendered' },
+      checks: [{ selector: '[data-testid="custom-wildcard-card"][data-tool-name="roll_d20"]', message: 'no roll_d20 card on screen' }],
+    },
   },
   {
     id: 'components', name: 'Generative UI - Components and surfaces (step 3 only)', videoName: 'Components',
