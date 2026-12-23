@@ -23,6 +23,7 @@ import {
   SCRIPTED,
 } from './openai-agents.actions';
 import { ACTIONS_INTERACT } from './interact.actions';
+import { runWebmcpDevtoolsAction } from './webmcp-devtools';
 
 /** Keys are page ids from `config/pages.config.ts`. Doctor flags any orphans. */
 export const ACTION_MAP: Record<string, PageActionHandler> = {
@@ -52,6 +53,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'programmatic-control': runAgentTriggerAction,
   'state-streaming': runDocumentStreamAction,
   'state-rendering': runDocumentStreamAction,
+  webmcp: runWebmcpDevtoolsAction, // Chrome DevTools' WebMCP pane lists and runs searchOrders; no chat message
   'mcp-apps': runPromptOrError,
   'tool-based': runPromptOrError,
   // Scripted takes (agent-config selects, multimodal attach) override the entries above.
