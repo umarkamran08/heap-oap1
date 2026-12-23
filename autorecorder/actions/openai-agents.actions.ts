@@ -1111,9 +1111,26 @@ export const runA2uiFixedFindingAction = withFindingOnFailure(a2uiFixedTake);
 /**
  * State and actions: the agent's ProductCard must render, and its "Add to cart" button must
  * change the app's cart (the page's promise): the card's own count and the app's cart list.
+ * Before it, the CheckoutForm: the email is typed over, and must still be there after the next agent run and the
+ * cart click ("keep what the user types"). Two messages: the catalog has no layout component to hold both.
  */
+const TYPED_EMAIL = 'maria@example.com';
 const stateActionsTake: PageActionHandler = async (page, config, _root, ctx) => {
-  const done = await sendAndAwaitRun(page, config.prompt, 180000);
+  await sendAndAwaitRun(page, config.prompt, 90000);
+  const email = page.locator('[data-generative-ui-surface] input, .a2ui-surface input').first();
+  const formShown = await email.waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false);
+  void checkpoint('form', 'CheckoutForm rendered', async () => (formShown ? await email.inputValue() : null), { ok: () => formShown });
+  if (!formShown) ctx.fail('No CheckoutForm rendered.');
+  else {
+    await waitForQuiet(page, 2000, 15000);
+    mark('click', 'type into the checkout form');
+    await glideClick(page, email);
+    await page.keyboard.press('Control+A');
+    await page.keyboard.type(TYPED_EMAIL, { delay: 95 });
+    logAction('type', 'CheckoutForm email', 'ok', { text: TYPED_EMAIL });
+    await sleep(2000);
+  }
+  const done = await sendAndAwaitRun(page, typedPrompt('Also show a separate product card for productId shoe-1 named Runner.', config), 180000);
   const card = page.locator('article').filter({ has: page.getByRole('button', { name: 'Add to cart' }) }).last();
   const rendered = await card.waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false);
   await waitForQuiet(page, 4000, 30000);
@@ -1140,6 +1157,12 @@ const stateActionsTake: PageActionHandler = async (page, config, _root, ctx) => 
     async () => `before: ${before} | after: ${after}`, { ok: () => counted });
   void checkpoint('cart-list', 'the app cart lists the product', async () => cart, { ok: () => listed });
   await glideTo(page, list, 2500);
+  if (formShown) {
+    const kept = await email.inputValue({ timeout: 2000 }).catch(() => null);
+    void checkpoint('form-kept', 'the form still holds what was typed', async () => kept, { ok: () => kept === TYPED_EMAIL });
+    if (kept !== TYPED_EMAIL) ctx.fail(`The form did not keep the typed email (now: ${JSON.stringify(kept)}).`);
+    else await glideTo(page, email, 1500);
+  }
   await sleep(4000);
   if (!counted || !listed) ctx.fail(`"Add to cart" did not fill the cart (card: ${after}; cart: ${cart}).`);
 };

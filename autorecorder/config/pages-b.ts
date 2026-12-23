@@ -119,8 +119,8 @@ export const PAGES_B = [
   {
     id: 'components-state-actions', name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
-    ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 16, endLine: 53, extraTabs: [{ filePath: 'backend/main.py', startLine: 1, endLine: 16 }],
-    prompt: "Show me a product card for productId shoe-1 named Runner.", // one card: the page's catalog has no layout component to hold two
+    ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 12, endLine: 65, extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/state-and-actions/page.tsx', startLine: 9, endLine: 46 }, { filePath: 'backend/main.py', startLine: 1, endLine: 16 }],
+    prompt: 'Show a checkout form with the email alex@example.com filled in.', // the action types over it, then asks for the product card
     timeouts: { replyStartMs: 60000, replyStreamMs: 60000 },
   },
   {

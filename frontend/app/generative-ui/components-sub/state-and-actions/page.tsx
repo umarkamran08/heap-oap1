@@ -6,7 +6,7 @@ import "@copilotkit/react-core/v2/styles.css";
 import { useGenerativeUIState, useGenerativeUIFunction } from "@copilotkit/react-core/v2/generative-ui";
 import { shopUI } from "./catalog";
 
-type Cart = { items: { productId: string; quantity: number }[]; addItem: (id: string, q: number) => void }; // HARNESS
+type Cart = { items: { productId: string; quantity: number }[]; addItem: (id: string, q: number) => void }; // ADDED: for this demo, not in the doc
 
 function CartState({ cart }: { cart: Cart }) {
   useGenerativeUIState(shopUI, "cart", { items: cart.items });
@@ -22,7 +22,7 @@ function CartActions({ cart }: { cart: Cart }) {
 }
 
 export default function Page() {
-  // HARNESS: a tiny cart
+  // ADDED: a tiny cart for this demo, not in the doc
   const [items, setItems] = useState<Cart["items"]>([]);
   const cart: Cart = {
     items,
@@ -36,6 +36,7 @@ export default function Page() {
     <CopilotKitProvider runtimeUrl="/api/copilotkit" generativeUI={{ ui: shopUI }}>
       <CartState cart={cart} />
       <CartActions cart={cart} />
+      {/* HARNESS: cart list and chat layout added for this demo, not in the doc */}
       <div className="flex h-screen">
         <div className="w-56 border-r p-4 text-sm"><b>Cart</b>{items.map((i) => <div key={i.productId}>{i.productId} x {i.quantity}</div>)}</div>
         <div className="flex-1"><CopilotChat agentId="openai_agent" /></div>
