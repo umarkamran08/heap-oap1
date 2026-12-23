@@ -105,7 +105,7 @@ export const PAGES_B = [
   {
     id: 'components-theming', name: 'Generative UI - Components: Theming', videoName: 'ComponentsTheming',
     docPath: 'generative-ui/components/theming', route: 'generative-ui/components-sub/theming',
-    ideFile: 'frontend/app/generative-ui/components-sub/theming/page.tsx', startLine: 1, endLine: 24,
+    ideFile: 'frontend/app/generative-ui/components-sub/theming/page.tsx', startLine: 1, endLine: 38,
     prompt: "Show me a card with a title, a short description and a primary button.",
     timeouts: { replyStartMs: 60000, replyStreamMs: 60000 },
   },

@@ -44,7 +44,6 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   slots: runKeyboardSendAction,
   'json-render': runKeyboardSendAction,
   'components-catalogs': runKeyboardSendAction,
-  'components-theming': runKeyboardSendAction,
   'components-standard-catalog': runKeyboardSendAction,
   'components-from-a2ui': runKeyboardSendAction,
   'components-markdown-mode': runKeyboardSendAction,

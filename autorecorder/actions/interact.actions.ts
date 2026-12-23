@@ -312,12 +312,58 @@ const fillAndSubmit: UseIt = async (page, el, ctx) => {
   await sleep(4000);
 };
 
+/**
+ * Theming: one message draws the card in light mode, then the system colour scheme goes dark. The page's
+ * script (the doc's own, "Dark mode") puts the `dark` class on <html>, so nothing reloads or is sent again.
+ */
+const cardInDarkMode: PageActionHandler = async (page, config, root, ctx) => {
+  await runKeyboardSendAction(page, config, root, ctx);
+  const surface = page.locator('[data-generative-ui-surface], .a2ui-surface').last();
+  const button = surface.locator('button').last();
+  const shown = await visibleWithin(button, 15000);
+  void checkpoint('card', 'the themed card with its button is drawn', () => probeText(surface), { ok: () => shown });
+  if (!shown) {
+    ctx.fail('The themed card with a button never rendered.');
+    return;
+  }
+  await glideTo(page, surface, 2500);
+  const look = () => surface.evaluate((el) => {
+    const buttons = Array.from(el.querySelectorAll('button'));
+    const last = buttons[buttons.length - 1];
+    const rest = [el, ...Array.from(el.querySelectorAll('*'))].filter((e) => e.tagName !== 'STYLE' && !e.closest('button'));
+    const words = rest.find((e) => Array.from(e.childNodes).some((n) => n.nodeType === 3 && n.textContent?.trim()));
+    return {
+      text: words ? getComputedStyle(words).color : '',
+      button: last ? getComputedStyle(last).backgroundColor : '',
+      panel: getComputedStyle(el.querySelector('[data-a2ui-std]') ?? el).getPropertyValue('--a2ui-color-panel').trim(),
+      backgrounds: rest.map((e) => getComputedStyle(e).backgroundColor).filter((c) => c !== 'rgba(0, 0, 0, 0)'),
+    };
+  }).catch(() => ({ text: '', button: '', panel: '', backgrounds: [] as string[] }));
+  const light = await look();
+  mark('click', 'switch the system to dark mode');
+  await page.emulateMedia({ colorScheme: 'dark' });
+  logAction('select', 'system colour scheme', 'ok', { value: 'dark' });
+  await sleep(1500); // colour transitions end
+  const dark = await look();
+  // #1f2937 / #111827: the page's own `dark` values for the panel and the surface.
+  const ok = !!dark.text && dark.text !== light.text && dark.panel === '#1f2937' && light.panel !== '#1f2937';
+  mark('result');
+  void checkpoint('dark', 'the same card switches to its dark look', async () => `text ${light.text} -> ${dark.text}, button ${light.button} -> ${dark.button}, panel variable ${light.panel || 'unset'} -> ${dark.panel}`, { ok: () => ok });
+  if (!ok) ctx.fail(`The card did not switch to dark mode (text ${light.text} -> ${dark.text}, panel variable ${dark.panel || 'unset'}).`);
+  // A Card without a background of its own paints neither variable, so the theme's dark colours can stay unseen.
+  else if (!dark.backgrounds.some((c) => c === 'rgb(31, 41, 55)' || c === 'rgb(17, 24, 39)')) {
+    ctx.warn("The card is dark, but nothing in it paints the theme's own dark panel or surface colour.");
+  }
+  await sleep(4500);
+};
+
 export const ACTIONS_INTERACT: Record<string, PageActionHandler> = {
   'prebuilt-sidebar': closeAndReopen('sidebar'),
   'prebuilt-popup': closeAndReopen('popup'),
   'headless-ui': headlessToolCard,
   'headless-threads': openOlderThread,
   'components-surfaces': swapAndRestore,
+  'components-theming': cardInDarkMode,
   'shared-state': sharedStateBothWays,
   'agent-readonly': renameAndAskAgain,
   'human-in-the-loop': decideOnCard(
