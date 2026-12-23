@@ -434,6 +434,9 @@
      "narration": null,
      "filmed": "2026-12-23"
     }
+   ],
+   "notes": [
+    "Note: The page gives no agent with a weather tool, so its own check (weather in Tokyo) only works after you add one, e.g. the agent from Tool Call Rendering."
    ]
   },
   {
@@ -780,7 +783,9 @@
     "by": null
    },
    "findings": [],
-   "notes": [],
+   "notes": [
+    "Note: The page never defines the cart itself; you add your own cart state and put the snippets into one catalog."
+   ],
    "links": [
     {
      "text": null,
@@ -815,7 +820,9 @@
      "filmed": "2026-12-23"
     }
    ],
-   "notes": [],
+   "notes": [
+    "Note: The dark panel and surface colours in the example only show on components that have a background; a plain card just turns to the standard dark look."
+   ],
    "unpredictable": [
     {
      "date": "2026-12-07",
