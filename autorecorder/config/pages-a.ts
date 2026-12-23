@@ -65,9 +65,12 @@ export const PAGES_A = [
     id: 'headless-ui', name: 'Custom Look and Feel - Headless UI', videoName: 'HeadlessUI',
     docPath: 'custom-look-and-feel/headless-ui', route: 'headless-complete', // the page's complete example: only this one renders tool cards
     ideFile: 'frontend/app/headless-simple/chat.tsx', startLine: 1, endLine: 117,
-    extraTabs: [{ filePath: 'frontend/app/headless-complete/page.tsx', startLine: 1, endLine: 49 }],
-    // Not the page's "weather in Tokyo": it gives no agent, and the quickstart's has no weather tool. highlight_note is the page's own tool.
-    prompt: 'Highlight this note in green: ship the demo on Friday.',
+    extraTabs: [
+      { filePath: 'frontend/app/headless-complete/page.tsx', startLine: 1, endLine: 49 },
+      { filePath: 'backend/group_a.py', startLine: 23, endLine: 24 }, // our added agent, marked as not in the doc
+    ],
+    // The page's own check. It gives no agent with a weather tool: backend/group_a.py serves the one from Tool Call Rendering.
+    prompt: 'What is the weather in Tokyo?',
   },
   {
     id: 'reasoning-messages', name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',

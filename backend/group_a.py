@@ -8,16 +8,20 @@ from a_frontend_tools import gen_ui_tool_based_agent
 from a_harness_agent import harness_agent
 from a_programmatic_control import app as programmatic_control_app
 from a_reasoning import reasoning_agent
+from b_tool_rendering import tool_rendering_agent
 
 app = FastAPI()  # HARNESS: group app; pages mount their doc agents here
 
 # HARNESS: pages that show no agent at all get the quickstart agent.
 for _name in [
     "agentic_chat", "prebuilt-sidebar", "prebuilt-popup", "chat-controls",
-    "chat-customization-css", "chat-slots", "markdown", "headless-simple", "headless-complete",
+    "chat-customization-css", "chat-slots", "markdown", "headless-simple",
     "multimodal-demo", "voice", "threads", "inspector",
 ]:
     add_openai_agents_fastapi_endpoint(app, OpenAIAgentsAgent(harness_agent), f"/{_name}")
+
+# HARNESS: added for this demo, not in the doc: the agent from Tool Call Rendering, for its weather tool.
+add_openai_agents_fastapi_endpoint(app, OpenAIAgentsAgent(tool_rendering_agent), "/headless-complete")
 
 add_openai_agents_fastapi_endpoint(app, OpenAIAgentsAgent(gen_ui_tool_based_agent), "/frontend_tools")
 add_openai_agents_fastapi_endpoint(app, OpenAIAgentsAgent(agent_config_agent), "/agent-config")

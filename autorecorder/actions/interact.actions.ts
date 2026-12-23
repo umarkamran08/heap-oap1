@@ -46,17 +46,29 @@ const closeAndReopen = (kind: 'sidebar' | 'popup'): PageActionHandler => async (
   await sleep(3500);
 };
 
-/** Headless UI (complete example): the registered tool's card renders inside the page's own bubble. */
+/** Headless UI (complete example), the page's own check: the weather card and the reply render in the page's own bubble. */
 const headlessToolCard: PageActionHandler = async (page, config, root, ctx) => {
   await runKeyboardSendAction(page, config, root, ctx);
-  const card = page.locator('[data-testid="headless-message-assistant"] [data-testid="headless-highlight-card"]').last();
+  const bubble = '[data-testid="headless-message-assistant"]';
+  const card = page.locator(`${bubble} [data-testid="headless-weather-card"]`).last();
+  // While loading, or when the result has no data, the card shows a dash instead of the temperature.
+  const hasData = (text: string) => /tokyo/i.test(text) && /\d\s*°F/.test(text);
   const shown = await visibleWithin(card, 15000);
-  void checkpoint('tool-card', 'the tool card renders inside the assistant bubble', () => probeText(card), { ok: () => shown });
-  if (!shown) {
-    ctx.warn('The agent called no tool, so no tool card is on screen.');
+  const filled = shown && hasData(await waitForText(card, hasData, 15000));
+  void checkpoint('tool-card', 'the weather card inside the assistant bubble shows Tokyo and a temperature', () => probeText(card), { ok: () => filled });
+  if (!shown) ctx.warn('No weather card is on screen inside the assistant bubble.');
+  else if (!filled) ctx.warn('The weather card is on screen, but without Tokyo and a temperature.');
+  if (shown) await glideTo(page, card, 4000);
+
+  // The text bubble itself (its class in message-assistant.tsx), so a card's own text never counts as the reply.
+  const reply = page.locator(`${bubble} div.rounded-tl-sm`).filter({ hasText: /\S/ }).last();
+  const replied = await visibleWithin(reply, 15000);
+  void checkpoint('bubble-reply', "the agent's text reply shows in the page's own bubble", () => probeText(reply), { ok: () => replied });
+  if (!replied) {
+    ctx.warn("No text reply from the agent is on screen in the page's own bubble.");
     return;
   }
-  await glideTo(page, card, 4000);
+  await glideTo(page, reply, 4000);
 };
 
 /** Headless Threads: chat once, then click an older thread in the list; the chat loads that conversation. */
