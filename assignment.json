@@ -193,9 +193,9 @@
     {
      "text": null,
      "clip": "OAP-react-03-PrebuiltSidebar",
-     "loom": "https://www.loom.com/share/719a0795f3bb44bfb5549cb457ca113e",
+     "loom": "https://www.loom.com/share/ba184b13312b445d8e49f57ddc9318fd",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -218,9 +218,9 @@
     {
      "text": null,
      "clip": "OAP-react-04-PrebuiltPopup",
-     "loom": "https://www.loom.com/share/3c3ad394868d45b6abf05daddd8d1063",
+     "loom": "https://www.loom.com/share/b9c83582b7014d34bf2928badb90d22b",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -328,9 +328,9 @@
     {
      "text": null,
      "clip": "OAP-react-16-HeadlessThreads",
-     "loom": "https://www.loom.com/share/aca33246d1b34d5daa9a1168fd922c66",
+     "loom": "https://www.loom.com/share/3d26efcb77ee46e5b304ad7fa398e214",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -430,9 +430,9 @@
     {
      "text": null,
      "clip": "OAP-react-10-HeadlessUI",
-     "loom": "https://www.loom.com/share/b6c5d871ca514fe6a595208e2533bcd9",
+     "loom": "https://www.loom.com/share/85fbe4ebfa25408a9778e31ef9e09363",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -630,9 +630,9 @@
     {
      "text": "Tool Call Rendering (custom render) - JS",
      "clip": "OAP-react-22-ToolRenderingCustom",
-     "loom": "https://www.loom.com/share/e1c654ebfd044765a382c0cd868efb82",
+     "loom": "https://www.loom.com/share/7db3b8c89bd345eaa87ca6e847497522",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -705,9 +705,9 @@
     {
      "text": null,
      "clip": "OAP-react-32-ComponentsSurfaces",
-     "loom": "https://www.loom.com/share/6a39aa6b61884a929dc48f21aa6f9449",
+     "loom": "https://www.loom.com/share/a3a91ae23a2a4faca08d6d29872cfa23",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "notes": []
@@ -785,9 +785,9 @@
     {
      "text": null,
      "clip": "OAP-react-35-ComponentsStateActions",
-     "loom": "https://www.loom.com/share/c222552fdca64babab221f13fe3444fb",
+     "loom": "https://www.loom.com/share/2981baeb36114358b4c58b776ea56e03",
      "narration": null,
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -810,9 +810,9 @@
     {
      "text": null,
      "clip": "OAP-react-33-ComponentsTheming",
-     "loom": "https://www.loom.com/share/3e40a87cac8a4579a9fc605c36b36d89",
+     "loom": "https://www.loom.com/share/e496dfa09c594627a11212f8d4031e94",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "notes": [],
@@ -923,9 +923,9 @@
     {
      "text": null,
      "clip": "OAP-react-28-A2UI",
-     "loom": "https://www.loom.com/share/567509142ec242818f44dd6d635987e4",
+     "loom": "https://www.loom.com/share/b2e39284adc94b5d8dbe6df86bee1481",
      "narration": "narration/scripts/OAP-react-28-A2UI.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "finding": {
@@ -974,9 +974,9 @@
     {
      "text": null,
      "clip": "OAP-react-29-A2UIDynamicSchema",
-     "loom": "https://www.loom.com/share/b0efdc335ac04da59001ea27777f2e24",
+     "loom": "https://www.loom.com/share/95255a906b2f449b9b68ff725a46f133",
      "narration": "narration/scripts/OAP-react-29-A2UIDynamicSchema.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "finding": {
@@ -1025,9 +1025,9 @@
     {
      "text": null,
      "clip": "OAP-react-30-A2UIFixedSchema",
-     "loom": "https://www.loom.com/share/f1d6b70d16c44bd0be1abce5f3ca5f9f",
+     "loom": "https://www.loom.com/share/e38e6780829f413eb7ef87d9295af8e3",
      "narration": "narration/scripts/OAP-react-30-A2UIFixedSchema.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "finding": {
@@ -1175,9 +1175,9 @@
     {
      "text": null,
      "clip": "OAP-react-41-SharedState",
-     "loom": "https://www.loom.com/share/83be74fe68f547b989ca342e2c678156",
+     "loom": "https://www.loom.com/share/b4832eb0501e44e89c80b7621e4318ad",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1206,9 +1206,9 @@
     {
      "text": null,
      "clip": "OAP-react-42-RenderAgentState",
-     "loom": "https://www.loom.com/share/7950c04eb6554a97b6e27f5c971ffe7e",
+     "loom": "https://www.loom.com/share/c748731a9ec5468b9146ce23a821cbab",
      "narration": "narration/scripts/OAP-react-42-RenderAgentState.json",
-     "filmed": "2026-12-22"
+     "filmed": "2026-12-23"
     }
    ],
    "finding": {
@@ -1277,9 +1277,9 @@
     {
      "text": null,
      "clip": "OAP-react-44-AgentReadOnly",
-     "loom": "https://www.loom.com/share/dfde0e3d17b5411b8d6444d6e6202400",
+     "loom": "https://www.loom.com/share/fd39bc90b1e64cb19e2f6086a91fce51",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1302,9 +1302,9 @@
     {
      "text": null,
      "clip": "OAP-react-45-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/c3b6b9bd5cf546afbb5b0592e54584ce",
+     "loom": "https://www.loom.com/share/5d986ff505794a9498818888e63a0bd7",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1367,9 +1367,9 @@
     {
      "text": null,
      "clip": "OAP-react-46-GovernedActions",
-     "loom": "https://www.loom.com/share/cff9795e9f5a4664a526e07605595197",
+     "loom": "https://www.loom.com/share/644848b3204f4ad4a60e204c124ac06f",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "notes": [
@@ -1395,9 +1395,9 @@
     {
      "text": null,
      "clip": "OAP-react-47-WebMCP",
-     "loom": "https://www.loom.com/share/cc447ec293704c869f55dce628410322",
+     "loom": "https://www.loom.com/share/c41607f666474345a56f937684a6e6b1",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "notes": []
@@ -1603,9 +1603,9 @@
     {
      "text": null,
      "clip": "OAP-react-53-StdCatalogLink",
-     "loom": "https://www.loom.com/share/711a9752d22c4c388aeda4a074ae1390",
+     "loom": "https://www.loom.com/share/1080e1c1a7b640e3817442398467e44d",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1629,9 +1629,9 @@
     {
      "text": null,
      "clip": "OAP-react-54-StdCatalogTooltip",
-     "loom": "https://www.loom.com/share/e643bc7d10b94f10a90dd1b3cf2dceed",
+     "loom": "https://www.loom.com/share/24d29e952549465ea9a4d8d20d117cf5",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1655,9 +1655,9 @@
     {
      "text": null,
      "clip": "OAP-react-55-StdCatalogButton",
-     "loom": "https://www.loom.com/share/afdf5c49df864c5599ff747a2c7b355e",
+     "loom": "https://www.loom.com/share/a05c5b87085544e4bc8a7d640451156d",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1681,9 +1681,9 @@
     {
      "text": null,
      "clip": "OAP-react-56-StdCatalogPressable",
-     "loom": "https://www.loom.com/share/35b161cc47ef4c1291db4eb794195eeb",
+     "loom": "https://www.loom.com/share/d513874362f4463aa11bd171be06454a",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1707,9 +1707,9 @@
     {
      "text": null,
      "clip": "OAP-react-57-StdCatalogForm",
-     "loom": "https://www.loom.com/share/5bcb983815424344af7b57924e47d824",
+     "loom": "https://www.loom.com/share/69d3f9827edb4100bcb9ccd7758f147e",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   },
@@ -1733,9 +1733,9 @@
     {
      "text": null,
      "clip": "OAP-react-58-StdCatalogTextField",
-     "loom": "https://www.loom.com/share/f625e65fbffd442e8cacd76e051b5da9",
+     "loom": "https://www.loom.com/share/fd860fd8817e495092cf2dc8ee40684b",
      "narration": null,
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ]
   }
