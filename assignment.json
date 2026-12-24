@@ -28,7 +28,17 @@
    "Page/Section",
    "OpenAI Agents.python"
   ],
-  "resultColumn": 1
+  "resultColumn": 1,
+  "extraRows": [
+   {
+    "after": "components-standard-catalog",
+    "label": "Standard catalog: component pages",
+    "status": "✅",
+    "notes": [
+     "Note: the 59 component pages are the same as the Built-in Agent's; tested there."
+    ]
+   }
+  ]
  },
  "sections": [
   {
