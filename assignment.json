@@ -1233,12 +1233,24 @@
     "evidence": [
      {
       "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears in the canvas list.",
-      "select": "A new item appears in the canvas list."
+      "select": "A new item appears in the canvas list.",
+      "caption": "The promise"
      },
      {
-      "text": "Every time the agent mutates its state, whether from a tool call, node transition",
-      "select": "whether from a tool call, node transition",
-      "caption": "No agent tool or OpenAI Agents setup on the page writes the canvas items (FINDINGS.md #31)"
+      "text": "items: { id: string; label: string; done: boolean }[];",
+      "select": "items: { id: string; label: string; done: boolean }[];",
+      "quickScroll": true,
+      "caption": "The canvas reads items; the page only has React code (FINDINGS.md #31)"
+     },
+     {
+      "text": "shared_state().update(notes=notes)",
+      "select": "shared_state().update(notes=notes)",
+      "page": "shared-state",
+      "caption": "The Shared State page's tool writes notes, not items",
+      "endAt": {
+       "text": "shared_state().update(notes=notes)",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
