@@ -314,9 +314,7 @@
      "filmed": "2026-12-28"
     }
    ],
-   "notes": [
-    "Note: the page never shows the Intelligence runtime setup; harness points runtimeUrl at it."
-   ]
+   "notes": []
   },
   {
    "id": "headless-threads",
