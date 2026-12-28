@@ -983,12 +983,16 @@ const threadsDrawerTake: PageActionHandler = async (page, config, root, ctx) => 
   await sleep(2500);
   mark('click', 'reopen thread');
   await glideClick(page, page.locator(DRAWER_ROW).first());
-  const replayed = await page.getByText(config.prompt, { exact: false }).first()
+  const replayed = await chatPrompt(page, config).first()
     .waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false);
-  void checkpoint('replay', 'selecting the thread replays its history', () => probeText(page.getByText(config.prompt, { exact: false })));
+  void checkpoint('replay', 'selecting the thread replays its history', () => probeText(chatPrompt(page, config)));
   if (!replayed) ctx.fail('Selecting the thread did not replay its conversation.');
   await sleep(4000);
 };
+/** The prompt's bubble in the chat (never the thread's row in the sidebar, which has the same text). */
+const chatPrompt = (page: Page, config: PageRecordConfig) =>
+  page.locator('[data-testid="copilot-user-message"]').filter({ hasText: config.prompt });
+
 export const runThreadsDrawerAction: PageActionHandler = threadsDrawerTake;
 
 /** Shared state streaming (Python): the agent writes into the Document pane, not the chat. Wait for the pane text. */
