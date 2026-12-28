@@ -1,1770 +1,1780 @@
 {
- "framework": "OpenAI Agents (Python)",
- "ui": "react",
- "repo": "OpenAIAgents-React",
- "docBase": "https://docs.copilotkit.ai/openai-agents-python/",
- "versions": {
-  "@copilotkit/react-core": "1.93.1",
-  "@copilotkit/runtime": "1.93.1",
-  "@ag-ui/client": "1.0.6",
-  "next": "16.4.5",
-  "react": "19.3.0",
-  "openai-agents": "0.28.0",
-  "ag-ui-openai-agents": "0.2.0"
- },
- "testedContext": {
-  "os": "Microsoft Windows 11 Pro",
-  "packageManager": "npm 11 (Node 26.7.0)"
- },
- "report": {
-  "style": "team",
-  "h1": "OpenAI Agents",
-  "title": "OpenAI Agents Python testing",
-  "quickstartHeading": "Quickstarts",
-  "quickstartHeader": null,
-  "clipsToUpload": true,
-  "guidesHeading": "React Guides",
-  "columns": [
-   "Page/Section",
-   "OpenAI Agents.python"
-  ],
-  "resultColumn": 1,
-  "extraRows": [
-   {
-    "after": "components-standard-catalog",
-    "label": "Standard catalog: component pages",
-    "status": "✅",
-    "notes": [
-     "Note: the 59 component pages are the same as the Built-in Agent's; tested there."
-    ]
-   }
-  ]
- },
- "sections": [
-  {
-   "label": "Basics",
-   "cells": [
-    "Section",
-    "Section"
-   ]
+  "framework": "OpenAI Agents (Python)",
+  "ui": "react",
+  "repo": "OpenAIAgents-React",
+  "docBase": "https://docs.copilotkit.ai/openai-agents-python/",
+  "versions": {
+    "@copilotkit/react-core": "1.93.1",
+    "@copilotkit/runtime": "1.93.1",
+    "@ag-ui/client": "1.0.6",
+    "next": "16.4.5",
+    "react": "19.3.0",
+    "openai-agents": "0.28.0",
+    "ag-ui-openai-agents": "0.2.0"
   },
-  {
-   "label": "Chat",
-   "cells": [
-    "Sub section",
-    "Sub Section"
-   ]
+  "testedContext": {
+    "os": "Microsoft Windows 11 Pro",
+    "packageManager": "npm 11 (Node 26.7.0)"
   },
-  {
-   "label": "Prebuilt Components",
-   "cells": [
-    "",
-    ""
-   ]
-  },
-  {
-   "label": "Custom Look and Feel",
-   "cells": [
-    "Sub section",
-    "Sub section"
-   ]
-  },
-  {
-   "label": "Built Generative UI",
-   "cells": [
-    "Section",
-    "Section"
-   ]
-  },
-  {
-   "label": "Controlled",
-   "cells": [
-    "Sub-Section",
-    "Sub-Section"
-   ]
-  },
-  {
-   "label": "Declarative",
-   "cells": [
-    "Sub-Section",
-    "Sub-Section"
-   ]
-  },
-  {
-   "label": "A2UI",
-   "cells": [
-    "Sub-Section",
-    "Sub-Section"
-   ]
-  },
-  {
-   "label": "Interactivity",
-   "cells": [
-    "Section",
-    "Section"
-   ]
-  },
-  {
-   "label": "Shared State",
-   "cells": [
-    "Section",
-    "Section"
-   ]
-  },
-  {
-   "label": "Agent Capabilities",
-   "cells": [
-    "Section",
-    "Section"
-   ]
-  },
-  {
-   "label": "Debugging",
-   "cells": [
-    "Section",
-    "Section"
-   ]
-  },
-  {
-   "label": "Standard catalog (Built-in Agent)",
-   "cells": [
-    "Section",
-    "Section"
-   ]
-  }
- ],
- "pages": [
-  {
-   "id": "quickstart",
-   "label": "JS (React)",
-   "kind": "quickstart",
-   "group": null,
-   "child": false,
-   "docPath": "quickstart",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-01-Quickstart",
-     "loom": "https://www.loom.com/share/c3a37ac329514e84978e02aca0aa7e99",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "prebuilt-chat",
-   "label": "CopilotChat",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "prebuilt-components/chat",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-02-PrebuiltChat",
-     "loom": "https://www.loom.com/share/abecfea293114fe6bd56701ae3dc5a65",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "prebuilt-sidebar",
-   "label": "CopilotSidebar",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "prebuilt-components/sidebar",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-03-PrebuiltSidebar",
-     "loom": "https://www.loom.com/share/628ea272e2f9404b942bb49f6fa9b7ea",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "prebuilt-popup",
-   "label": "CopilotPopup",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "prebuilt-components/popup",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-04-PrebuiltPopup",
-     "loom": "https://www.loom.com/share/82b1e3c2d86946f4843888a534541440",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "chat-controls",
-   "label": "Open, close, and feedback",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "prebuilt-components/chat-controls",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [
-    32
-   ],
-   "notes": [
-    "Note: with the sidebar open, the dev Inspector button covers its close (x) button until you drag it away."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-05-ChatControls",
-     "loom": "https://www.loom.com/share/8753f61838f94428b8b315a7a03f3fae",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "programmatic-control",
-   "label": "Programmatic Control",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "programmatic-control",
-   "reachable": "in-content",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-06-ProgrammaticControl",
-     "loom": "https://www.loom.com/share/e062871426fc46808c212c6f8c47755e",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "prebuilt-components-copilot-threads-drawer",
-   "label": "Threads Drawer",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "prebuilt-components/copilot-threads-drawer",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-15-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/c26a9f88d89f495c9d022375510050ec",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": []
-  },
-  {
-   "id": "headless-threads",
-   "label": "Headless Threads",
-   "kind": "guide",
-   "group": "Prebuilt Components",
-   "child": false,
-   "docPath": "headless-threads",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-16-HeadlessThreads",
-     "loom": "https://www.loom.com/share/b438b87d9bd0498a8bc71f2402131faf",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "css",
-   "label": "CSS Customization",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "custom-look-and-feel/css",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-07-CSS",
-     "loom": "https://www.loom.com/share/cb0e1c6b85844d49af7bda5532dba500",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "markdown",
-   "label": "Markdown Rendering",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "custom-look-and-feel/markdown",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-09-Markdown",
-     "loom": "https://www.loom.com/share/a80241e031634e7ab9943fdf12a1e73a",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": []
-  },
-  {
-   "id": "slots",
-   "label": "Slots (Subcomponents)",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "custom-look-and-feel/slots",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-08-Slots",
-     "loom": "https://www.loom.com/share/03260b1c8a6746fa885e7744c6b982ae",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": []
-  },
-  {
-   "id": "headless-ui",
-   "label": "Headless UI",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "custom-look-and-feel/headless-ui",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-10-HeadlessUI",
-     "loom": "https://www.loom.com/share/fba3504d7f33457f8f01362416a0469b",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": [
-    "Note: The page gives no agent with a weather tool, so its own check (weather in Tokyo) only works after you add one, e.g. the agent from Tool Call Rendering."
-   ]
-  },
-  {
-   "id": "reasoning",
-   "label": "Reasoning",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "generative-ui/reasoning",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [
-    "Note: the page gives no agent or reasoning model; recorded with gpt-6-luna reasoning summaries."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-12-Reasoning",
-     "loom": "https://www.loom.com/share/b234b074aed44bb28f990f8201c01ed7",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "reasoning-messages",
-   "label": "Reasoning Messages",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "custom-look-and-feel/reasoning-messages",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [
-    "Note: no agent on the page; only gpt-6-luna is named as an example."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-11-ReasoningMessages",
-     "loom": "https://www.loom.com/share/e8e094de28614b86a6326be56ada37aa",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "multimodal",
-   "label": "Multimodal Attachments",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "multimodal-attachments",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-13-Multimodal",
-     "loom": "https://www.loom.com/share/c4183de0c1ce4588a660d35b84584254",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "voice",
-   "label": "Voice",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "voice",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-14-Voice",
-     "loom": "https://www.loom.com/share/7118cb84dba142a3aa6cd25163241649",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": [
-    "Note: the mic button only appears with a transcription key; not tested in CI."
-   ]
-  },
-  {
-   "id": "frontend-tools",
-   "label": "Frontend Tools",
-   "kind": "guide",
-   "group": "Custom Look and Feel",
-   "child": false,
-   "docPath": "frontend-tools",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-17-FrontendTools",
-     "loom": "https://www.loom.com/share/7cd5d41b09864fa2ab8a835b799ef5e8",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "tool-based",
-   "label": "Components as Tools",
-   "kind": "guide",
-   "group": "Controlled",
-   "child": true,
-   "docPath": "generative-ui/tool-based",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-37-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/8f9119a60c3847078a4a9896f8048b4e",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": []
-  },
-  {
-   "id": "tool-rendering",
-   "label": "Tool Call Rendering",
-   "kind": "guide",
-   "group": "Controlled",
-   "child": true,
-   "docPath": "generative-ui/tool-rendering",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": "Tool Call Rendering - JS",
-     "clip": "OAP-react-20-ToolRendering",
-     "loom": "https://www.loom.com/share/9cca79c4e4f745a39671c74006fd4584",
-     "narration": null,
-     "filmed": "2026-12-28"
-    },
-    {
-     "text": "Tool Call Rendering (default render) - JS",
-     "clip": "OAP-react-21-ToolRenderingDefault",
-     "loom": "https://www.loom.com/share/8d445ae3d3304806bb26c25bf6b107c5",
-     "narration": null,
-     "filmed": "2026-12-28"
-    },
-    {
-     "text": "Tool Call Rendering (custom render) - JS",
-     "clip": "OAP-react-22-ToolRenderingCustom",
-     "loom": "https://www.loom.com/share/ef68e4f1ac3c466da14a96eeecec0154",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "state-rendering",
-   "label": "State Rendering",
-   "kind": "guide",
-   "group": "Controlled",
-   "child": true,
-   "docPath": "generative-ui/state-rendering",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-38-StateRendering",
-     "loom": "https://www.loom.com/share/8ad90bc41f8f4df5a5b02b0d3d219a2b",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "components",
-   "label": "Components and surfaces",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-23-Components",
-     "loom": "https://www.loom.com/share/c7d69184e9c3499ba555f64464328198",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "components-surfaces",
-   "label": "Surfaces",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/surfaces",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-32-ComponentsSurfaces",
-     "loom": "https://www.loom.com/share/a3a91ae23a2a4faca08d6d29872cfa23",
-     "narration": null,
-     "filmed": "2026-12-23"
-    }
-   ],
-   "notes": []
-  },
-  {
-   "id": "components-catalogs",
-   "label": "Catalogs",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/catalogs",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-31-ComponentsCatalogs",
-     "loom": "https://www.loom.com/share/402f461d43234f04894ed60ccf5ca724",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "components-standard-catalog",
-   "label": "Standard catalog",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/standard-catalog",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [
-    "Note: works, but the model sometimes answers in text instead of a component."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-39-ComponentsStandardCatalog",
-     "loom": "https://www.loom.com/share/a11c252a4e4a47ca953b55ac9156ab21",
-     "narration": null,
-     "filmed": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "id": "components-state-actions",
-   "label": "State and actions",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/state-and-actions",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [
-    "Note: The page never defines the cart itself; you add your own cart state and put the snippets into one catalog."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-35-ComponentsStateActions",
-     "loom": "https://www.loom.com/share/3180861bc6fa459eac7bd3d849ac0e75",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "components-theming",
-   "label": "Theming",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/theming",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-33-ComponentsTheming",
-     "loom": "https://www.loom.com/share/e496dfa09c594627a11212f8d4031e94",
-     "narration": null,
-     "filmed": "2026-12-23"
-    }
-   ],
-   "notes": [
-    "Note: The dark panel and surface colours in the example only show on components that have a background; a plain card just turns to the standard dark look."
-   ],
-   "unpredictable": [
-    {
-     "date": "2026-12-07",
-     "result": "CI film 47693613492: card failed, 'Part of this UI couldn't be shown.', empty surface. CI retake 47780431607: themed card rendered (orange accent button). Same versions both runs (CopilotKit 1.91.0, openai-agents 0.26.2), no drift on the page. Also flipped 2026-11-17 (fail, old #22) / 2026-11-18 (pass)."
-    }
-   ]
-  },
-  {
-   "id": "components-transports",
-   "label": "Transports",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/transports",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-34-ComponentsTransports",
-     "loom": "https://www.loom.com/share/09dcb52440114bfcab7fbfc2ed1cd5b5",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "components-markdown-mode",
-   "label": "Markdown mode",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/markdown-mode",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-36-ComponentsMarkdownMode",
-     "loom": "https://www.loom.com/share/6d37720b418b4fc1bbaf668416b81230",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "components-from-a2ui",
-   "label": "Adopt from A2UI",
-   "kind": "guide",
-   "group": "Declarative",
-   "child": false,
-   "docPath": "generative-ui/components/from-a2ui",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-40-ComponentsFromA2UI",
-     "loom": "https://www.loom.com/share/091a6ea8afde40c88da95479bd450329",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "a2ui",
-   "label": "A2UI",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/a2ui",
-   "reachable": "sidebar",
-   "status": "❌",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [
-    4
-   ],
-   "notes": [
-    "Issue: with the Dynamic Schema Code tab's agent, A2UI render error (reading 'map'); nothing renders."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-28-A2UI",
-     "loom": "https://www.loom.com/share/1aab3d2fe28c441f973f368a4af7169f",
-     "narration": "narration/scripts/OAP-react-28-A2UI.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "a2ui={{ catalog: myCatalog }}",
-      "select": "a2ui={{ catalog: myCatalog }}",
-      "caption": "The catalog, passed like this; the agent is the one in the Dynamic Schema Code tab"
-     },
-     {
-      "text": "renders them as surfaces in the chat",
-      "select": "renders them as surfaces in the chat",
-      "caption": "The promise; A2UI render error instead, and the page gives no warning"
-     }
+  "report": {
+    "style": "team",
+    "h1": "OpenAI Agents",
+    "title": "OpenAI Agents Python testing",
+    "quickstartHeading": "Quickstarts",
+    "quickstartHeader": null,
+    "clipsToUpload": true,
+    "guidesHeading": "React Guides",
+    "columns": [
+      "Page/Section",
+      "OpenAI Agents.python"
     ],
-    "note": [
-     "a2ui page says the agent emits a2ui operations and the middleware renders them as surfaces in the chat",
-     "got a red box instead,a2ui render error cannot read properties of undefined reading map",
-     "agent is the openai agents one from the dynamic schema code tab,a2ui_dynamic.py with ag_ui_a2ui_toolkit,used as is",
-     "only tried with that agents own a2ui tool,injectA2UITool false,not the tool the page injects by default"
-    ]
-   }
-  },
-  {
-   "id": "a2ui-dynamic",
-   "label": "Dynamic Schema A2UI",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/a2ui/dynamic-schema",
-   "reachable": "sidebar",
-   "status": "❌",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [
-    5
-   ],
-   "notes": [
-    "Issue: the Code tab's OpenAI Agents agent gives an A2UI render error (reading 'map')."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-29-A2UIDynamicSchema",
-     "loom": "https://www.loom.com/share/dcc96b85aefc40489b72df764e24d06a",
-     "narration": "narration/scripts/OAP-react-29-A2UIDynamicSchema.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "unless your agent brings its own A2UI tool",
-      "select": "unless your agent brings its own A2UI tool",
-      "caption": "What we run: the Code tab's agent has its own generate_a2ui tool"
-     },
-     {
-      "text": "The dashboard renders in the chat with the components from your catalog.",
-      "select": "The dashboard renders in the chat with the components from your catalog.",
-      "caption": "A2UI render error instead; the page gives no warning"
-     }
-    ],
-    "note": [
-     "dynamic schema page says the middleware renders cards progressively as data items arrive",
-     "no dashboard,chat shows a2ui render error cannot read properties of undefined reading map",
-     "used the openai agents agent from the code tab as is,a2ui_dynamic.py with ag_ui_a2ui_toolkit",
-     "generate_a2ui runs and returns the surface but it never renders"
-    ]
-   }
-  },
-  {
-   "id": "a2ui-fixed",
-   "label": "Fixed Schema A2UI",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/a2ui/fixed-schema",
-   "reachable": "sidebar",
-   "status": "❌",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [
-    30
-   ],
-   "notes": [
-    "Issue: flight card renders empty, no airports, airline or price."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-30-A2UIFixedSchema",
-     "loom": "https://www.loom.com/share/ce4bd56ace654491bc26b28a8f1253a9",
-     "narration": "narration/scripts/OAP-react-30-A2UIFixedSchema.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "The binder resolves each path before your renderer runs.",
-      "select": "The binder resolves each path before your renderer runs.",
-      "caption": "How the values should get in; the page gives no warning"
-     },
-     {
-      "text": "The flight card renders in the chat with the two airports, the airline, and the price.",
-      "select": "The flight card renders in the chat with the two airports, the airline, and the price.",
-      "caption": "The promise; the card renders without any of these"
-     }
-    ],
-    "note": [
-     "fixed schema page says the flight card shows the two airports,the airline and the price",
-     "sent the prompt from the page,the card shows up but its empty",
-     "no airports,no airline,no price,only the flight details title and the book flight button",
-     "agent says the flight is displayed above but the values never get into the card"
-    ]
-   }
-  },
-  {
-   "id": "json-render",
-   "label": "JSON Render",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/json-render",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-25-JsonRender",
-     "loom": "https://www.loom.com/share/ff8591dd458245258121eb209fe96e37",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "hashbrown",
-   "label": "Hashbrown",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/hashbrown",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-26-Hashbrown",
-     "loom": "https://www.loom.com/share/5c474f8cb1bf40e59f01b2d1e7437a24",
-     "narration": null,
-     "filmed": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "id": "mcp-apps",
-   "label": "MCP Apps",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/mcp-apps",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-24-McpApps",
-     "loom": "https://www.loom.com/share/39cbc9f1514746b7808ce38e33c14ea1",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "open-generative-ui",
-   "label": "Open Generative UI",
-   "kind": "guide",
-   "group": "A2UI",
-   "child": false,
-   "docPath": "generative-ui/open-generative-ui",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-27-OpenGenerativeUI",
-     "loom": "https://www.loom.com/share/55293e753ae14369a317a666fe8958ef",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "shared-state",
-   "label": "Shared State",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": false,
-   "docPath": "shared-state",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-41-SharedState",
-     "loom": "https://www.loom.com/share/be821b6cd2314cc0b6eecd4daddaa7a1",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "rendering-in-app",
-   "label": "Render agent state in your app",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": false,
-   "docPath": "shared-state/rendering-in-app",
-   "reachable": "sidebar",
-   "status": "❌",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [
-    31
-   ],
-   "notes": [
-    "Issue: frontend only, nothing on the page for the OpenAI Agents agent to add a task to the list.",
-    "Note: useAgent() and the provider default to the \"default\" agent; add agent=\"openai_agent\" to the provider."
-   ],
-   "links": [
-    {
-     "text": null,
-     "clip": "OAP-react-42-RenderAgentState",
-     "loom": "https://www.loom.com/share/ca5ffb5125cb41feb48ede5e180a7550",
-     "narration": "narration/scripts/OAP-react-42-RenderAgentState.json",
-     "filmed": "2026-12-28"
-    }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears in the canvas list.",
-      "select": "A new item appears in the canvas list.",
-      "caption": "The promise"
-     },
-     {
-      "text": "items: { id: string; label: string; done: boolean }[];",
-      "select": "items: { id: string; label: string; done: boolean }[];",
-      "quickScroll": true,
-      "caption": "The canvas reads items; the page only has React code (FINDINGS.md #31)"
-     },
-     {
-      "text": "shared_state().update(notes=notes)",
-      "select": "shared_state().update(notes=notes)",
-      "page": "shared-state",
-      "caption": "The Shared State page's tool writes notes, not items",
-      "endAt": {
-       "text": "shared_state().update(notes=notes)",
-       "pointBelow": true
+    "resultColumn": 1,
+    "extraRows": [
+      {
+        "after": "components-standard-catalog",
+        "label": "Standard catalog: component pages",
+        "status": "✅",
+        "notes": [
+          "Note: the 59 component pages are the same as the Built-in Agent's; tested there."
+        ]
       }
-     }
-    ],
-    "note": [
-     "page says ask the agent to add a task and a new item appears in the canvas list",
-     "it says a tool call can change the state",
-     "but the page only has the react side, canvas and sidebar",
-     "no tool or setup for the openai agents agent, so u dont know what ur agent needs"
     ]
-   }
   },
-  {
-   "id": "state-streaming",
-   "label": "State Streaming",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": false,
-   "docPath": "shared-state/streaming",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [],
-   "links": [
+  "sections": [
     {
-     "text": null,
-     "clip": "OAP-react-43-StateStreaming",
-     "loom": "https://www.loom.com/share/2bc94239f51d4508b099ce4c8f55de99",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "agent-readonly",
-   "label": "Agent Read-Only Context",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": false,
-   "docPath": "shared-state/agent-readonly",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Basics",
+      "cells": [
+        "Section",
+        "Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-44-AgentReadOnly",
-     "loom": "https://www.loom.com/share/f73a4a1977804c0e9d658c135cf7e85c",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "human-in-the-loop",
-   "label": "HITL Overview",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": false,
-   "docPath": "human-in-the-loop",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Chat",
+      "cells": [
+        "Sub section",
+        "Sub Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-45-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/c9cf6b8111004723a797e747758f2780",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "use-interrupt",
-   "label": "Pausing the Agent for Input",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": true,
-   "docPath": "human-in-the-loop/useInterrupt",
-   "reachable": "sidebar",
-   "status": "❌",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [
-    "Note: page says \"Use useHumanInTheLoop on this framework\"."
-   ],
-   "links": []
-  },
-  {
-   "id": "headless-interrupts",
-   "label": "Headless Interrupts",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": true,
-   "docPath": "human-in-the-loop/headless",
-   "reachable": "sidebar",
-   "status": "❌",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "notes": [
-    "Note: page says \"Use useHumanInTheLoop on this framework\"."
-   ],
-   "links": []
-  },
-  {
-   "id": "governed-actions",
-   "label": "Governed Action Approval UI",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": true,
-   "docPath": "human-in-the-loop/governed-actions",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Prebuilt Components",
+      "cells": [
+        "",
+        ""
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-46-GovernedActions",
-     "loom": "https://www.loom.com/share/1ab316073ed54af49eb02d966e015b5e",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": [
-    "Note: only a LangGraph Python interrupt agent is shown; recorded with useHumanInTheLoop."
-   ]
-  },
-  {
-   "id": "webmcp",
-   "label": "WebMCP",
-   "kind": "guide",
-   "group": "Shared State",
-   "child": false,
-   "docPath": "webmcp",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Custom Look and Feel",
+      "cells": [
+        "Sub section",
+        "Sub section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-47-WebMCP",
-     "loom": "https://www.loom.com/share/dfd49a59116a476eacfeec9d171ce1d6",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ],
-   "notes": []
-  },
-  {
-   "id": "subagents",
-   "label": "Sub-agents",
-   "kind": "guide",
-   "group": "Agent Capabilities",
-   "child": false,
-   "docPath": "multi-agent/subagents",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Built Generative UI",
+      "cells": [
+        "Section",
+        "Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-48-SubAgents",
-     "loom": "https://www.loom.com/share/f291737c2996425081543c9f3b3420d3",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "agent-config",
-   "label": "Agent Config",
-   "kind": "guide",
-   "group": "Agent Capabilities",
-   "child": false,
-   "docPath": "agent-config",
-   "reachable": "in-content",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Controlled",
+      "cells": [
+        "Sub-Section",
+        "Sub-Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-18-AgentConfig",
-     "loom": "https://www.loom.com/share/ceb8c427fc084f49bc65ce49aa5d1b39",
-     "narration": null,
-     "filmed": "2026-12-07"
-    }
-   ],
-   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
-  },
-  {
-   "id": "inspector",
-   "label": "Inspector",
-   "kind": "guide",
-   "group": "Debugging",
-   "child": false,
-   "docPath": "inspector",
-   "reachable": "sidebar",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Declarative",
+      "cells": [
+        "Sub-Section",
+        "Sub-Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-19-Inspector",
-     "loom": "https://www.loom.com/share/a91cf9dd952e42348a873155ee9be421",
-     "narration": null,
-     "filmed": "2026-11-23"
-    }
-   ],
-   "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
-  },
-  {
-   "id": "stdcat-code",
-   "label": "Code",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/code",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "A2UI",
+      "cells": [
+        "Sub-Section",
+        "Sub-Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-49-StdCatalogCode",
-     "loom": "https://www.loom.com/share/7e39792c43234e27b99ff4fbcf1b214b",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-markdown",
-   "label": "Markdown",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/markdown",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Interactivity",
+      "cells": [
+        "Section",
+        "Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-50-StdCatalogMarkdown",
-     "loom": "https://www.loom.com/share/ab16ba0bffeb483dab4cb732b6bfa0dd",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-math",
-   "label": "Math",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/math",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Shared State",
+      "cells": [
+        "Section",
+        "Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-51-StdCatalogMath",
-     "loom": "https://www.loom.com/share/5ebea782c3394457870c98c37cfd63aa",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-shimmer-text",
-   "label": "ShimmerText",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/shimmer-text",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Agent Capabilities",
+      "cells": [
+        "Section",
+        "Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-52-StdCatalogShimmerText",
-     "loom": "https://www.loom.com/share/0624d7f7c9054b848c15eeed1666b519",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-link",
-   "label": "Link",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/link",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "label": "Debugging",
+      "cells": [
+        "Section",
+        "Section"
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-53-StdCatalogLink",
-     "loom": "https://www.loom.com/share/10fd3eb1375b428fbc8335e3c823e7cd",
-     "narration": null,
-     "filmed": "2026-12-28"
+      "label": "Standard catalog (Built-in Agent)",
+      "cells": [
+        "Section",
+        "Section"
+      ]
     }
-   ]
-  },
-  {
-   "id": "stdcat-tooltip",
-   "label": "Tooltip",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/tooltip",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+  ],
+  "pages": [
     {
-     "text": null,
-     "clip": "OAP-react-54-StdCatalogTooltip",
-     "loom": "https://www.loom.com/share/da61a216e4c64f13862026aee8668523",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-button",
-   "label": "Button",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/button",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "id": "quickstart",
+      "label": "JS (React)",
+      "kind": "quickstart",
+      "group": null,
+      "child": false,
+      "docPath": "quickstart",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-01-Quickstart",
+          "loom": "https://www.loom.com/share/c3a37ac329514e84978e02aca0aa7e99",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-55-StdCatalogButton",
-     "loom": "https://www.loom.com/share/f2aca686fe1f42e395ac27d43076c100",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-pressable",
-   "label": "Pressable",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/pressable",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "id": "prebuilt-chat",
+      "label": "CopilotChat",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "prebuilt-components/chat",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-02-PrebuiltChat",
+          "loom": "https://www.loom.com/share/abecfea293114fe6bd56701ae3dc5a65",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-56-StdCatalogPressable",
-     "loom": "https://www.loom.com/share/87508b2449744ac6b1306d74dbf64ab5",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-form",
-   "label": "Form",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/form",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "id": "prebuilt-sidebar",
+      "label": "CopilotSidebar",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "prebuilt-components/sidebar",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-03-PrebuiltSidebar",
+          "loom": "https://www.loom.com/share/628ea272e2f9404b942bb49f6fa9b7ea",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-57-StdCatalogForm",
-     "loom": "https://www.loom.com/share/4449d79fdf2d46b3ba426e9f65593d25",
-     "narration": null,
-     "filmed": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "stdcat-text-field",
-   "label": "TextField",
-   "kind": "guide",
-   "group": "Standard catalog (Built-in Agent)",
-   "child": false,
-   "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/text-field",
-   "reachable": "sidebar",
-   "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
-   "status": "✅",
-   "review": {
-    "verdict": null,
-    "approvedAt": null,
-    "by": null
-   },
-   "findings": [],
-   "links": [
+      "id": "prebuilt-popup",
+      "label": "CopilotPopup",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "prebuilt-components/popup",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-04-PrebuiltPopup",
+          "loom": "https://www.loom.com/share/82b1e3c2d86946f4843888a534541440",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
     {
-     "text": null,
-     "clip": "OAP-react-58-StdCatalogTextField",
-     "loom": "https://www.loom.com/share/751172f5367646b0b4fadb2762546a9e",
-     "narration": null,
-     "filmed": "2026-12-28"
+      "id": "chat-controls",
+      "label": "Open, close, and feedback",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "prebuilt-components/chat-controls",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [
+        32
+      ],
+      "notes": [
+        "Note: with the sidebar open, the dev Inspector button covers its close (x) button until you drag it away."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-05-ChatControls",
+          "loom": "https://www.loom.com/share/8753f61838f94428b8b315a7a03f3fae",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "programmatic-control",
+      "label": "Programmatic Control",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "programmatic-control",
+      "reachable": "in-content",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-06-ProgrammaticControl",
+          "loom": "https://www.loom.com/share/e062871426fc46808c212c6f8c47755e",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "prebuilt-components-copilot-threads-drawer",
+      "label": "Threads Drawer",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "prebuilt-components/copilot-threads-drawer",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-15-ThreadsDrawer",
+          "loom": "https://www.loom.com/share/c26a9f88d89f495c9d022375510050ec",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "headless-threads",
+      "label": "Headless Threads",
+      "kind": "guide",
+      "group": "Prebuilt Components",
+      "child": false,
+      "docPath": "headless-threads",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-16-HeadlessThreads",
+          "loom": "https://www.loom.com/share/b438b87d9bd0498a8bc71f2402131faf",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "css",
+      "label": "CSS Customization",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "custom-look-and-feel/css",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-07-CSS",
+          "loom": "https://www.loom.com/share/cb0e1c6b85844d49af7bda5532dba500",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "markdown",
+      "label": "Markdown Rendering",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "custom-look-and-feel/markdown",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-09-Markdown",
+          "loom": "https://www.loom.com/share/a80241e031634e7ab9943fdf12a1e73a",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "slots",
+      "label": "Slots (Subcomponents)",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "custom-look-and-feel/slots",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-08-Slots",
+          "loom": "https://www.loom.com/share/03260b1c8a6746fa885e7744c6b982ae",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "headless-ui",
+      "label": "Headless UI",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "custom-look-and-feel/headless-ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-10-HeadlessUI",
+          "loom": "https://www.loom.com/share/fba3504d7f33457f8f01362416a0469b",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": [
+        "Note: The page gives no agent with a weather tool, so its own check (weather in Tokyo) only works after you add one, e.g. the agent from Tool Call Rendering."
+      ]
+    },
+    {
+      "id": "reasoning",
+      "label": "Reasoning",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "generative-ui/reasoning",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [
+        "Note: the page gives no agent or reasoning model; recorded with gpt-6-luna reasoning summaries."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-12-Reasoning",
+          "loom": "https://www.loom.com/share/b234b074aed44bb28f990f8201c01ed7",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "reasoning-messages",
+      "label": "Reasoning Messages",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "custom-look-and-feel/reasoning-messages",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [
+        "Note: no agent on the page; only gpt-6-luna is named as an example."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-11-ReasoningMessages",
+          "loom": "https://www.loom.com/share/e8e094de28614b86a6326be56ada37aa",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal Attachments",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "multimodal-attachments",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-13-Multimodal",
+          "loom": "https://www.loom.com/share/c4183de0c1ce4588a660d35b84584254",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "label": "Voice",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "voice",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-14-Voice",
+          "loom": "https://www.loom.com/share/7118cb84dba142a3aa6cd25163241649",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": [
+        "Note: the mic button only appears with a transcription key; not tested in CI."
+      ]
+    },
+    {
+      "id": "frontend-tools",
+      "label": "Frontend Tools",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": false,
+      "docPath": "frontend-tools",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-17-FrontendTools",
+          "loom": "https://www.loom.com/share/7cd5d41b09864fa2ab8a835b799ef5e8",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "tool-based",
+      "label": "Components as Tools",
+      "kind": "guide",
+      "group": "Controlled",
+      "child": true,
+      "docPath": "generative-ui/tool-based",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-37-ComponentsAsTools",
+          "loom": "https://www.loom.com/share/8f9119a60c3847078a4a9896f8048b4e",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "tool-rendering",
+      "label": "Tool Call Rendering",
+      "kind": "guide",
+      "group": "Controlled",
+      "child": true,
+      "docPath": "generative-ui/tool-rendering",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": "Tool Call Rendering - JS",
+          "clip": "OAP-react-20-ToolRendering",
+          "loom": "https://www.loom.com/share/9cca79c4e4f745a39671c74006fd4584",
+          "narration": null,
+          "filmed": "2026-12-28"
+        },
+        {
+          "text": "Tool Call Rendering (default render) - JS",
+          "clip": "OAP-react-21-ToolRenderingDefault",
+          "loom": "https://www.loom.com/share/8d445ae3d3304806bb26c25bf6b107c5",
+          "narration": null,
+          "filmed": "2026-12-28"
+        },
+        {
+          "text": "Tool Call Rendering (custom render) - JS",
+          "clip": "OAP-react-22-ToolRenderingCustom",
+          "loom": "https://www.loom.com/share/ef68e4f1ac3c466da14a96eeecec0154",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "state-rendering",
+      "label": "State Rendering",
+      "kind": "guide",
+      "group": "Controlled",
+      "child": true,
+      "docPath": "generative-ui/state-rendering",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-38-StateRendering",
+          "loom": "https://www.loom.com/share/8ad90bc41f8f4df5a5b02b0d3d219a2b",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "label": "Components and surfaces",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-23-Components",
+          "loom": "https://www.loom.com/share/c7d69184e9c3499ba555f64464328198",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "components-surfaces",
+      "label": "Surfaces",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/surfaces",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-32-ComponentsSurfaces",
+          "loom": "https://www.loom.com/share/a3a91ae23a2a4faca08d6d29872cfa23",
+          "narration": null,
+          "filmed": "2026-12-23"
+        }
+      ],
+      "notes": [],
+      "unpredictable": [
+        {
+          "date": "2026-12-28",
+          "result": "CI 52173148598 and CI 52297110394: the original row did not come back after 'show the featured products again'. CopilotKit 1.93.2 both runs. Same on 2026-12-23, when the retake passed; that video is kept."
+        }
+      ]
+    },
+    {
+      "id": "components-catalogs",
+      "label": "Catalogs",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/catalogs",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-31-ComponentsCatalogs",
+          "loom": "https://www.loom.com/share/402f461d43234f04894ed60ccf5ca724",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "components-standard-catalog",
+      "label": "Standard catalog",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/standard-catalog",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [
+        "Note: works, but the model sometimes answers in text instead of a component."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-39-ComponentsStandardCatalog",
+          "loom": "https://www.loom.com/share/a11c252a4e4a47ca953b55ac9156ab21",
+          "narration": null,
+          "filmed": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "components-state-actions",
+      "label": "State and actions",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/state-and-actions",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [
+        "Note: The page never defines the cart itself; you add your own cart state and put the snippets into one catalog."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-35-ComponentsStateActions",
+          "loom": "https://www.loom.com/share/3180861bc6fa459eac7bd3d849ac0e75",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "components-theming",
+      "label": "Theming",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/theming",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-33-ComponentsTheming",
+          "loom": "https://www.loom.com/share/e496dfa09c594627a11212f8d4031e94",
+          "narration": null,
+          "filmed": "2026-12-23"
+        }
+      ],
+      "notes": [
+        "Note: The dark panel and surface colours in the example only show on components that have a background; a plain card just turns to the standard dark look."
+      ],
+      "unpredictable": [
+        {
+          "date": "2026-12-07",
+          "result": "CI film 47693613492: card failed, 'Part of this UI couldn't be shown.', empty surface. CI retake 47780431607: themed card rendered (orange accent button). Same versions both runs (CopilotKit 1.91.0, openai-agents 0.26.2), no drift on the page. Also flipped 2026-11-17 (fail, old #22) / 2026-11-18 (pass)."
+        },
+        {
+          "date": "2026-12-28",
+          "result": "CI 52173148598: agent said the UI tool isn't available, no card. CI 52297110394: blank chat, no card. CopilotKit 1.93.2 both runs. Earlier video (2026-12-23) kept."
+        }
+      ]
+    },
+    {
+      "id": "components-transports",
+      "label": "Transports",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/transports",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-34-ComponentsTransports",
+          "loom": "https://www.loom.com/share/09dcb52440114bfcab7fbfc2ed1cd5b5",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "components-markdown-mode",
+      "label": "Markdown mode",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/markdown-mode",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-36-ComponentsMarkdownMode",
+          "loom": "https://www.loom.com/share/6d37720b418b4fc1bbaf668416b81230",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "components-from-a2ui",
+      "label": "Adopt from A2UI",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": false,
+      "docPath": "generative-ui/components/from-a2ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-40-ComponentsFromA2UI",
+          "loom": "https://www.loom.com/share/091a6ea8afde40c88da95479bd450329",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "a2ui",
+      "label": "A2UI",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/a2ui",
+      "reachable": "sidebar",
+      "status": "❌",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [
+        4
+      ],
+      "notes": [
+        "Issue: with the Dynamic Schema Code tab's agent, A2UI render error (reading 'map'); nothing renders."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-28-A2UI",
+          "loom": "https://www.loom.com/share/1aab3d2fe28c441f973f368a4af7169f",
+          "narration": "narration/scripts/OAP-react-28-A2UI.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "a2ui={{ catalog: myCatalog }}",
+            "select": "a2ui={{ catalog: myCatalog }}",
+            "caption": "The catalog, passed like this; the agent is the one in the Dynamic Schema Code tab"
+          },
+          {
+            "text": "renders them as surfaces in the chat",
+            "select": "renders them as surfaces in the chat",
+            "caption": "The promise; A2UI render error instead, and the page gives no warning"
+          }
+        ],
+        "note": [
+          "a2ui page says the agent emits a2ui operations and the middleware renders them as surfaces in the chat",
+          "got a red box instead,a2ui render error cannot read properties of undefined reading map",
+          "agent is the openai agents one from the dynamic schema code tab,a2ui_dynamic.py with ag_ui_a2ui_toolkit,used as is",
+          "only tried with that agents own a2ui tool,injectA2UITool false,not the tool the page injects by default"
+        ]
+      }
+    },
+    {
+      "id": "a2ui-dynamic",
+      "label": "Dynamic Schema A2UI",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/a2ui/dynamic-schema",
+      "reachable": "sidebar",
+      "status": "❌",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [
+        5
+      ],
+      "notes": [
+        "Issue: the Code tab's OpenAI Agents agent gives an A2UI render error (reading 'map')."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-29-A2UIDynamicSchema",
+          "loom": "https://www.loom.com/share/dcc96b85aefc40489b72df764e24d06a",
+          "narration": "narration/scripts/OAP-react-29-A2UIDynamicSchema.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "unless your agent brings its own A2UI tool",
+            "select": "unless your agent brings its own A2UI tool",
+            "caption": "What we run: the Code tab's agent has its own generate_a2ui tool"
+          },
+          {
+            "text": "The dashboard renders in the chat with the components from your catalog.",
+            "select": "The dashboard renders in the chat with the components from your catalog.",
+            "caption": "A2UI render error instead; the page gives no warning"
+          }
+        ],
+        "note": [
+          "dynamic schema page says the middleware renders cards progressively as data items arrive",
+          "no dashboard,chat shows a2ui render error cannot read properties of undefined reading map",
+          "used the openai agents agent from the code tab as is,a2ui_dynamic.py with ag_ui_a2ui_toolkit",
+          "generate_a2ui runs and returns the surface but it never renders"
+        ]
+      }
+    },
+    {
+      "id": "a2ui-fixed",
+      "label": "Fixed Schema A2UI",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/a2ui/fixed-schema",
+      "reachable": "sidebar",
+      "status": "❌",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [
+        30
+      ],
+      "notes": [
+        "Issue: flight card renders empty, no airports, airline or price."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-30-A2UIFixedSchema",
+          "loom": "https://www.loom.com/share/ce4bd56ace654491bc26b28a8f1253a9",
+          "narration": "narration/scripts/OAP-react-30-A2UIFixedSchema.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "The binder resolves each path before your renderer runs.",
+            "select": "The binder resolves each path before your renderer runs.",
+            "caption": "How the values should get in; the page gives no warning"
+          },
+          {
+            "text": "The flight card renders in the chat with the two airports, the airline, and the price.",
+            "select": "The flight card renders in the chat with the two airports, the airline, and the price.",
+            "caption": "The promise; the card renders without any of these"
+          }
+        ],
+        "note": [
+          "fixed schema page says the flight card shows the two airports,the airline and the price",
+          "sent the prompt from the page,the card shows up but its empty",
+          "no airports,no airline,no price,only the flight details title and the book flight button",
+          "agent says the flight is displayed above but the values never get into the card"
+        ]
+      }
+    },
+    {
+      "id": "json-render",
+      "label": "JSON Render",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/json-render",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-25-JsonRender",
+          "loom": "https://www.loom.com/share/ff8591dd458245258121eb209fe96e37",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "hashbrown",
+      "label": "Hashbrown",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/hashbrown",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-26-Hashbrown",
+          "loom": "https://www.loom.com/share/5c474f8cb1bf40e59f01b2d1e7437a24",
+          "narration": null,
+          "filmed": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "mcp-apps",
+      "label": "MCP Apps",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/mcp-apps",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-24-McpApps",
+          "loom": "https://www.loom.com/share/39cbc9f1514746b7808ce38e33c14ea1",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "open-generative-ui",
+      "label": "Open Generative UI",
+      "kind": "guide",
+      "group": "A2UI",
+      "child": false,
+      "docPath": "generative-ui/open-generative-ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-27-OpenGenerativeUI",
+          "loom": "https://www.loom.com/share/55293e753ae14369a317a666fe8958ef",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "shared-state",
+      "label": "Shared State",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": false,
+      "docPath": "shared-state",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-41-SharedState",
+          "loom": "https://www.loom.com/share/be821b6cd2314cc0b6eecd4daddaa7a1",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "rendering-in-app",
+      "label": "Render agent state in your app",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": false,
+      "docPath": "shared-state/rendering-in-app",
+      "reachable": "sidebar",
+      "status": "❌",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [
+        31
+      ],
+      "notes": [
+        "Issue: frontend only, nothing on the page for the OpenAI Agents agent to add a task to the list.",
+        "Note: useAgent() and the provider default to the \"default\" agent; add agent=\"openai_agent\" to the provider."
+      ],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-42-RenderAgentState",
+          "loom": "https://www.loom.com/share/ca5ffb5125cb41feb48ede5e180a7550",
+          "narration": "narration/scripts/OAP-react-42-RenderAgentState.json",
+          "filmed": "2026-12-28"
+        }
+      ],
+      "finding": {
+        "level": 1,
+        "evidence": [
+          {
+            "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears in the canvas list.",
+            "select": "A new item appears in the canvas list.",
+            "caption": "The promise"
+          },
+          {
+            "text": "items: { id: string; label: string; done: boolean }[];",
+            "select": "items: { id: string; label: string; done: boolean }[];",
+            "quickScroll": true,
+            "caption": "The canvas reads items; the page only has React code (FINDINGS.md #31)"
+          },
+          {
+            "text": "shared_state().update(notes=notes)",
+            "select": "shared_state().update(notes=notes)",
+            "page": "shared-state",
+            "caption": "The Shared State page's tool writes notes, not items",
+            "endAt": {
+              "text": "shared_state().update(notes=notes)",
+              "pointBelow": true
+            }
+          }
+        ],
+        "note": [
+          "page says ask the agent to add a task and a new item appears in the canvas list",
+          "it says a tool call can change the state",
+          "but the page only has the react side, canvas and sidebar",
+          "no tool or setup for the openai agents agent, so u dont know what ur agent needs"
+        ]
+      }
+    },
+    {
+      "id": "state-streaming",
+      "label": "State Streaming",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": false,
+      "docPath": "shared-state/streaming",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-43-StateStreaming",
+          "loom": "https://www.loom.com/share/2bc94239f51d4508b099ce4c8f55de99",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "agent-readonly",
+      "label": "Agent Read-Only Context",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": false,
+      "docPath": "shared-state/agent-readonly",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-44-AgentReadOnly",
+          "loom": "https://www.loom.com/share/f73a4a1977804c0e9d658c135cf7e85c",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "HITL Overview",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": false,
+      "docPath": "human-in-the-loop",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-45-HumanInTheLoop",
+          "loom": "https://www.loom.com/share/c9cf6b8111004723a797e747758f2780",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "use-interrupt",
+      "label": "Pausing the Agent for Input",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": true,
+      "docPath": "human-in-the-loop/useInterrupt",
+      "reachable": "sidebar",
+      "status": "❌",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [
+        "Note: page says \"Use useHumanInTheLoop on this framework\"."
+      ],
+      "links": []
+    },
+    {
+      "id": "headless-interrupts",
+      "label": "Headless Interrupts",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": true,
+      "docPath": "human-in-the-loop/headless",
+      "reachable": "sidebar",
+      "status": "❌",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "notes": [
+        "Note: page says \"Use useHumanInTheLoop on this framework\"."
+      ],
+      "links": []
+    },
+    {
+      "id": "governed-actions",
+      "label": "Governed Action Approval UI",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": true,
+      "docPath": "human-in-the-loop/governed-actions",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-46-GovernedActions",
+          "loom": "https://www.loom.com/share/1ab316073ed54af49eb02d966e015b5e",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": [
+        "Note: only a LangGraph Python interrupt agent is shown; recorded with useHumanInTheLoop."
+      ]
+    },
+    {
+      "id": "webmcp",
+      "label": "WebMCP",
+      "kind": "guide",
+      "group": "Shared State",
+      "child": false,
+      "docPath": "webmcp",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-47-WebMCP",
+          "loom": "https://www.loom.com/share/dfd49a59116a476eacfeec9d171ce1d6",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "subagents",
+      "label": "Sub-agents",
+      "kind": "guide",
+      "group": "Agent Capabilities",
+      "child": false,
+      "docPath": "multi-agent/subagents",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-48-SubAgents",
+          "loom": "https://www.loom.com/share/f291737c2996425081543c9f3b3420d3",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "agent-config",
+      "label": "Agent Config",
+      "kind": "guide",
+      "group": "Agent Capabilities",
+      "child": false,
+      "docPath": "agent-config",
+      "reachable": "in-content",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-18-AgentConfig",
+          "loom": "https://www.loom.com/share/ceb8c427fc084f49bc65ce49aa5d1b39",
+          "narration": null,
+          "filmed": "2026-12-07"
+        }
+      ],
+      "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
+    },
+    {
+      "id": "inspector",
+      "label": "Inspector",
+      "kind": "guide",
+      "group": "Debugging",
+      "child": false,
+      "docPath": "inspector",
+      "reachable": "sidebar",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-19-Inspector",
+          "loom": "https://www.loom.com/share/a91cf9dd952e42348a873155ee9be421",
+          "narration": null,
+          "filmed": "2026-11-23"
+        }
+      ],
+      "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
+    },
+    {
+      "id": "stdcat-code",
+      "label": "Code",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/code",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-49-StdCatalogCode",
+          "loom": "https://www.loom.com/share/7e39792c43234e27b99ff4fbcf1b214b",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-markdown",
+      "label": "Markdown",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/markdown",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-50-StdCatalogMarkdown",
+          "loom": "https://www.loom.com/share/ab16ba0bffeb483dab4cb732b6bfa0dd",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-math",
+      "label": "Math",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/math",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-51-StdCatalogMath",
+          "loom": "https://www.loom.com/share/5ebea782c3394457870c98c37cfd63aa",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-shimmer-text",
+      "label": "ShimmerText",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/shimmer-text",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-52-StdCatalogShimmerText",
+          "loom": "https://www.loom.com/share/0624d7f7c9054b848c15eeed1666b519",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-link",
+      "label": "Link",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/link",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-53-StdCatalogLink",
+          "loom": "https://www.loom.com/share/10fd3eb1375b428fbc8335e3c823e7cd",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-tooltip",
+      "label": "Tooltip",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/tooltip",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-54-StdCatalogTooltip",
+          "loom": "https://www.loom.com/share/da61a216e4c64f13862026aee8668523",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-button",
+      "label": "Button",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/button",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-55-StdCatalogButton",
+          "loom": "https://www.loom.com/share/f2aca686fe1f42e395ac27d43076c100",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-pressable",
+      "label": "Pressable",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/pressable",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-56-StdCatalogPressable",
+          "loom": "https://www.loom.com/share/87508b2449744ac6b1306d74dbf64ab5",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-form",
+      "label": "Form",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/form",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-57-StdCatalogForm",
+          "loom": "https://www.loom.com/share/4449d79fdf2d46b3ba426e9f65593d25",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "stdcat-text-field",
+      "label": "TextField",
+      "kind": "guide",
+      "group": "Standard catalog (Built-in Agent)",
+      "child": false,
+      "docPath": "https://docs.copilotkit.ai/generative-ui/components/standard-catalog/text-field",
+      "reachable": "sidebar",
+      "reachableVia": "Built-in Agent docs sidebar: Declarative > Components and surfaces > Standard catalog; owner's share of the team split (owner 2026-12-14, QA-RULES §9 exception), hosted here behind a HARNESS Built-in Agent route",
+      "status": "✅",
+      "review": {
+        "verdict": null,
+        "approvedAt": null,
+        "by": null
+      },
+      "findings": [],
+      "links": [
+        {
+          "text": null,
+          "clip": "OAP-react-58-StdCatalogTextField",
+          "loom": "https://www.loom.com/share/751172f5367646b0b4fadb2762546a9e",
+          "narration": null,
+          "filmed": "2026-12-28"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
