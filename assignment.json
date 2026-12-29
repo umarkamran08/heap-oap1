@@ -726,6 +726,10 @@
     {
      "date": "2026-12-28",
      "result": "CI 52173148598 and CI 52297110394: the original row did not come back after 'show the featured products again'. CopilotKit 1.93.2 both runs. Same on 2026-12-23, when the retake passed; that video is kept."
+    },
+    {
+     "date": "2026-12-29",
+     "result": "CI 52476391168: worked, the original row came back after 'show the featured products again'. CopilotKit 1.93.2, same as the 2 failing runs on 2026-12-28. New video linked."
     }
    ]
   },
@@ -845,6 +849,10 @@
     {
      "date": "2026-12-28",
      "result": "CI 52173148598: agent said the UI tool isn't available, no card. CI 52297110394: blank chat, no card. CopilotKit 1.93.2 both runs. Earlier video (2026-12-23) kept."
+    },
+    {
+     "date": "2026-12-29",
+     "result": "CI 52476391168: blank chat, no card. Third failing run in a row (after 2 on 2026-12-28). CopilotKit 1.93.2. The 2026-12-23 video is kept."
     }
    ]
   },
